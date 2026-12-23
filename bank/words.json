@@ -1,0 +1,2562 @@
+[
+{
+"w": "extol",
+"pos": "v.",
+"id": "memuji setinggi-tingginya",
+"en": "to praise very highly",
+"ex": "Reviewers *extolled* the restaurant’s bread and forgave its coffee.",
+"group": "Memuji"
+},
+{
+"w": "censure",
+"pos": "v., n.",
+"id": "mengecam secara resmi; kecaman resmi",
+"en": "to criticize formally; official blame",
+"ex": "The senate voted to *censure* the member for misusing public funds.",
+"group": "Mengecam"
+},
+{
+"w": "verbose",
+"pos": "adj.",
+"id": "terlalu banyak kata",
+"en": "using more words than needed",
+"ex": "The *verbose* contract took nine pages to say that the rent was due monthly.",
+"group": "Banyak kata"
+},
+{
+"w": "laconic",
+"pos": "adj.",
+"id": "hemat kata",
+"en": "using very few words",
+"ex": "Asked how the climb had gone, the *laconic* guide said, “Up.”",
+"group": "Sedikit kata"
+},
+{
+"w": "obstinate",
+"pos": "adj.",
+"id": "keras kepala",
+"en": "stubbornly refusing to change",
+"ex": "The *obstinate* king lost the city rather than admit that the wall had cracked.",
+"group": "Keras kepala"
+},
+{
+"w": "capricious",
+"pos": "adj.",
+"id": "berubah sesuka hati",
+"en": "changing suddenly and without reason",
+"ex": "The *capricious* weather gave the climbers sun, snow, and sun again before noon.",
+"group": "Berubah-ubah"
+},
+{
+"w": "abstruse",
+"pos": "adj.",
+"id": "sangat sulit dimengerti",
+"en": "difficult to understand",
+"ex": "The lecture was too *abstruse* for anyone but the three specialists in the front row.",
+"group": "Sulit dipahami"
+},
+{
+"w": "lucid",
+"pos": "adj.",
+"id": "jernih dan mudah dipahami",
+"en": "clear and easy to understand",
+"ex": "Few physicists have written so *lucid* an account of relativity.",
+"group": "Jelas"
+},
+{
+"w": "mitigate",
+"pos": "v.",
+"id": "mengurangi beratnya",
+"en": "to make less severe",
+"ex": "Trees *mitigate* the noise of the highway but do not remove it.",
+"group": "Meredakan"
+},
+{
+"w": "exacerbate",
+"pos": "v.",
+"id": "memperparah",
+"en": "to make worse",
+"ex": "Scratching will only *exacerbate* the rash.",
+"group": "Memicu dan memperburuk"
+},
+{
+"w": "corroborate",
+"pos": "v.",
+"id": "menguatkan dengan bukti lain",
+"en": "to support with additional evidence",
+"ex": "A second witness *corroborated* the driver’s story.",
+"group": "Menguatkan"
+},
+{
+"w": "undermine",
+"pos": "v.",
+"id": "melemahkan dari dalam atau sedikit demi sedikit",
+"en": "to weaken gradually",
+"ex": "Constant corrections *undermined* the student’s confidence.",
+"group": "Melemahkan dan membantah"
+},
+{
+"w": "candid",
+"pos": "adj.",
+"id": "terus terang",
+"en": "honest and direct",
+"ex": "In a *candid* interview the chef admitted that he hated cooking.",
+"group": "Jujur dan polos"
+},
+{
+"w": "disingenuous",
+"pos": "adj.",
+"id": "pura-pura polos",
+"en": "pretending to know less than one does",
+"ex": "It is *disingenuous* of the firm to call the recall a “voluntary update.”",
+"group": "Palsu dan menipu"
+},
+{
+"w": "dearth",
+"pos": "n.",
+"id": "kelangkaan",
+"en": "a lack or scarcity",
+"ex": "A *dearth* of nurses forced the ward to close at night.",
+"group": "Sedikit"
+},
+{
+"w": "plethora",
+"pos": "n.",
+"id": "jumlah yang berlebihan",
+"en": "an amount greater than needed",
+"ex": "A *plethora* of choices can make it harder to choose.",
+"group": "Banyak"
+},
+{
+"w": "frugal",
+"pos": "adj.",
+"id": "hemat",
+"en": "careful with money or resources",
+"ex": "The *frugal* couple repaired the same kettle for thirty years.",
+"group": "Hemat dan boros"
+},
+{
+"w": "nascent",
+"pos": "adj.",
+"id": "baru lahir, baru tumbuh",
+"en": "just beginning to develop",
+"ex": "The *nascent* film industry had two cameras and no studio.",
+"group": "Baru dan usang"
+},
+{
+"w": "ephemeral",
+"pos": "adj.",
+"id": "hanya sebentar",
+"en": "lasting a very short time",
+"ex": "Fame on the internet is *ephemeral*, but the photographs remain.",
+"group": "Sebentar dan bertahan lama"
+},
+{
+"w": "lethargic",
+"pos": "adj.",
+"id": "lesu",
+"en": "lacking energy",
+"ex": "The heat left even the children *lethargic*.",
+"group": "Lesu dan tekun"
+},
+{
+"w": "audacious",
+"pos": "adj.",
+"id": "berani mengambil risiko besar",
+"en": "boldly daring",
+"ex": "The *audacious* plan was to steal the painting during the opening party.",
+"group": "Berani dan takut"
+},
+{
+"w": "circumspect",
+"pos": "adj.",
+"id": "berhati-hati, menimbang akibat",
+"en": "cautious; considering all consequences",
+"ex": "Bankers were *circumspect* about lending to a company with no customers.",
+"group": "Hati-hati dan teliti"
+},
+{
+"w": "haughty",
+"pos": "adj.",
+"id": "angkuh",
+"en": "proud and looking down on others",
+"ex": "A *haughty* waiter corrected our pronunciation of the soup.",
+"group": "Sombong dan menjilat"
+},
+{
+"w": "amiable",
+"pos": "adj.",
+"id": "menyenangkan dan ramah",
+"en": "friendly and pleasant",
+"ex": "An *amiable* crowd waited two hours without complaint.",
+"group": "Ramah dan bermusuhan"
+},
+{
+"w": "banal",
+"pos": "adj.",
+"id": "dangkal dan tidak orisinal",
+"en": "lacking originality",
+"ex": "The song pairs a lovely tune with *banal* words.",
+"group": "Biasa dan basi"
+},
+{
+"w": "impede",
+"pos": "v.",
+"id": "menghalangi",
+"en": "to slow or block",
+"ex": "Fallen trees *impeded* the rescue.",
+"group": "Menghambat dan memperlancar"
+},
+{
+"w": "morose",
+"pos": "adj.",
+"id": "murung",
+"en": "gloomy and silent",
+"ex": "He was *morose* for a week after his team lost.",
+"group": "Suasana hati"
+},
+{
+"w": "astute",
+"pos": "adj.",
+"id": "cerdik membaca keadaan",
+"en": "clever at judging situations",
+"ex": "An *astute* buyer noticed that the “antique” screws were new.",
+"group": "Cerdas dan bodoh"
+},
+{
+"w": "partisan",
+"pos": "adj., n.",
+"id": "memihak satu kelompok",
+"en": "strongly supporting one side",
+"ex": "A *partisan* crowd cheered every call against the visitors.",
+"group": "Berpihak dan netral"
+},
+{
+"w": "analogous",
+"pos": "adj.",
+"id": "serupa sehingga bisa dibandingkan",
+"en": "similar in a way that allows comparison",
+"ex": "A library card is *analogous* to a key that opens every room.",
+"group": "Mirip, berbeda, menyimpang"
+},
+{
+"w": "benign",
+"pos": "adj.",
+"id": "tidak berbahaya; baik hati",
+"en": "harmless; kindly",
+"ex": "The growth proved *benign* and was left alone.",
+"group": "Baik dan berbahaya"
+},
+{
+"w": "conjecture",
+"pos": "n., v.",
+"id": "dugaan; menduga",
+"en": "an opinion based on incomplete evidence; to guess",
+"ex": "How the stones were moved remains a matter of *conjecture*.",
+"group": "Alasan dan bukti"
+},
+{
+"w": "laud",
+"pos": "v.",
+"id": "memuji, biasanya di depan umum",
+"en": "to praise, usually in public",
+"ex": "The mayor *lauded* the volunteers who had rebuilt the bridge in a week.",
+"group": "Memuji"
+},
+{
+"w": "castigate",
+"pos": "v.",
+"id": "mengecam dengan sangat keras",
+"en": "to criticize severely",
+"ex": "The report *castigates* the company for ignoring three written warnings.",
+"group": "Mengecam"
+},
+{
+"w": "loquacious",
+"pos": "adj.",
+"id": "suka bicara banyak",
+"en": "very talkative",
+"ex": "Our *loquacious* guide had a story for every doorway in the street.",
+"group": "Banyak kata"
+},
+{
+"w": "terse",
+"pos": "adj.",
+"id": "singkat, kadang terasa ketus",
+"en": "short, sometimes to the point of rudeness",
+"ex": "The company answered the questions with a *terse* statement of nine words.",
+"group": "Sedikit kata"
+},
+{
+"w": "intransigent",
+"pos": "adj.",
+"id": "tidak mau berkompromi",
+"en": "refusing to compromise",
+"ex": "With both sides *intransigent*, the talks ended before lunch.",
+"group": "Keras kepala"
+},
+{
+"w": "mercurial",
+"pos": "adj.",
+"id": "suasana hatinya cepat berubah",
+"en": "changing mood quickly",
+"ex": "Working for the *mercurial* director meant reading her face before speaking.",
+"group": "Berubah-ubah"
+},
+{
+"w": "esoteric",
+"pos": "adj.",
+"id": "hanya dipahami kalangan tertentu",
+"en": "known to only a small group",
+"ex": "The society debates *esoteric* points of medieval grammar.",
+"group": "Sulit dipahami"
+},
+{
+"w": "manifest",
+"pos": "adj., v.",
+"id": "nyata; menunjukkan",
+"en": "obvious; to show plainly",
+"ex": "The child’s relief was *manifest* when the dog came home.",
+"group": "Jelas"
+},
+{
+"w": "alleviate",
+"pos": "v.",
+"id": "meringankan rasa sakit atau kesulitan",
+"en": "to make easier to bear",
+"ex": "The new clinic *alleviated* the pressure on the city’s only hospital.",
+"group": "Meredakan"
+},
+{
+"w": "aggravate",
+"pos": "v.",
+"id": "memperburuk",
+"en": "to make worse",
+"ex": "The new traffic lights *aggravated* the congestion they were meant to cure.",
+"group": "Memicu dan memperburuk"
+},
+{
+"w": "substantiate",
+"pos": "v.",
+"id": "membuktikan dengan fakta",
+"en": "to support with proof",
+"ex": "The company could not *substantiate* its claim that the cream removes scars.",
+"group": "Menguatkan"
+},
+{
+"w": "refute",
+"pos": "v.",
+"id": "membuktikan salah",
+"en": "to prove wrong",
+"ex": "One black swan *refutes* the claim that all swans are white.",
+"group": "Melemahkan dan membantah"
+},
+{
+"w": "forthright",
+"pos": "adj.",
+"id": "blak-blakan",
+"en": "direct and outspoken",
+"ex": "Her *forthright* answers shortened the meeting by an hour.",
+"group": "Jujur dan polos"
+},
+{
+"w": "specious",
+"pos": "adj.",
+"id": "tampak benar padahal salah",
+"en": "seeming right but actually wrong",
+"ex": "The argument is *specious*: sales rose after the campaign, but they had been rising before it.",
+"group": "Palsu dan menipu"
+},
+{
+"w": "paucity",
+"pos": "n.",
+"id": "jumlah yang terlalu sedikit",
+"en": "smallness of number or amount",
+"ex": "The *paucity* of evidence did not stop the newspapers.",
+"group": "Sedikit"
+},
+{
+"w": "surfeit",
+"pos": "n.",
+"id": "kelebihan sampai jenuh",
+"en": "an excessive amount",
+"ex": "After a *surfeit* of speeches, the crowd cheered for the buses.",
+"group": "Banyak"
+},
+{
+"w": "parsimonious",
+"pos": "adj.",
+"id": "sangat pelit; (untuk teori) sesederhana mungkin",
+"en": "very unwilling to spend; (of a theory) using few assumptions",
+"ex": "The most *parsimonious* explanation is that the letter was simply lost.",
+"group": "Hemat dan boros"
+},
+{
+"w": "incipient",
+"pos": "adj.",
+"id": "mulai muncul",
+"en": "in its first stage",
+"ex": "Regular checks catch *incipient* rust before it weakens the frame.",
+"group": "Baru dan usang"
+},
+{
+"w": "transient",
+"pos": "adj.",
+"id": "sementara, cepat berlalu",
+"en": "passing quickly; not permanent",
+"ex": "The dizziness is *transient* and passes within a minute.",
+"group": "Sebentar dan bertahan lama"
+},
+{
+"w": "indolent",
+"pos": "adj.",
+"id": "malas",
+"en": "lazy",
+"ex": "The *indolent* heir let others open his letters.",
+"group": "Lesu dan tekun"
+},
+{
+"w": "intrepid",
+"pos": "adj.",
+"id": "tak kenal takut",
+"en": "fearless",
+"ex": "*Intrepid* divers mapped the flooded cave by touch.",
+"group": "Berani dan takut"
+},
+{
+"w": "prudent",
+"pos": "adj.",
+"id": "bijak dan hati-hati",
+"en": "wise and careful about the future",
+"ex": "It is *prudent* to save before the roof leaks, not after.",
+"group": "Hati-hati dan teliti"
+},
+{
+"w": "supercilious",
+"pos": "adj.",
+"id": "memandang rendah orang lain",
+"en": "behaving as if others are inferior",
+"ex": "Her *supercilious* glance made the visitor check his shoes.",
+"group": "Sombong dan menjilat"
+},
+{
+"w": "affable",
+"pos": "adj.",
+"id": "mudah diajak bicara",
+"en": "easy to talk to",
+"ex": "The *affable* mechanic explained the bill line by line.",
+"group": "Ramah dan bermusuhan"
+},
+{
+"w": "trite",
+"pos": "adj.",
+"id": "basi karena terlalu sering dipakai",
+"en": "overused and without interest",
+"ex": "“Every ending is a beginning” is true, and *trite*.",
+"group": "Biasa dan basi"
+},
+{
+"w": "hinder",
+"pos": "v.",
+"id": "menghambat",
+"en": "to make difficult",
+"ex": "Too much advice can *hinder* a beginner.",
+"group": "Menghambat dan memperlancar"
+},
+{
+"w": "despondent",
+"pos": "adj.",
+"id": "putus asa",
+"en": "without hope",
+"ex": "*Despondent* after ten rejections, she sent the story out once more.",
+"group": "Suasana hati"
+},
+{
+"w": "perspicacious",
+"pos": "adj.",
+"id": "berpandangan tajam",
+"en": "having keen insight",
+"ex": "A *perspicacious* critic saw the talent beneath the mistakes.",
+"group": "Cerdas dan bodoh"
+},
+{
+"w": "tendentious",
+"pos": "adj.",
+"id": "sengaja mengarahkan ke satu pandangan",
+"en": "promoting a particular view unfairly",
+"ex": "The museum’s *tendentious* labels tell visitors what to think.",
+"group": "Berpihak dan netral"
+},
+{
+"w": "akin",
+"pos": "adj.",
+"id": "serupa, sejenis",
+"en": "similar in kind",
+"ex": "His silence was *akin* to a confession.",
+"group": "Mirip, berbeda, menyimpang"
+},
+{
+"w": "innocuous",
+"pos": "adj.",
+"id": "tidak menyinggung atau membahayakan",
+"en": "not harmful or offensive",
+"ex": "An *innocuous* question about lunch started the argument.",
+"group": "Baik dan berbahaya"
+},
+{
+"w": "postulate",
+"pos": "v., n.",
+"id": "mengandaikan sebagai dasar penalaran",
+"en": "to assume as a basis for reasoning",
+"ex": "The theory *postulates* a planet that no one had yet seen.",
+"group": "Alasan dan bukti"
+},
+{
+"w": "commend",
+"pos": "v.",
+"id": "memuji secara resmi; menganjurkan",
+"en": "to praise formally; to recommend",
+"ex": "The board *commended* the engineer for reporting her own error.",
+"group": "Memuji"
+},
+{
+"w": "disparage",
+"pos": "v.",
+"id": "meremehkan, menjelekkan",
+"en": "to speak of as having little worth",
+"ex": "It is easy to *disparage* a rival’s work and hard to improve on it.",
+"group": "Mengecam"
+},
+{
+"w": "garrulous",
+"pos": "adj.",
+"id": "cerewet, bicara ke mana-mana tentang hal sepele",
+"en": "talking too much about unimportant things",
+"ex": "A *garrulous* neighbor turned the short walk home into an hour.",
+"group": "Banyak kata"
+},
+{
+"w": "reticent",
+"pos": "adj.",
+"id": "enggan bercerita tentang perasaan atau pikirannya",
+"en": "unwilling to share thoughts or feelings",
+"ex": "He was *reticent* about the war, even with his children.",
+"group": "Sedikit kata"
+},
+{
+"w": "obdurate",
+"pos": "adj.",
+"id": "keras hati, tidak tergerak",
+"en": "unmoved by persuasion or pity",
+"ex": "The landlord remained *obdurate* even after the whole street had pleaded.",
+"group": "Keras kepala"
+},
+{
+"w": "volatile",
+"pos": "adj.",
+"id": "mudah bergejolak",
+"en": "likely to change suddenly and sharply",
+"ex": "Coffee prices are *volatile* because a single frost can ruin a harvest.",
+"group": "Berubah-ubah"
+},
+{
+"w": "arcane",
+"pos": "adj.",
+"id": "penuh rahasia, hanya diketahui segelintir orang",
+"en": "mysterious; understood by few",
+"ex": "The *arcane* rules of the auction puzzled every newcomer.",
+"group": "Sulit dipahami"
+},
+{
+"w": "patent",
+"pos": "adj.",
+"id": "terang-terangan, jelas sekali",
+"en": "obvious",
+"ex": "The excuse was a *patent* lie, since the train had not run that day.",
+"group": "Jelas"
+},
+{
+"w": "assuage",
+"pos": "v.",
+"id": "menenangkan perasaan yang tidak enak",
+"en": "to make an unpleasant feeling less intense",
+"ex": "No apology could *assuage* the guilt he felt.",
+"group": "Meredakan"
+},
+{
+"w": "incite",
+"pos": "v.",
+"id": "menghasut",
+"en": "to urge on, often to violence",
+"ex": "He was accused of *inciting* the crowd to storm the gates.",
+"group": "Memicu dan memperburuk"
+},
+{
+"w": "bolster",
+"pos": "v.",
+"id": "memperkuat",
+"en": "to strengthen or support",
+"ex": "Two early wins *bolstered* the team’s confidence.",
+"group": "Menguatkan"
+},
+{
+"w": "belie",
+"pos": "v.",
+"id": "memberi kesan yang keliru; bertentangan dengan",
+"en": "to give a false impression of; to contradict",
+"ex": "His calm voice *belied* the shaking of his hands.",
+"group": "Melemahkan dan membantah"
+},
+{
+"w": "ingenuous",
+"pos": "adj.",
+"id": "polos dan jujur (bukan *ingenious*, “cerdik”)",
+"en": "innocent and trusting",
+"ex": "His *ingenuous* question exposed what the experts had been avoiding.",
+"group": "Jujur dan polos"
+},
+{
+"w": "spurious",
+"pos": "adj.",
+"id": "palsu, tidak sahih",
+"en": "false; not genuine",
+"ex": "The two trends rise together, but the link between them is *spurious*.",
+"group": "Palsu dan menipu"
+},
+{
+"w": "scant",
+"pos": "adj.",
+"id": "hampir tidak cukup",
+"en": "barely enough",
+"ex": "The report paid *scant* attention to the people who live there.",
+"group": "Sedikit"
+},
+{
+"w": "profusion",
+"pos": "n.",
+"id": "kelimpahan",
+"en": "great abundance",
+"ex": "Wildflowers grow in *profusion* along the abandoned railway.",
+"group": "Banyak"
+},
+{
+"w": "austere",
+"pos": "adj.",
+"id": "sangat sederhana, tanpa kemewahan",
+"en": "severely simple; without comfort",
+"ex": "The monks’ *austere* rooms held a bed, a lamp, and nothing else.",
+"group": "Hemat dan boros"
+},
+{
+"w": "inchoate",
+"pos": "adj.",
+"id": "belum terbentuk utuh",
+"en": "not yet fully formed",
+"ex": "She had an *inchoate* idea for a novel and a very clear title.",
+"group": "Baru dan usang"
+},
+{
+"w": "evanescent",
+"pos": "adj.",
+"id": "cepat lenyap seperti kabut",
+"en": "quickly fading away",
+"ex": "The *evanescent* colors of the soap bubble cannot be painted from life.",
+"group": "Sebentar dan bertahan lama"
+},
+{
+"w": "torpid",
+"pos": "adj.",
+"id": "lamban, hampir tidak bergerak",
+"en": "inactive and slow",
+"ex": "Bats become *torpid* in winter to save energy.",
+"group": "Lesu dan tekun"
+},
+{
+"w": "temerity",
+"pos": "n.",
+"id": "kelancangan",
+"en": "foolish or rude boldness",
+"ex": "A new employee had the *temerity* to correct the director’s arithmetic.",
+"group": "Berani dan takut"
+},
+{
+"w": "judicious",
+"pos": "adj.",
+"id": "bijak dalam menilai",
+"en": "showing good judgment",
+"ex": "A *judicious* use of salt improves almost anything.",
+"group": "Hati-hati dan teliti"
+},
+{
+"w": "imperious",
+"pos": "adj.",
+"id": "suka memerintah",
+"en": "commanding in an arrogant way",
+"ex": "With an *imperious* wave she sent the car away.",
+"group": "Sombong dan menjilat"
+},
+{
+"w": "genial",
+"pos": "adj.",
+"id": "hangat dan ceria",
+"en": "warm and cheerful",
+"ex": "Our *genial* host kept every glass full.",
+"group": "Ramah dan bermusuhan"
+},
+{
+"w": "hackneyed",
+"pos": "adj.",
+"id": "usang karena dipakai terus",
+"en": "made dull by overuse",
+"ex": "The detective film opens with the *hackneyed* image of rain on a window.",
+"group": "Biasa dan basi"
+},
+{
+"w": "thwart",
+"pos": "v.",
+"id": "menggagalkan",
+"en": "to prevent from succeeding",
+"ex": "A stray cat *thwarted* the perfect photograph.",
+"group": "Menghambat dan memperlancar"
+},
+{
+"w": "lugubrious",
+"pos": "adj.",
+"id": "sedih secara berlebihan",
+"en": "exaggeratedly mournful",
+"ex": "The dog’s *lugubrious* face hid a cheerful nature.",
+"group": "Suasana hati"
+},
+{
+"w": "sagacious",
+"pos": "adj.",
+"id": "arif",
+"en": "wise",
+"ex": "The *sagacious* old captain waited one more day, and the storm passed.",
+"group": "Cerdas dan bodoh"
+},
+{
+"w": "parochial",
+"pos": "adj.",
+"id": "berpandangan sempit",
+"en": "having a narrow, local outlook",
+"ex": "A *parochial* paper gave the flower show more space than the war.",
+"group": "Berpihak dan netral"
+},
+{
+"w": "homogeneous",
+"pos": "adj.",
+"id": "seragam",
+"en": "made up of parts of the same kind",
+"ex": "Stir the paint until the color is *homogeneous*.",
+"group": "Mirip, berbeda, menyimpang"
+},
+{
+"w": "salutary",
+"pos": "adj.",
+"id": "memberi pengaruh baik, meskipun tidak enak",
+"en": "producing a good effect",
+"ex": "Losing the first game had a *salutary* effect on the team’s training.",
+"group": "Baik dan berbahaya"
+},
+{
+"w": "empirical",
+"pos": "adj.",
+"id": "berdasarkan pengamatan atau percobaan",
+"en": "based on observation or experiment",
+"ex": "There is little *empirical* support for the advice in most diet books.",
+"group": "Alasan dan bukti"
+},
+{
+"w": "acclaim",
+"pos": "v., n.",
+"id": "memuji dengan antusias; sambutan hangat",
+"en": "to praise enthusiastically; public praise",
+"ex": "The film won critical *acclaim* but few paying customers.",
+"group": "Memuji"
+},
+{
+"w": "denounce",
+"pos": "v.",
+"id": "mengutuk di depan umum",
+"en": "to condemn openly",
+"ex": "Leaders of both parties *denounced* the attack within the hour.",
+"group": "Mengecam"
+},
+{
+"w": "prolix",
+"pos": "adj.",
+"id": "bertele-tele dan melelahkan",
+"en": "tediously long in speech or writing",
+"ex": "The editor cut the *prolix* introduction from forty pages to six.",
+"group": "Banyak kata"
+},
+{
+"w": "taciturn",
+"pos": "adj.",
+"id": "pendiam menurut sifatnya",
+"en": "silent by nature",
+"ex": "The *taciturn* farmer nodded twice, which his friends took for enthusiasm.",
+"group": "Sedikit kata"
+},
+{
+"w": "recalcitrant",
+"pos": "adj.",
+"id": "membangkang, sulit diatur",
+"en": "resisting authority or control",
+"ex": "The *recalcitrant* mule sat down in the middle of the ford.",
+"group": "Keras kepala"
+},
+{
+"w": "fickle",
+"pos": "adj.",
+"id": "tidak setia, mudah berpaling",
+"en": "changing loyalty or interest easily",
+"ex": "*Fickle* audiences forgot the singer as quickly as they had discovered her.",
+"group": "Berubah-ubah"
+},
+{
+"w": "recondite",
+"pos": "adj.",
+"id": "dalam dan jarang diketahui orang",
+"en": "dealing with little-known, difficult matters",
+"ex": "His *recondite* footnotes are better loved than his chapters.",
+"group": "Sulit dipahami"
+},
+{
+"w": "explicit",
+"pos": "adj.",
+"id": "dinyatakan dengan tegas",
+"en": "stated clearly and in detail",
+"ex": "The recipe is *explicit* about time but silent about temperature.",
+"group": "Jelas"
+},
+{
+"w": "mollify",
+"pos": "v.",
+"id": "melunakkan kemarahan",
+"en": "to calm someone’s anger",
+"ex": "A refund *mollified* the customer, and a second dessert won her over.",
+"group": "Meredakan"
+},
+{
+"w": "foment",
+"pos": "v.",
+"id": "mengobarkan kerusuhan atau pemberontakan",
+"en": "to stir up trouble",
+"ex": "Agents were sent across the border to *foment* rebellion.",
+"group": "Memicu dan memperburuk"
+},
+{
+"w": "buttress",
+"pos": "v., n.",
+"id": "menopang; penopang",
+"en": "to support; a support",
+"ex": "She *buttressed* the argument with figures from forty countries.",
+"group": "Menguatkan"
+},
+{
+"w": "repudiate",
+"pos": "v.",
+"id": "menolak dan tidak mau mengakui",
+"en": "to reject and refuse to accept",
+"ex": "The party *repudiated* the pamphlet printed in its name.",
+"group": "Melemahkan dan membantah"
+},
+{
+"w": "guileless",
+"pos": "adj.",
+"id": "tanpa tipu daya",
+"en": "without deceit",
+"ex": "The boy’s *guileless* face made even his excuses believable.",
+"group": "Jujur dan polos"
+},
+{
+"w": "apocryphal",
+"pos": "adj.",
+"id": "beredar luas tetapi diragukan kebenarannya",
+"en": "widely told but probably untrue",
+"ex": "The tale of the apple falling on Newton’s head is *apocryphal*.",
+"group": "Palsu dan menipu"
+},
+{
+"w": "meager",
+"pos": "adj.",
+"id": "sedikit dan kurang memadai",
+"en": "small and inadequate",
+"ex": "They stretched a *meager* harvest through a long winter.",
+"group": "Sedikit"
+},
+{
+"w": "copious",
+"pos": "adj.",
+"id": "melimpah",
+"en": "large in quantity",
+"ex": "She took *copious* notes and never looked at them again.",
+"group": "Banyak"
+},
+{
+"w": "thrifty",
+"pos": "adj.",
+"id": "pandai menghemat",
+"en": "using money wisely",
+"ex": "A *thrifty* cook throws away nothing but the bones.",
+"group": "Hemat dan boros"
+},
+{
+"w": "novel",
+"pos": "adj.",
+"id": "baru dan lain dari yang ada",
+"en": "new and unusual",
+"ex": "The team tried a *novel* approach: they asked the patients.",
+"group": "Baru dan usang"
+},
+{
+"w": "fleeting",
+"pos": "adj.",
+"id": "sekejap",
+"en": "lasting only a moment",
+"ex": "For a *fleeting* moment the clouds opened and we saw the summit.",
+"group": "Sebentar dan bertahan lama"
+},
+{
+"w": "languid",
+"pos": "adj.",
+"id": "lemas dan pelan",
+"en": "slow and relaxed, without energy",
+"ex": "He raised a *languid* hand, which was all the help he offered.",
+"group": "Lesu dan tekun"
+},
+{
+"w": "impetuous",
+"pos": "adj.",
+"id": "bertindak tanpa berpikir",
+"en": "acting quickly without thought",
+"ex": "His *impetuous* offer to buy the boat surprised even him.",
+"group": "Berani dan takut"
+},
+{
+"w": "wary",
+"pos": "adj.",
+"id": "waspada terhadap bahaya",
+"en": "careful of possible danger",
+"ex": "Villagers were *wary* of strangers who asked about the well.",
+"group": "Hati-hati dan teliti"
+},
+{
+"w": "condescending",
+"pos": "adj.",
+"id": "merendahkan dengan berlagak baik",
+"en": "treating others as less able",
+"ex": "His *condescending* explanation was addressed to the woman who had designed the engine.",
+"group": "Sombong dan menjilat"
+},
+{
+"w": "gregarious",
+"pos": "adj.",
+"id": "suka berkumpul",
+"en": "fond of company",
+"ex": "Starlings are *gregarious* birds that roost by the thousand.",
+"group": "Ramah dan bermusuhan"
+},
+{
+"w": "prosaic",
+"pos": "adj.",
+"id": "biasa saja, tanpa daya tarik",
+"en": "ordinary and unimaginative",
+"ex": "The mysterious lights had a *prosaic* cause: a man looking for his keys.",
+"group": "Biasa dan basi"
+},
+{
+"w": "stymie",
+"pos": "v.",
+"id": "membuat buntu",
+"en": "to block completely",
+"ex": "The missing page *stymied* scholars for a century.",
+"group": "Menghambat dan memperlancar"
+},
+{
+"w": "sanguine",
+"pos": "adj.",
+"id": "optimistis",
+"en": "optimistic",
+"ex": "Investors are *sanguine* about a recovery that economists doubt.",
+"group": "Suasana hati"
+},
+{
+"w": "shrewd",
+"pos": "adj.",
+"id": "lihai",
+"en": "having sharp practical judgment",
+"ex": "A *shrewd* negotiator lets the other side speak first.",
+"group": "Cerdas dan bodoh"
+},
+{
+"w": "arbitrary",
+"pos": "adj.",
+"id": "sewenang-wenang, tanpa dasar",
+"en": "based on whim, not reason",
+"ex": "The cutoff of 50 points was *arbitrary*, but someone had to choose a number.",
+"group": "Berpihak dan netral"
+},
+{
+"w": "heterogeneous",
+"pos": "adj.",
+"id": "beraneka ragam",
+"en": "made up of different kinds",
+"ex": "The class was *heterogeneous*: a pilot, two nurses, and a retired judge.",
+"group": "Mirip, berbeda, menyimpang"
+},
+{
+"w": "auspicious",
+"pos": "adj.",
+"id": "membawa pertanda baik",
+"en": "promising success",
+"ex": "Clear skies made an *auspicious* start to the voyage.",
+"group": "Baik dan berbahaya"
+},
+{
+"w": "cogent",
+"pos": "adj.",
+"id": "meyakinkan karena logis",
+"en": "clear, logical, and convincing",
+"ex": "She made a *cogent* case for closing the older of the two plants.",
+"group": "Alasan dan bukti"
+},
+{
+"w": "venerate",
+"pos": "v.",
+"id": "sangat menghormati, hampir memuja",
+"en": "to regard with deep respect",
+"ex": "The villagers *venerate* the old tree and will not cut even its dead branches.",
+"group": "Memuji"
+},
+{
+"w": "deride",
+"pos": "v.",
+"id": "mengejek, menertawakan",
+"en": "to laugh at with contempt",
+"ex": "The plan was *derided* as a fantasy until it worked.",
+"group": "Mengecam"
+},
+{
+"w": "voluble",
+"pos": "adj.",
+"id": "bicara lancar dan tanpa henti",
+"en": "speaking a lot, quickly and easily",
+"ex": "Shy in meetings, he became *voluble* whenever the subject was trains.",
+"group": "Banyak kata"
+},
+{
+"w": "succinct",
+"pos": "adj.",
+"id": "ringkas dan jelas",
+"en": "expressed clearly in few words",
+"ex": "A *succinct* summary at the top saves the reader from the other thirty pages.",
+"group": "Sedikit kata"
+},
+{
+"w": "tenacious",
+"pos": "adj.",
+"id": "gigih, tidak melepaskan",
+"en": "holding on firmly; persistent",
+"ex": "A *tenacious* reporter called the ministry every day for a year.",
+"group": "Keras kepala"
+},
+{
+"w": "erratic",
+"pos": "adj.",
+"id": "tidak teratur, tidak bisa ditebak",
+"en": "irregular and unpredictable",
+"ex": "The bus runs on an *erratic* schedule known only to its driver.",
+"group": "Berubah-ubah"
+},
+{
+"w": "opaque",
+"pos": "adj.",
+"id": "tidak tembus cahaya; tidak jelas",
+"en": "not transparent; hard to understand",
+"ex": "The bank’s fees are so *opaque* that customers cannot compare them.",
+"group": "Sulit dipahami"
+},
+{
+"w": "unequivocal",
+"pos": "adj.",
+"id": "tidak menimbulkan keraguan",
+"en": "leaving no doubt",
+"ex": "The court’s answer was an *unequivocal* no.",
+"group": "Jelas"
+},
+{
+"w": "placate",
+"pos": "v.",
+"id": "menenangkan dengan memberi sesuatu",
+"en": "to calm by giving what is wanted",
+"ex": "The minister offered a delay to *placate* the farmers.",
+"group": "Meredakan"
+},
+{
+"w": "instigate",
+"pos": "v.",
+"id": "memulai atau memprakarsai, sering hal buruk",
+"en": "to cause to begin",
+"ex": "No one knows who *instigated* the quarrel, only who finished it.",
+"group": "Memicu dan memperburuk"
+},
+{
+"w": "validate",
+"pos": "v.",
+"id": "membuktikan sah atau benar",
+"en": "to confirm as sound",
+"ex": "Later experiments *validated* the model that critics had mocked.",
+"group": "Menguatkan"
+},
+{
+"w": "rebut",
+"pos": "v.",
+"id": "membantah dengan alasan",
+"en": "to argue against with evidence",
+"ex": "The defense had one hour to *rebut* the expert’s testimony.",
+"group": "Melemahkan dan membantah"
+},
+{
+"w": "artless",
+"pos": "adj.",
+"id": "wajar, tidak dibuat-buat",
+"en": "natural and simple; without pretense",
+"ex": "The letters are *artless* and, for that reason, moving.",
+"group": "Jujur dan polos"
+},
+{
+"w": "duplicitous",
+"pos": "adj.",
+"id": "bermuka dua",
+"en": "deceitful; saying different things to different people",
+"ex": "The *duplicitous* agent promised the same house to three families.",
+"group": "Palsu dan menipu"
+},
+{
+"w": "sparse",
+"pos": "adj.",
+"id": "jarang, tersebar tipis",
+"en": "thinly spread",
+"ex": "Only *sparse* grass grows above the tree line.",
+"group": "Sedikit"
+},
+{
+"w": "ubiquitous",
+"pos": "adj.",
+"id": "ada di mana-mana",
+"en": "seeming to be everywhere",
+"ex": "Plastic is now *ubiquitous*, even at the bottom of the sea.",
+"group": "Banyak"
+},
+{
+"w": "miserly",
+"pos": "adj.",
+"id": "kikir",
+"en": "hating to spend money",
+"ex": "The *miserly* owner heated only the room in which he slept.",
+"group": "Hemat dan boros"
+},
+{
+"w": "unprecedented",
+"pos": "adj.",
+"id": "belum pernah terjadi",
+"en": "never having happened before",
+"ex": "The river rose to an *unprecedented* height.",
+"group": "Baru dan usang"
+},
+{
+"w": "transitory",
+"pos": "adj.",
+"id": "tidak kekal",
+"en": "not lasting",
+"ex": "Prices jumped, but the rise proved *transitory*.",
+"group": "Sebentar dan bertahan lama"
+},
+{
+"w": "enervate",
+"pos": "v.",
+"id": "melemahkan (bukan “memberi energi”)",
+"en": "to drain of strength",
+"ex": "A week of fever had *enervated* her.",
+"group": "Lesu dan tekun"
+},
+{
+"w": "brazen",
+"pos": "adj.",
+"id": "terang-terangan tanpa malu",
+"en": "bold and without shame",
+"ex": "It was a *brazen* theft, carried out at noon through the front door.",
+"group": "Berani dan takut"
+},
+{
+"w": "chary",
+"pos": "adj.",
+"id": "enggan karena hati-hati",
+"en": "cautious and reluctant",
+"ex": "After two lawsuits he was *chary* of signing anything.",
+"group": "Hati-hati dan teliti"
+},
+{
+"w": "presumptuous",
+"pos": "adj.",
+"id": "lancang",
+"en": "too bold in what one assumes",
+"ex": "It was *presumptuous* to order champagne before the results were known.",
+"group": "Sombong dan menjilat"
+},
+{
+"w": "conciliatory",
+"pos": "adj.",
+"id": "bernada damai",
+"en": "meant to end a disagreement",
+"ex": "A *conciliatory* note arrived with the returned ladder.",
+"group": "Ramah dan bermusuhan"
+},
+{
+"w": "mundane",
+"pos": "adj.",
+"id": "sehari-hari",
+"en": "everyday and practical",
+"ex": "Astronauts spend most of their time on *mundane* tasks such as cleaning filters.",
+"group": "Biasa dan basi"
+},
+{
+"w": "preclude",
+"pos": "v.",
+"id": "membuat mustahil",
+"en": "to make impossible in advance",
+"ex": "A prior engagement *precludes* my attendance.",
+"group": "Menghambat dan memperlancar"
+},
+{
+"w": "buoyant",
+"pos": "adj.",
+"id": "ceria; bisa mengapung",
+"en": "cheerful; able to float",
+"ex": "The good review left the cast in a *buoyant* mood.",
+"group": "Suasana hati"
+},
+{
+"w": "discerning",
+"pos": "adj.",
+"id": "pandai membedakan mutu",
+"en": "showing good judgment about quality",
+"ex": "*Discerning* readers will notice what the author leaves out.",
+"group": "Cerdas dan bodoh"
+},
+{
+"w": "impartial",
+"pos": "adj.",
+"id": "tidak memihak",
+"en": "treating all sides equally",
+"ex": "The rules require an *impartial* chair with no vote.",
+"group": "Berpihak dan netral"
+},
+{
+"w": "disparate",
+"pos": "adj.",
+"id": "sangat berbeda jenisnya",
+"en": "fundamentally different",
+"ex": "The show unites *disparate* objects: a boot, a violin, a map.",
+"group": "Mirip, berbeda, menyimpang"
+},
+{
+"w": "deleterious",
+"pos": "adj.",
+"id": "merusak kesehatan atau mutu",
+"en": "harmful",
+"ex": "Night shifts can have a *deleterious* effect on sleep.",
+"group": "Baik dan berbahaya"
+},
+{
+"w": "tenuous",
+"pos": "adj.",
+"id": "lemah dan rapuh",
+"en": "very weak or thin",
+"ex": "The link between the two crimes is *tenuous*.",
+"group": "Alasan dan bukti"
+},
+{
+"w": "eulogize",
+"pos": "v.",
+"id": "memuji dalam pidato, sering untuk yang sudah meninggal",
+"en": "to praise in a speech, often after a death",
+"ex": "At the service her students *eulogized* a teacher who had never praised herself.",
+"group": "Memuji"
+},
+{
+"w": "rebuke",
+"pos": "v., n.",
+"id": "menegur dengan tajam; teguran",
+"en": "to scold sharply; a sharp criticism",
+"ex": "The judge *rebuked* the lawyer for interrupting the witness.",
+"group": "Mengecam"
+},
+{
+"w": "effusive",
+"pos": "adj.",
+"id": "meluap-luap dalam mengungkapkan perasaan",
+"en": "showing feeling without restraint",
+"ex": "Her *effusive* thanks embarrassed a man who had only held the door.",
+"group": "Banyak kata"
+},
+{
+"w": "pithy",
+"pos": "adj.",
+"id": "pendek tetapi padat isi",
+"en": "brief and full of meaning",
+"ex": "Her *pithy* advice, “measure first,” is painted above the workshop door.",
+"group": "Sedikit kata"
+},
+{
+"w": "dogged",
+"pos": "adj.",
+"id": "pantang menyerah",
+"en": "stubbornly persistent",
+"ex": "Her *dogged* search through parish records finally produced a birth date.",
+"group": "Keras kepala"
+},
+{
+"w": "vacillate",
+"pos": "v.",
+"id": "bimbang, bolak-balik antara dua pilihan",
+"en": "to waver between choices",
+"ex": "The committee *vacillated* until the deadline made the decision for it.",
+"group": "Berubah-ubah"
+},
+{
+"w": "inscrutable",
+"pos": "adj.",
+"id": "tidak bisa ditebak maksudnya",
+"en": "impossible to interpret",
+"ex": "Her *inscrutable* smile told the other players nothing.",
+"group": "Sulit dipahami"
+},
+{
+"w": "conspicuous",
+"pos": "adj.",
+"id": "mencolok",
+"en": "easy to notice",
+"ex": "He was *conspicuous* in a yellow coat among a hundred black ones.",
+"group": "Jelas"
+},
+{
+"w": "appease",
+"pos": "v.",
+"id": "meredakan dengan menuruti tuntutan",
+"en": "to calm by giving in to demands",
+"ex": "Each concession meant to *appease* the general only enlarged his demands.",
+"group": "Meredakan"
+},
+{
+"w": "provoke",
+"pos": "v.",
+"id": "memancing reaksi",
+"en": "to cause a reaction, often anger",
+"ex": "The question was meant to *provoke* thought, not tears.",
+"group": "Memicu dan memperburuk"
+},
+{
+"w": "vindicate",
+"pos": "v.",
+"id": "membuktikan bahwa yang dituduh ternyata benar",
+"en": "to show to have been right",
+"ex": "The discovery of the wreck *vindicated* the old fisherman’s story.",
+"group": "Menguatkan"
+},
+{
+"w": "debunk",
+"pos": "v.",
+"id": "membongkar kebohongan atau mitos",
+"en": "to show that a belief is false",
+"ex": "The book *debunks* the idea that we use only a tenth of our brains.",
+"group": "Melemahkan dan membantah"
+},
+{
+"w": "earnest",
+"pos": "adj.",
+"id": "sungguh-sungguh",
+"en": "serious and sincere",
+"ex": "The *earnest* young clerk took notes even during the jokes.",
+"group": "Jujur dan polos"
+},
+{
+"w": "mendacious",
+"pos": "adj.",
+"id": "suka berbohong",
+"en": "lying, untruthful",
+"ex": "The memoir is lively, charming, and thoroughly *mendacious*.",
+"group": "Palsu dan menipu"
+},
+{
+"w": "negligible",
+"pos": "adj.",
+"id": "begitu kecil sampai bisa diabaikan",
+"en": "too small to matter",
+"ex": "The change in price had a *negligible* effect on sales.",
+"group": "Sedikit"
+},
+{
+"w": "prevalent",
+"pos": "adj.",
+"id": "umum dijumpai",
+"en": "common or widespread",
+"ex": "Malaria was once *prevalent* in the marshes of southern Europe.",
+"group": "Banyak"
+},
+{
+"w": "prodigal",
+"pos": "adj., n.",
+"id": "boros; pemboros",
+"en": "wastefully extravagant; a wasteful person",
+"ex": "The *prodigal* nephew spent a year’s allowance in one weekend.",
+"group": "Hemat dan boros"
+},
+{
+"w": "archaic",
+"pos": "adj.",
+"id": "kuno, dari zaman lampau",
+"en": "very old; no longer in common use",
+"ex": "The oath is still read aloud in *archaic* language.",
+"group": "Baru dan usang"
+},
+{
+"w": "perennial",
+"pos": "adj.",
+"id": "terus berulang atau bertahan bertahun-tahun",
+"en": "lasting or returning year after year",
+"ex": "Parking is a *perennial* complaint at the town meeting.",
+"group": "Sebentar dan bertahan lama"
+},
+{
+"w": "assiduous",
+"pos": "adj.",
+"id": "tekun dan teliti",
+"en": "working with great care and persistence",
+"ex": "An *assiduous* student, he rewrote his notes every evening.",
+"group": "Lesu dan tekun"
+},
+{
+"w": "precipitate",
+"pos": "adj., v.",
+"id": "tergesa-gesa; mempercepat terjadinya",
+"en": "too hasty; to cause to happen suddenly",
+"ex": "A *precipitate* decision to sell cost the family a fortune.",
+"group": "Berani dan takut"
+},
+{
+"w": "meticulous",
+"pos": "adj.",
+"id": "sangat teliti pada rincian",
+"en": "extremely careful about details",
+"ex": "A *meticulous* model of the ship took him eleven years.",
+"group": "Hati-hati dan teliti"
+},
+{
+"w": "ostentatious",
+"pos": "adj.",
+"id": "pamer",
+"en": "meant to attract notice and impress",
+"ex": "The *ostentatious* gate stood in front of a very small house.",
+"group": "Sombong dan menjilat"
+},
+{
+"w": "antagonistic",
+"pos": "adj.",
+"id": "memusuhi",
+"en": "showing active opposition",
+"ex": "The two departments were so *antagonistic* that they used separate elevators.",
+"group": "Ramah dan bermusuhan"
+},
+{
+"w": "pedestrian",
+"pos": "adj.",
+"id": "datar, tidak menarik (bukan “pejalan kaki”)",
+"en": "dull and ordinary",
+"ex": "The acting was brilliant, the script *pedestrian*.",
+"group": "Biasa dan basi"
+},
+{
+"w": "hamper",
+"pos": "v.",
+"id": "merintangi gerak atau kemajuan",
+"en": "to restrict progress",
+"ex": "Heavy coats *hampered* the skaters.",
+"group": "Menghambat dan memperlancar"
+},
+{
+"w": "ebullient",
+"pos": "adj.",
+"id": "penuh semangat meluap",
+"en": "overflowing with enthusiasm",
+"ex": "The *ebullient* winner thanked everyone, including the wrong sponsor.",
+"group": "Suasana hati"
+},
+{
+"w": "erudite",
+"pos": "adj.",
+"id": "sangat berpengetahuan",
+"en": "very learned",
+"ex": "The *erudite* footnotes quote sources in nine languages.",
+"group": "Cerdas dan bodoh"
+},
+{
+"w": "disinterested",
+"pos": "adj.",
+"id": "tanpa kepentingan pribadi (bukan “tidak tertarik”)",
+"en": "having no personal stake",
+"ex": "We need a *disinterested* judge, not one whose brother is competing.",
+"group": "Berpihak dan netral"
+},
+{
+"w": "divergent",
+"pos": "adj.",
+"id": "makin menjauh satu sama lain",
+"en": "moving apart; different",
+"ex": "From the same facts the two teams drew *divergent* conclusions.",
+"group": "Mirip, berbeda, menyimpang"
+},
+{
+"w": "pernicious",
+"pos": "adj.",
+"id": "merusak perlahan dan sering tidak disadari",
+"en": "causing great harm, often gradually",
+"ex": "The rumor was *pernicious* because it was partly true.",
+"group": "Baik dan berbahaya"
+},
+{
+"w": "fallacious",
+"pos": "adj.",
+"id": "berdasarkan penalaran yang salah",
+"en": "based on a mistaken idea",
+"ex": "It is *fallacious* to conclude that the last event was caused by the one before.",
+"group": "Alasan dan bukti"
+},
+{
+"w": "exalt",
+"pos": "v.",
+"id": "mengangkat tinggi derajat atau pujian",
+"en": "to raise high in rank or praise",
+"ex": "The poem *exalts* ordinary labor above the deeds of kings.",
+"group": "Memuji"
+},
+{
+"w": "reproach",
+"pos": "v., n.",
+"id": "menyalahkan dengan rasa kecewa",
+"en": "to express disappointment or blame",
+"ex": "She *reproached* her brother for having told no one that he was ill.",
+"group": "Mengecam"
+},
+{
+"w": "bombastic",
+"pos": "adj.",
+"id": "bergaya hebat tetapi kosong",
+"en": "high-sounding but with little meaning",
+"ex": "The general’s *bombastic* speech promised victory by Friday.",
+"group": "Banyak kata"
+},
+{
+"w": "concise",
+"pos": "adj.",
+"id": "ringkas tanpa kehilangan isi",
+"en": "brief but complete",
+"ex": "Good instructions are *concise* enough to read while holding the tool.",
+"group": "Sedikit kata"
+},
+{
+"w": "adamant",
+"pos": "adj.",
+"id": "bersikukuh",
+"en": "refusing to change one’s mind",
+"ex": "He was *adamant* that he had locked the door.",
+"group": "Keras kepala"
+},
+{
+"w": "ambivalent",
+"pos": "adj.",
+"id": "punya dua perasaan yang bertentangan (bukan “tidak peduli”)",
+"en": "having mixed feelings",
+"ex": "She was *ambivalent* about the promotion, which meant more money and no more fieldwork.",
+"group": "Berubah-ubah"
+},
+{
+"w": "enigmatic",
+"pos": "adj.",
+"id": "penuh teka-teki",
+"en": "puzzling, mysterious",
+"ex": "The *enigmatic* last line has produced forty years of essays.",
+"group": "Sulit dipahami"
+},
+{
+"w": "palpable",
+"pos": "adj.",
+"id": "begitu nyata sampai terasa",
+"en": "so strong that it can almost be felt",
+"ex": "The tension in the waiting room was *palpable*.",
+"group": "Jelas"
+},
+{
+"w": "ameliorate",
+"pos": "v.",
+"id": "memperbaiki keadaan yang buruk",
+"en": "to make a bad situation better",
+"ex": "Better drains *ameliorated* conditions in the old quarter.",
+"group": "Meredakan"
+},
+{
+"w": "engender",
+"pos": "v.",
+"id": "menimbulkan",
+"en": "to give rise to",
+"ex": "Secrecy *engenders* suspicion even when there is nothing to hide.",
+"group": "Memicu dan memperburuk"
+},
+{
+"w": "endorse",
+"pos": "v.",
+"id": "menyatakan dukungan",
+"en": "to declare support for",
+"ex": "The paper refused to *endorse* either candidate.",
+"group": "Menguatkan"
+},
+{
+"w": "impugn",
+"pos": "v.",
+"id": "meragukan kejujuran atau niat orang",
+"en": "to attack as false or dishonest",
+"ex": "I question his figures, but I do not *impugn* his motives.",
+"group": "Melemahkan dan membantah"
+},
+{
+"w": "naive",
+"pos": "adj.",
+"id": "lugu, kurang pengalaman",
+"en": "lacking experience or judgment",
+"ex": "It would be *naive* to think that the rule will enforce itself.",
+"group": "Jujur dan polos"
+},
+{
+"w": "feign",
+"pos": "v.",
+"id": "berpura-pura",
+"en": "to pretend to have a feeling or illness",
+"ex": "She *feigned* surprise at the party she had helped to plan.",
+"group": "Palsu dan menipu"
+},
+{
+"w": "modicum",
+"pos": "n.",
+"id": "sejumlah kecil",
+"en": "a small amount",
+"ex": "Anyone with a *modicum* of patience can learn to bake bread.",
+"group": "Sedikit"
+},
+{
+"w": "prolific",
+"pos": "adj.",
+"id": "sangat produktif",
+"en": "producing a great deal",
+"ex": "The *prolific* novelist finished two books in the year she broke her arm.",
+"group": "Banyak"
+},
+{
+"w": "profligate",
+"pos": "adj.",
+"id": "boros tanpa kendali",
+"en": "recklessly wasteful",
+"ex": "Decades of *profligate* use have emptied the aquifer.",
+"group": "Hemat dan boros"
+},
+{
+"w": "antiquated",
+"pos": "adj.",
+"id": "ketinggalan zaman",
+"en": "old-fashioned and no longer useful",
+"ex": "Clerks entered the data twice because the *antiquated* system had no memory.",
+"group": "Baru dan usang"
+},
+{
+"w": "enduring",
+"pos": "adj.",
+"id": "bertahan lama",
+"en": "lasting over time",
+"ex": "The bridge is the city’s most *enduring* symbol.",
+"group": "Sebentar dan bertahan lama"
+},
+{
+"w": "diligent",
+"pos": "adj.",
+"id": "rajin",
+"en": "careful and hard-working",
+"ex": "*Diligent* inspection found the crack before the flood did.",
+"group": "Lesu dan tekun"
+},
+{
+"w": "timorous",
+"pos": "adj.",
+"id": "penakut",
+"en": "nervous and easily frightened",
+"ex": "A *timorous* knock was followed by a very small visitor.",
+"group": "Berani dan takut"
+},
+{
+"w": "scrupulous",
+"pos": "adj.",
+"id": "sangat jujur dan cermat",
+"en": "careful to do what is right and exact",
+"ex": "She was *scrupulous* about returning borrowed pens.",
+"group": "Hati-hati dan teliti"
+},
+{
+"w": "unassuming",
+"pos": "adj.",
+"id": "rendah hati, tidak menonjolkan diri",
+"en": "modest",
+"ex": "The *unassuming* man in the corner turned out to have written the opera.",
+"group": "Sombong dan menjilat"
+},
+{
+"w": "belligerent",
+"pos": "adj.",
+"id": "suka menantang berkelahi",
+"en": "eager to fight",
+"ex": "A *belligerent* customer demanded to see the owner’s owner.",
+"group": "Ramah dan bermusuhan"
+},
+{
+"w": "insipid",
+"pos": "adj.",
+"id": "hambar",
+"en": "lacking flavor or interest",
+"ex": "The *insipid* tea matched the conversation.",
+"group": "Biasa dan basi"
+},
+{
+"w": "obviate",
+"pos": "v.",
+"id": "membuat sesuatu tidak perlu lagi",
+"en": "to remove the need for",
+"ex": "A good label *obviates* a long explanation.",
+"group": "Menghambat dan memperlancar"
+},
+{
+"w": "equanimity",
+"pos": "n.",
+"id": "ketenangan batin",
+"en": "calmness, even under stress",
+"ex": "She read the insults with *equanimity* and corrected their spelling.",
+"group": "Suasana hati"
+},
+{
+"w": "obtuse",
+"pos": "adj.",
+"id": "lamban memahami",
+"en": "slow to understand",
+"ex": "He was either *obtuse* or pretending not to see the hint.",
+"group": "Cerdas dan bodoh"
+},
+{
+"w": "dispassionate",
+"pos": "adj.",
+"id": "tidak terbawa perasaan",
+"en": "not influenced by emotion",
+"ex": "A *dispassionate* look at the accounts showed that the shop could not survive.",
+"group": "Berpihak dan netral"
+},
+{
+"w": "discrepancy",
+"pos": "n.",
+"id": "ketidakcocokan antara dua hal",
+"en": "a difference between things that should match",
+"ex": "A *discrepancy* of one dollar kept the accountants until midnight.",
+"group": "Mirip, berbeda, menyimpang"
+},
+{
+"w": "noxious",
+"pos": "adj.",
+"id": "beracun",
+"en": "poisonous or very harmful",
+"ex": "*Noxious* fumes drove the workers out of the tunnel.",
+"group": "Baik dan berbahaya"
+},
+{
+"w": "paradox",
+"pos": "n.",
+"id": "pernyataan yang tampak bertentangan tetapi bisa benar",
+"en": "a statement that seems contradictory but may be true",
+"ex": "It is a *paradox* that adding a road can slow the traffic.",
+"group": "Alasan dan bukti"
+},
+{
+"w": "tout",
+"pos": "v.",
+"id": "menggembar-gemborkan",
+"en": "to praise something in order to sell or promote it",
+"ex": "The label *touts* the drink as a cure for tiredness, though the evidence is thin.",
+"group": "Memuji"
+},
+{
+"w": "excoriate",
+"pos": "v.",
+"id": "mengecam habis-habisan",
+"en": "to criticize with extreme harshness",
+"ex": "The editorial *excoriated* officials who had known of the leak for years.",
+"group": "Mengecam"
+},
+{
+"w": "grandiloquent",
+"pos": "adj.",
+"id": "berbahasa muluk-muluk",
+"en": "using grand language to impress",
+"ex": "His *grandiloquent* toast compared the office party to the fall of Troy.",
+"group": "Banyak kata"
+},
+{
+"w": "curt",
+"pos": "adj.",
+"id": "pendek dan tidak ramah",
+"en": "rudely brief",
+"ex": "A *curt* “no” ended the interview.",
+"group": "Sedikit kata"
+},
+{
+"w": "intractable",
+"pos": "adj.",
+"id": "sulit diatasi atau dikendalikan",
+"en": "hard to solve or manage",
+"ex": "Traffic is the city’s most *intractable* problem.",
+"group": "Keras kepala"
+},
+{
+"w": "malleable",
+"pos": "adj.",
+"id": "mudah dibentuk atau dipengaruhi",
+"en": "easily shaped or influenced",
+"ex": "Memory is more *malleable* than most witnesses believe.",
+"group": "Berubah-ubah"
+},
+{
+"w": "convoluted",
+"pos": "adj.",
+"id": "berbelit-belit",
+"en": "overly complicated",
+"ex": "The plot is so *convoluted* that the program includes a diagram.",
+"group": "Sulit dipahami"
+},
+{
+"w": "overt",
+"pos": "adj.",
+"id": "terbuka, tidak disembunyikan",
+"en": "done openly",
+"ex": "There was no *overt* quarrel, only a long silence.",
+"group": "Jelas"
+},
+{
+"w": "temper",
+"pos": "v.",
+"id": "melunakkan, mengimbangi",
+"en": "to moderate",
+"ex": "The review *tempers* its praise with two serious doubts.",
+"group": "Meredakan"
+},
+{
+"w": "galvanize",
+"pos": "v.",
+"id": "menggerakkan orang untuk bertindak",
+"en": "to shock into action",
+"ex": "The photograph *galvanized* a public that statistics had failed to move.",
+"group": "Memicu dan memperburuk"
+},
+{
+"w": "espouse",
+"pos": "v.",
+"id": "menganut dan membela suatu gagasan",
+"en": "to adopt and support a cause",
+"ex": "He *espoused* simplicity from a house with eleven bathrooms.",
+"group": "Menguatkan"
+},
+{
+"w": "discredit",
+"pos": "v.",
+"id": "merusak kepercayaan terhadap",
+"en": "to damage the reputation of",
+"ex": "One forged letter *discredited* the whole collection.",
+"group": "Melemahkan dan membantah"
+},
+{
+"w": "credulous",
+"pos": "adj.",
+"id": "mudah percaya",
+"en": "too ready to believe",
+"ex": "The seller of miracle pills depends on *credulous* buyers.",
+"group": "Jujur dan polos"
+},
+{
+"w": "dissemble",
+"pos": "v.",
+"id": "menyembunyikan perasaan atau niat yang sebenarnya",
+"en": "to hide one’s real motives or feelings",
+"ex": "A poor liar, he could not *dissemble* his pleasure at the news.",
+"group": "Palsu dan menipu"
+},
+{
+"w": "deficient",
+"pos": "adj.",
+"id": "kurang dalam sesuatu yang diperlukan",
+"en": "lacking something necessary",
+"ex": "The soil is *deficient* in iron, and the leaves have turned yellow.",
+"group": "Sedikit"
+},
+{
+"w": "myriad",
+"pos": "adj., n.",
+"id": "tak terhitung banyaknya",
+"en": "countless; a very large number",
+"ex": "The reef shelters *myriad* species in an area the size of a football field.",
+"group": "Banyak"
+},
+{
+"w": "extravagant",
+"pos": "adj.",
+"id": "berlebihan dalam pengeluaran atau klaim",
+"en": "spending or claiming too much",
+"ex": "The *extravagant* wedding cost more than the house.",
+"group": "Hemat dan boros"
+},
+{
+"w": "obsolete",
+"pos": "adj.",
+"id": "sudah tidak dipakai",
+"en": "out of use",
+"ex": "The map became *obsolete* the day the new border was drawn.",
+"group": "Baru dan usang"
+},
+{
+"w": "immutable",
+"pos": "adj.",
+"id": "tidak bisa berubah",
+"en": "unable to be changed",
+"ex": "Borders that look *immutable* on a map were often drawn within living memory.",
+"group": "Sebentar dan bertahan lama"
+},
+{
+"w": "sedulous",
+"pos": "adj.",
+"id": "tekun tanpa kenal lelah",
+"en": "showing constant effort",
+"ex": "Her *sedulous* attention to detail delayed the book and saved it.",
+"group": "Lesu dan tekun"
+},
+{
+"w": "diffident",
+"pos": "adj.",
+"id": "pemalu karena kurang percaya diri",
+"en": "shy from lack of confidence",
+"ex": "Too *diffident* to interrupt, she let the error stand.",
+"group": "Berani dan takut"
+},
+{
+"w": "fastidious",
+"pos": "adj.",
+"id": "rewel soal kebersihan atau rincian",
+"en": "hard to please; very concerned with neatness",
+"ex": "The *fastidious* guest wiped his fork before every course.",
+"group": "Hati-hati dan teliti"
+},
+{
+"w": "deferential",
+"pos": "adj.",
+"id": "hormat dan menurut",
+"en": "showing respect",
+"ex": "The students were *deferential* to a professor who would have preferred an argument.",
+"group": "Sombong dan menjilat"
+},
+{
+"w": "contentious",
+"pos": "adj.",
+"id": "menimbulkan perdebatan; suka berdebat",
+"en": "causing or fond of argument",
+"ex": "The most *contentious* item was left for the end of the meeting.",
+"group": "Ramah dan bermusuhan"
+},
+{
+"w": "quotidian",
+"pos": "adj.",
+"id": "harian, biasa",
+"en": "daily; ordinary",
+"ex": "The diary records *quotidian* matters: bread, rain, a broken shoe.",
+"group": "Biasa dan basi"
+},
+{
+"w": "facilitate",
+"pos": "v.",
+"id": "mempermudah",
+"en": "to make easier",
+"ex": "The new dock *facilitates* the loading of small boats.",
+"group": "Menghambat dan memperlancar"
+},
+{
+"w": "imperturbable",
+"pos": "adj.",
+"id": "tidak mudah terusik",
+"en": "not easily upset",
+"ex": "The *imperturbable* conductor went on after the lights failed.",
+"group": "Suasana hati"
+},
+{
+"w": "fatuous",
+"pos": "adj.",
+"id": "bodoh tetapi puas diri",
+"en": "silly and pointless",
+"ex": "A *fatuous* remark about the weather ended the debate on climate.",
+"group": "Cerdas dan bodoh"
+},
+{
+"w": "equitable",
+"pos": "adj.",
+"id": "adil",
+"en": "fair and just",
+"ex": "The sisters reached an *equitable* division of the farm.",
+"group": "Berpihak dan netral"
+},
+{
+"w": "incongruous",
+"pos": "adj.",
+"id": "tidak pada tempatnya",
+"en": "out of place",
+"ex": "The plastic chair looked *incongruous* among the marble statues.",
+"group": "Mirip, berbeda, menyimpang"
+},
+{
+"w": "insidious",
+"pos": "adj.",
+"id": "bekerja diam-diam dan berbahaya",
+"en": "harmful in a slow, hidden way",
+"ex": "Rust is an *insidious* enemy of old ships.",
+"group": "Baik dan berbahaya"
+},
+{
+"w": "corollary",
+"pos": "n.",
+"id": "akibat yang langsung mengikuti",
+"en": "something that follows naturally from another",
+"ex": "Higher wages were a *corollary* of the shortage of workers.",
+"group": "Alasan dan bukti"
+},
+{
+"w": "hail",
+"pos": "v.",
+"id": "menyambut sebagai sesuatu yang hebat",
+"en": "to greet or praise as something excellent",
+"ex": "Critics *hailed* the debut as the start of a major career.",
+"group": "Memuji"
+},
+{
+"w": "lambaste",
+"pos": "v.",
+"id": "menghantam dengan kritik",
+"en": "to criticize harshly",
+"ex": "Fans *lambasted* the coach for resting his best player.",
+"group": "Mengecam"
+},
+{
+"w": "digress",
+"pos": "v.",
+"id": "menyimpang dari pokok pembicaraan",
+"en": "to wander from the main subject",
+"ex": "The lecturer *digressed* so often that the syllabus was never finished.",
+"group": "Banyak kata"
+},
+{
+"w": "brusque",
+"pos": "adj.",
+"id": "kasar karena tergesa-gesa",
+"en": "abrupt in manner",
+"ex": "The doctor was *brusque* with visitors but endlessly patient with the sick.",
+"group": "Sedikit kata"
+},
+{
+"w": "inexorable",
+"pos": "adj.",
+"id": "tidak bisa dihentikan atau dibujuk",
+"en": "impossible to stop or persuade",
+"ex": "The *inexorable* advance of the dunes has buried three villages.",
+"group": "Keras kepala"
+},
+{
+"w": "protean",
+"pos": "adj.",
+"id": "bisa berubah ke banyak bentuk",
+"en": "able to take many forms",
+"ex": "A *protean* actor, he played a king, a thief, and a tree in one season.",
+"group": "Berubah-ubah"
+},
+{
+"w": "tortuous",
+"pos": "adj.",
+"id": "berliku-liku (bukan *torturous*, “menyiksa”)",
+"en": "full of twists and turns",
+"ex": "A *tortuous* mountain road connects the two villages.",
+"group": "Sulit dipahami"
+},
+{
+"w": "perspicuous",
+"pos": "adj.",
+"id": "diungkapkan dengan sangat jelas",
+"en": "clearly expressed",
+"ex": "The proof is long but *perspicuous*, with every step explained.",
+"group": "Jelas"
+},
+{
+"w": "palliate",
+"pos": "v.",
+"id": "meringankan gejala tanpa menyembuhkan",
+"en": "to ease without curing",
+"ex": "The subsidy *palliates* the shortage but does nothing about its cause.",
+"group": "Meredakan"
+},
+{
+"w": "goad",
+"pos": "v.",
+"id": "memanas-manasi sampai bertindak",
+"en": "to provoke into action",
+"ex": "His sisters *goaded* him into entering the race.",
+"group": "Memicu dan memperburuk"
+},
+{
+"w": "champion",
+"pos": "v., n.",
+"id": "memperjuangkan; pembela",
+"en": "to fight for a cause; a defender",
+"ex": "She *championed* night schools long before they were popular.",
+"group": "Menguatkan"
+},
+{
+"w": "contravene",
+"pos": "v.",
+"id": "melanggar atau bertentangan dengan aturan",
+"en": "to go against a rule or law",
+"ex": "The new fence *contravenes* a rule that no one had enforced since 1950.",
+"group": "Melemahkan dan membantah"
+},
+{
+"w": "gullible",
+"pos": "adj.",
+"id": "mudah ditipu",
+"en": "easily tricked",
+"ex": "He was *gullible* enough to buy the same bridge twice.",
+"group": "Jujur dan polos"
+},
+{
+"w": "chicanery",
+"pos": "n.",
+"id": "tipu muslihat",
+"en": "the use of tricks to deceive",
+"ex": "The election was won by *chicanery*, not by votes.",
+"group": "Palsu dan menipu"
+},
+{
+"w": "attenuate",
+"pos": "v.",
+"id": "melemahkan atau menipiskan",
+"en": "to weaken or make thin",
+"ex": "Distance *attenuates* the signal until only noise is left.",
+"group": "Sedikit"
+},
+{
+"w": "rife",
+"pos": "adj.",
+"id": "merajalela, biasanya hal buruk",
+"en": "widespread, usually of something bad",
+"ex": "The office was *rife* with rumors of a sale.",
+"group": "Banyak"
+},
+{
+"w": "lavish",
+"pos": "adj., v.",
+"id": "mewah, tidak tanggung-tanggung; memberi dengan royal",
+"en": "rich and generous; to give in great amounts",
+"ex": "Guests expecting soup were given a *lavish* dinner of nine courses.",
+"group": "Hemat dan boros"
+},
+{
+"w": "anachronism",
+"pos": "n.",
+"id": "sesuatu yang tidak sesuai zamannya",
+"en": "something out of its proper time",
+"ex": "A wristwatch in a film about Rome is an *anachronism*.",
+"group": "Baru dan usang"
+},
+{
+"w": "perpetual",
+"pos": "adj.",
+"id": "terus-menerus",
+"en": "never ending",
+"ex": "The lighthouse keeper lived in *perpetual* wind.",
+"group": "Sebentar dan bertahan lama"
+},
+{
+"w": "industrious",
+"pos": "adj.",
+"id": "giat bekerja (bukan *industrial*)",
+"en": "hard-working",
+"ex": "The *industrious* baker had finished his day before ours began.",
+"group": "Lesu dan tekun"
+},
+{
+"w": "craven",
+"pos": "adj.",
+"id": "pengecut",
+"en": "contemptibly cowardly",
+"ex": "The *craven* captain was the first into the lifeboat.",
+"group": "Berani dan takut"
+},
+{
+"w": "punctilious",
+"pos": "adj.",
+"id": "sangat patuh pada aturan dan tata krama",
+"en": "strict about rules and good form",
+"ex": "The *punctilious* ambassador never sat before his host.",
+"group": "Hati-hati dan teliti"
+},
+{
+"w": "obsequious",
+"pos": "adj.",
+"id": "menjilat",
+"en": "too eager to please",
+"ex": "The *obsequious* clerk laughed before the manager had finished the joke.",
+"group": "Sombong dan menjilat"
+},
+{
+"w": "acrimonious",
+"pos": "adj.",
+"id": "penuh kepahitan dan amarah",
+"en": "bitter and angry",
+"ex": "After an *acrimonious* divorce they divided even the spoons.",
+"group": "Ramah dan bermusuhan"
+},
+{
+"w": "vapid",
+"pos": "adj.",
+"id": "kosong, tidak merangsang pikiran",
+"en": "dull and empty of ideas",
+"ex": "A *vapid* interview revealed only the actor’s favorite color.",
+"group": "Biasa dan basi"
+},
+{
+"w": "expedite",
+"pos": "v.",
+"id": "mempercepat",
+"en": "to speed up",
+"ex": "For a fee the office will *expedite* your passport.",
+"group": "Menghambat dan memperlancar"
+},
+{
+"w": "stoic",
+"pos": "adj.",
+"id": "menahan derita tanpa mengeluh",
+"en": "enduring pain without complaint",
+"ex": "He was *stoic* about the injury and furious about the parking ticket.",
+"group": "Suasana hati"
+},
+{
+"w": "inane",
+"pos": "adj.",
+"id": "konyol, tidak ada artinya",
+"en": "silly; lacking sense",
+"ex": "The host filled the delay with *inane* chatter.",
+"group": "Cerdas dan bodoh"
+},
+{
+"w": "exonerate",
+"pos": "v.",
+"id": "membebaskan dari tuduhan",
+"en": "to clear of blame",
+"ex": "New tests *exonerated* a man who had spent nine years in prison.",
+"group": "Berpihak dan netral"
+},
+{
+"w": "anomalous",
+"pos": "adj.",
+"id": "menyimpang dari yang biasa",
+"en": "different from what is expected",
+"ex": "One *anomalous* result sent the team back to check its thermometer.",
+"group": "Mirip, berbeda, menyimpang"
+},
+{
+"w": "detrimental",
+"pos": "adj.",
+"id": "merugikan",
+"en": "causing harm",
+"ex": "Too much water is as *detrimental* to the plant as too little.",
+"group": "Baik dan berbahaya"
+},
+{
+"w": "plausible",
+"pos": "adj.",
+"id": "masuk akal, bisa jadi benar",
+"en": "seeming reasonable or likely",
+"ex": "His story was *plausible* until he mentioned the snow in July.",
+"group": "Alasan dan bukti"
+},
+{
+"w": "panegyric",
+"pos": "n.",
+"id": "pujian panjang dan resmi, sering berlebihan",
+"en": "a formal speech or text of high praise",
+"ex": "What was billed as a biography turned out to be a 400-page *panegyric*.",
+"group": "Memuji"
+},
+{
+"w": "vilify",
+"pos": "v.",
+"id": "menjelek-jelekkan, membuat tampak jahat",
+"en": "to say cruel things so that someone seems wicked",
+"ex": "He was *vilified* in the press for a decision that most experts now defend.",
+"group": "Mengecam"
+},
+{
+"w": "circumlocution",
+"pos": "n.",
+"id": "cara bicara berputar-putar",
+"en": "an indirect way of saying something",
+"ex": "After ten minutes of *circumlocution* the clerk admitted that the file was lost.",
+"group": "Banyak kata"
+},
+{
+"w": "tacit",
+"pos": "adj.",
+"id": "dipahami tanpa diucapkan",
+"en": "understood without being said",
+"ex": "There was a *tacit* agreement that no one would mention the election.",
+"group": "Sedikit kata"
+},
+{
+"w": "dogmatic",
+"pos": "adj.",
+"id": "yakin pendapatnya pasti benar tanpa mau menimbang bukti",
+"en": "asserting opinions as if they were facts",
+"ex": "A *dogmatic* teacher answers questions that no one is allowed to ask.",
+"group": "Keras kepala"
+},
+{
+"w": "whimsical",
+"pos": "adj.",
+"id": "jenaka dan semaunya",
+"en": "playful and fanciful",
+"ex": "The *whimsical* clock tower chimes thirteen times on New Year’s Eve.",
+"group": "Berubah-ubah"
+},
+{
+"w": "ambiguous",
+"pos": "adj.",
+"id": "punya lebih dari satu arti",
+"en": "open to more than one interpretation",
+"ex": "The *ambiguous* clause kept two law firms busy for a year.",
+"group": "Sulit dipahami"
+},
+{
+"w": "pellucid",
+"pos": "adj.",
+"id": "sebening kristal; sangat jelas",
+"en": "transparently clear",
+"ex": "Her *pellucid* prose makes tax law almost pleasant.",
+"group": "Jelas"
+},
+{
+"w": "allay",
+"pos": "v.",
+"id": "meredakan rasa takut atau curiga",
+"en": "to calm fear or doubt",
+"ex": "The pilot’s steady voice *allayed* the passengers’ fears.",
+"group": "Meredakan"
+},
+{
+"w": "compound",
+"pos": "v.",
+"id": "menambah parah",
+"en": "to make worse by adding to",
+"ex": "She *compounded* the error by denying it.",
+"group": "Memicu dan memperburuk"
+},
+{
+"w": "underscore",
+"pos": "v.",
+"id": "menegaskan pentingnya",
+"en": "to emphasize",
+"ex": "The blackout *underscored* the need for a second power line.",
+"group": "Menguatkan"
+},
+{
+"w": "gainsay",
+"pos": "v.",
+"id": "menyangkal",
+"en": "to deny or contradict",
+"ex": "No one can *gainsay* the skill with which the roof was built.",
+"group": "Melemahkan dan membantah"
+},
+{
+"w": "veracious",
+"pos": "adj.",
+"id": "jujur, selalu berkata benar",
+"en": "truthful",
+"ex": "A *veracious* witness will sometimes say, “I do not remember.”",
+"group": "Jujur dan polos"
+},
+{
+"w": "surreptitious",
+"pos": "adj.",
+"id": "diam-diam supaya tidak ketahuan",
+"en": "done secretly",
+"ex": "He cast a *surreptitious* glance at his watch.",
+"group": "Palsu dan menipu"
+},
+{
+"w": "exiguous",
+"pos": "adj.",
+"id": "sangat sedikit",
+"en": "very small in amount",
+"ex": "The family lived on the *exiguous* income of a part-time tailor.",
+"group": "Sedikit"
+},
+{
+"w": "superfluous",
+"pos": "adj.",
+"id": "berlebih dan tidak perlu",
+"en": "more than is needed",
+"ex": "Every *superfluous* word was cut, and the poem lost half its length.",
+"group": "Banyak"
+},
+{
+"w": "munificent",
+"pos": "adj.",
+"id": "sangat murah hati",
+"en": "extremely generous",
+"ex": "A *munificent* gift allowed the library to open on Sundays.",
+"group": "Hemat dan boros"
+},
+{
+"w": "outmoded",
+"pos": "adj.",
+"id": "sudah tidak mengikuti zaman",
+"en": "no longer fashionable or useful",
+"ex": "The factory closed because its machines were *outmoded*.",
+"group": "Baru dan usang"
+},
+{
+"w": "inveterate",
+"pos": "adj.",
+"id": "sudah mendarah daging, untuk kebiasaan",
+"en": "firmly established by long habit",
+"ex": "An *inveterate* collector, she could not pass a market without stopping.",
+"group": "Sebentar dan bertahan lama"
+},
+{
+"w": "indefatigable",
+"pos": "adj.",
+"id": "tidak pernah lelah",
+"en": "never tiring",
+"ex": "The *indefatigable* campaigner knocked on every door in the district.",
+"group": "Lesu dan tekun"
+},
+{
+"w": "trepidation",
+"pos": "n.",
+"id": "rasa cemas akan sesuatu yang akan terjadi",
+"en": "fear about something that may happen",
+"ex": "With some *trepidation* he opened the envelope.",
+"group": "Berani dan takut"
+},
+{
+"w": "vigilant",
+"pos": "adj.",
+"id": "selalu waspada",
+"en": "watchful for danger",
+"ex": "*Vigilant* neighbors noticed the smoke within minutes.",
+"group": "Hati-hati dan teliti"
+},
+{
+"w": "sycophant",
+"pos": "n.",
+"id": "penjilat",
+"en": "a person who flatters to gain favor",
+"ex": "Surrounded by *sycophants*, the king learned of the defeat last.",
+"group": "Sombong dan menjilat"
+},
+{
+"w": "truculent",
+"pos": "adj.",
+"id": "garang dan siap berkelahi",
+"en": "quick to argue or fight",
+"ex": "The *truculent* goat guarded the gate better than any lock.",
+"group": "Ramah dan bermusuhan"
+},
+{
+"w": "derivative",
+"pos": "adj.",
+"id": "meniru karya lain",
+"en": "copied from others; unoriginal",
+"ex": "His early paintings are skillful but *derivative*.",
+"group": "Biasa dan basi"
+},
+{
+"w": "foster",
+"pos": "v.",
+"id": "menumbuhkan, mendorong",
+"en": "to encourage the growth of",
+"ex": "Shared meals *foster* trust better than meetings do.",
+"group": "Menghambat dan memperlancar"
+},
+{
+"w": "phlegmatic",
+"pos": "adj.",
+"id": "tenang dan sulit tergugah",
+"en": "calm and slow to show feeling",
+"ex": "The *phlegmatic* butler announced the fire as if it were lunch.",
+"group": "Suasana hati"
+},
+{
+"w": "myopic",
+"pos": "adj.",
+"id": "rabun jauh; berpikiran pendek",
+"en": "nearsighted; lacking foresight",
+"ex": "Cutting the repair budget was a *myopic* way to save money.",
+"group": "Cerdas dan bodoh"
+},
+{
+"w": "exculpate",
+"pos": "v.",
+"id": "membuktikan tidak bersalah",
+"en": "to show to be free of guilt",
+"ex": "The recording *exculpates* the driver and accuses the traffic light.",
+"group": "Berpihak dan netral"
+},
+{
+"w": "eclectic",
+"pos": "adj.",
+"id": "mengambil dari banyak sumber",
+"en": "drawn from many different sources",
+"ex": "Her *eclectic* library puts poetry beside plumbing.",
+"group": "Mirip, berbeda, menyimpang"
+},
+{
+"w": "ominous",
+"pos": "adj.",
+"id": "pertanda buruk",
+"en": "suggesting that something bad will happen",
+"ex": "An *ominous* crack ran from the window to the floor.",
+"group": "Baik dan berbahaya"
+},
+{
+"w": "pragmatic",
+"pos": "adj.",
+"id": "mementingkan yang bisa dilaksanakan",
+"en": "practical; guided by results",
+"ex": "A *pragmatic* builder uses the wood that is at hand.",
+"group": "Alasan dan bukti"
+}
+]

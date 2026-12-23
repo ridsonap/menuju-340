@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 import { KINDS, kindOf } from '../js/lib/kinds.js';
+import { inline } from '../js/lib/rich.js';
 import { SECTIONS } from '../js/lib/score.js';
 import { checkOrder, checkQuestion, lopsided, wordy } from './bank-rules.mjs';
 
@@ -67,4 +68,36 @@ test('no question is asked twice', () => {
   assert.equal(new Set(asked).size, asked.length);
   const texts = banks.flatMap(b => Object.values(b.passages).map(p => p.text));
   assert.equal(new Set(texts).size, texts.length);
+});
+
+test('every word has a meaning and an example that uses it', () => {
+  const words = read('words');
+  assert.equal(new Set(words.map(x => x.w)).size, words.length);
+  for (const { w, pos, id, en, ex, group } of words) {
+    assert.ok([w, pos, id, en, ex, group].every(x => typeof x === 'string' && x.trim()), w);
+    const shown = /<i>(.+?)<\/i>/.exec(inline(ex))?.[1].toLowerCase();
+    assert.ok(shown?.startsWith(w.slice(0, Math.min(5, w.length - 1))), `${w}: ${ex}`);
+  }
+});
+
+test('new cards never bring two words of the same meaning group on one day', () => {
+  const words = read('words'), groups = new Set(words.map(x => x.group));
+  assert.ok(words.length >= 300 && groups.size >= 30);
+  for (let i = 0; i + 30 <= words.length; i++) assert.equal(new Set(words.slice(i, i + 30).map(x => x.group)).size, 30, words[i].w);
+});
+
+test('essay topics are complete and every mock test has one', () => {
+  const essays = read('essays');
+  assert.equal(essays.length, 10);
+  for (const { id, statement, task, angles } of essays) assert.ok(id && statement && task && angles.length >= 2, id);
+  for (const p of packs) assert.ok(essays.some(e => e.id === p.essay), p.id);
+});
+
+test('texts use typographic quotes and no em dash', () => {
+  const folder = new URL('../bank/', import.meta.url);
+  for (const file of readdirSync(folder)) {
+    const texts = [];
+    JSON.parse(readFileSync(new URL(file, folder), 'utf8'), (key, value) => { if (typeof value === 'string' && key !== 'body') texts.push(value); return value; });
+    assert.deepEqual(texts.filter(t => /[\u2013\u2014"]|\w'\w/.test(t.replace(/`[^`]*`/g, ''))), [], file);
+  }
 });
