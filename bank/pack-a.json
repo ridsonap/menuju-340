@@ -1,0 +1,2163 @@
+{
+ "id": "a",
+ "order": [
+  "v",
+  "q"
+ ],
+ "essay": "issue-01",
+ "passages": {
+  "a-p1": {
+   "text": "Bees that bite through the base of a flower to reach its nectar, bypassing the pollen entirely, have long been called “nectar robbers,” and ecologists assumed that the plants they visit simply lose out. Field studies complicate this picture. In some species, robbed flowers contain so little nectar that legitimate pollinators stay only briefly and fly longer distances between plants. Because pollen carried to a distant, unrelated plant tends to produce more vigorous seeds than pollen moved between neighboring flowers of the same plant, robbery can, under certain conditions, improve the quality of a plant’s offspring even as it reduces their number. Whether a given plant gains or loses on balance therefore depends on details that the word “robber” encourages us to overlook."
+  },
+  "a-p2": {
+   "text": "Histories of standard time usually credit the railways: trains needed a common clock, so towns gave up their local noons.¦ The account is not wrong, but it leaves out how unevenly the change was received.¦ In many towns, two clocks hung side by side for decades, one showing railway time and the other the time by the sun, and residents moved between them without apparent confusion.¦ What finally retired the second clock was often not the train but the courtroom.¦ Once contracts, licensing hours, and insurance policies came to be disputed over a matter of minutes, judges had to decide which noon the law recognized, and legislatures eventually decided it for them.¦ Seen in this light, standard time was less a technical solution that spread because it was useful than a legal settlement that spread because ambiguity had become expensive."
+  },
+  "a-p7": {
+   "text": "Modern concrete begins to crumble after a few decades in seawater, yet harbor walls that Roman builders made from lime and volcanic ash have stood for two thousand years. Chemists examining samples of these walls found that seawater seeping through them had slowly dissolved some of the ash and left new crystals in the gaps. The crystals bind the material together and stop small cracks from spreading. In modern concrete, by contrast, engineers try to prevent any reaction with the surroundings, since there such reactions do damage. The Roman recipe is unlikely to replace today’s mixtures, because it hardens too slowly and is too weak for most buildings, but it may prove useful where a structure must stand in the sea for a very long time."
+  },
+  "a-p8": {
+   "text": "For centuries, reading was something people did aloud, and often in company.¦ A letter, a newspaper, or a chapter of a novel would be read by one person to a room of listeners, many of whom could not read themselves.¦ When cheap print and wider schooling made silent reading common in the nineteenth century, some observers celebrated the change as a gain in independence: each reader could now choose a book and judge it alone.¦ Others worried that something was being lost.¦ A listener could interrupt, ask what a word meant, or dispute a point, and a text read aloud was for that reason a subject of conversation.¦ The silent reader was freer, but had no one to argue with.¦ Neither side was mistaken.¦ The same change that let readers form their own opinions also removed the setting in which opinions had been tested."
+  },
+  "a-p9": {
+   "text": "A city introduced a charge for driving into its center and found, a year later, that average traffic speeds there had not risen. The transport department concluded that the charge had failed to reduce the number of cars entering the center."
+  },
+  "a-p10": {
+   "text": "City planners often plant trees to cool streets, and on average shaded streets are indeed cooler on summer afternoons. The effect after sunset is less welcome. A dense canopy that blocks sunlight by day also traps, by night, the heat that walls and pavement have stored, and it slows the wind that would carry the heat away. In narrow streets lined with large trees, nights can therefore be warmer than in similar streets without them. Planners who want relief at all hours do better to leave gaps between trees or to choose species with open crowns."
+  },
+  "a-p3": {
+   "text": "The first planets found around ordinary stars were mostly “hot Jupiters,” giants circling closer to their suns than Mercury does to ours. For a time this seemed to show that our own solar system, with its giants far from the Sun, was unusual. But the early searches relied on the slight wobble that a planet induces in its star, and the wobble is largest and repeats soonest when the planet is massive and near. A survey that can see only such planets will find only such planets, however rare they may be. As methods improved and observations lengthened, hot Jupiters turned out to orbit roughly one star in a hundred. The more instructive surprise was a different one: the commonest planets detected so far are of a size, between that of Earth and that of Neptune, for which our own system offers no example."
+  },
+  "a-p4": {
+   "text": "Conservators once aimed to return a damaged painting to the state in which it left the artist’s studio.¦ The ambition now looks naive, and not only because that state is usually unknowable.¦ Varnishes that later darkened were sometimes applied by painters who expected them to darken; colors that seem faded may have been chosen with fading in mind.¦ To strip away such changes in the name of the artist’s intention may be to override that intention.¦ Many conservators have therefore adopted a more modest principle: do nothing that a successor could not undo.¦ Yet reversibility, for all its appeal, is a rule about methods rather than a goal.¦ It tells the conservator how to act once she has decided what the painting ought to look like, and about that decision it is silent.¦ What has been abandoned is not the need to judge what a picture should be, but only the comforting belief that someone else, the artist, has already done the judging."
+  },
+  "a-p5": {
+   "text": "Among patients treated for a certain heart condition, those who take part in clinical trials live longer on average than those who receive the same treatment outside trials. Some physicians infer that taking part in a trial is itself beneficial, perhaps because participants are monitored more closely."
+  },
+  "a-p6": {
+   "text": "Experiments in which people divide a sum of money with a stranger are often cited as proof that humans are not the self-interested calculators of economic theory: most participants give something away. But when a further option is added, letting participants take a little from the stranger, gifts shrink sharply, although anyone who wished to give is still free to do so. The simplest reading is that participants were responding less to the stranger’s welfare than to what the menu of options implied about proper conduct. If so, the original experiments reveal something real, but it is sensitivity to expectations rather than generosity, and the amount given measures the strength of a social cue."
+  }
+ },
+ "figures": {
+  "a-f1": {
+   "kind": "bars",
+   "title": "Tickets sold by three museums (thousands)",
+   "categories": [
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "History",
+     "values": [
+      40,
+      50,
+      60,
+      75
+     ]
+    },
+    {
+     "name": "Science",
+     "values": [
+      80,
+      90,
+      72,
+      90
+     ]
+    },
+    {
+     "name": "Art",
+     "values": [
+      30,
+      45,
+      48,
+      60
+     ]
+    }
+   ],
+   "alt": "Grouped bar chart of tickets sold in thousands. History: 40, 50, 60, 75. Science: 80, 90, 72, 90. Art: 30, 45, 48, 60, for 2021 to 2024."
+  }
+ },
+ "sections": {
+  "v1": [
+   {
+    "id": "a-v1-01",
+    "type": "tc",
+    "level": 2,
+    "skill": "tc1",
+    "stem": "Although the committee’s report was praised for its thoroughness, its conclusions were so heavily [[1]] that readers came away unsure whether the authors recommended any course of action at all.",
+    "choices": [
+     [
+      "documented",
+      "publicized",
+      "qualified",
+      "simplified",
+      "anticipated"
+     ]
+    ],
+    "key": [
+     2
+    ],
+    "why": "Pembaca bingung apakah laporan itu merekomendasikan sesuatu. Berarti kesimpulannya penuh syarat dan pengecualian, dan itu arti kedua *qualified*.",
+    "notes": [
+     [
+      "Kesimpulan yang terdokumentasi baik tidak membuat pembaca bingung.",
+      "Banyak diberitakan tidak menjelaskan kenapa arahnya kabur.",
+      "Di sini artinya diberi banyak syarat, bukan “memenuhi kualifikasi”.",
+      "Kesimpulan yang disederhanakan justru lebih mudah ditangkap.",
+      "Sudah diduga orang tidak sama dengan tidak jelas."
+     ]
+    ]
+   },
+   {
+    "id": "a-v1-02",
+    "type": "tc",
+    "level": 3,
+    "skill": "tc2",
+    "stem": "Critics who dismiss the composer’s late quartets as [[1]] overlook how deliberately he returned to the simplest forms: what looks like a failure of invention was in fact [[2]] it, a choice to see how much could be said with very little.",
+    "choices": [
+     [
+      "florid",
+      "threadbare",
+      "inaccessible"
+     ],
+     [
+      "a disciplining of",
+      "an exhaustion of",
+      "a celebration of"
+     ]
+    ],
+    "key": [
+     1,
+     0
+    ],
+    "why": "“Failure of invention” menunjukkan isi kritiknya: karya itu dianggap miskin gagasan, *threadbare*. Penulis membaliknya jadi pilihan sadar untuk menahan diri, seperti dijelaskan “how much could be said with very little”.",
+    "notes": [
+     [
+      "Penuh hiasan, padahal bentuknya paling sederhana.",
+      "Tipis dan miskin gagasan, cocok dengan “failure of invention”.",
+      "Sulit dipahami tidak nyambung dengan bentuk sederhana."
+     ],
+     [
+      "Daya cipta yang ditahan dan diatur, sesuai “a choice”.",
+      "Kehabisan daya cipta sama saja dengan kegagalan yang dibantah.",
+      "Merayakan daya cipta tidak cocok dengan “very little”."
+     ]
+    ]
+   },
+   {
+    "id": "a-v1-03",
+    "type": "tc",
+    "level": 3,
+    "skill": "tc3",
+    "stem": "The notion that scientific instruments simply extend the senses is [[1]]. A telescope does not merely enlarge what the eye already sees; it delivers images that must be interpreted, and seventeenth-century observers who [[2]] the new device were not being obstinate, as popular histories suggest, but were raising a reasonable question: how could one [[3]] a tool whose results no unaided eye could check?",
+    "choices": [
+     [
+      "indisputable",
+      "misleading",
+      "novel"
+     ],
+     [
+      "marveled at",
+      "patented",
+      "distrusted"
+     ],
+     [
+      "vouch for",
+      "dispense with",
+      "improve upon"
+     ]
+    ],
+    "key": [
+     1,
+     2,
+     0
+    ],
+    "why": "Kalimat kedua membantah gagasan di kalimat pertama, jadi gagasan itu *misleading*. Orang yang dituduh keras kepala adalah yang tidak percaya pada teleskop, dan pertanyaan mereka soal menjamin alat yang hasilnya tidak bisa dicek.",
+    "notes": [
+     [
+      "Kalimat berikutnya justru membantahnya.",
+      "“Does not merely” menandai gagasan itu keliru.",
+      "Tidak ada petunjuk bahwa gagasan ini baru."
+     ],
+     [
+      "Kagum tidak akan disebut keras kepala.",
+      "Mematenkan alat tidak ada hubungannya.",
+      "Tuduhan “obstinate” muncul karena mereka tidak percaya."
+     ],
+     [
+      "Menjamin alat yang hasilnya tidak bisa diperiksa memang sulit.",
+      "Menyingkirkan alat bukan yang mereka pertanyakan.",
+      "Soalnya kepercayaan, bukan perbaikan alat."
+     ]
+    ]
+   },
+   {
+    "id": "a-v1-04",
+    "type": "rc",
+    "level": 2,
+    "skill": "main",
+    "passage": "a-p1",
+    "stem": "The passage is primarily concerned with",
+    "choices": [
+     "defending a term that some ecologists consider outdated",
+     "describing how bees learn to reach nectar without touching pollen",
+     "comparing the vigor of seeds produced by different plant species",
+     "explaining why an assumption about an ecological interaction is too simple",
+     "proposing a way to protect plants from harmful visitors"
+    ],
+    "key": [
+     3
+    ],
+    "why": "Awalnya disebut anggapan lama: tanaman hanya rugi. Lalu “complicate this picture”, disusul alasan kenapa tanaman kadang untung. Jadi inti bacaan adalah anggapan itu terlalu sederhana.",
+    "notes": [
+     "Penulis malah bilang kata “robber” membuat kita melewatkan detail.",
+     "Cara lebah belajar tidak dibahas.",
+     "Yang dibandingkan asal serbuk sari, bukan spesies tanaman.",
+     "Cocok dengan “complicate this picture” dan kalimat penutup.",
+     "Tidak ada saran perlindungan."
+    ]
+   },
+   {
+    "id": "a-v1-05",
+    "type": "rm",
+    "level": 3,
+    "skill": "inference",
+    "passage": "a-p1",
+    "stem": "The passage suggests which of the following about plants whose flowers have been robbed?",
+    "choices": [
+     "They may set fewer seeds than plants whose flowers have not been robbed.",
+     "Their pollen may be carried farther by the pollinators that still visit them.",
+     "They tend to produce extra nectar to replace what was taken."
+    ],
+    "key": [
+     0,
+     1
+    ],
+    "why": "“Even as it reduces their number” mendukung pilihan pertama. “Fly longer distances between plants” mendukung pilihan kedua. Tambahan nektar tidak pernah disebut.",
+    "notes": [
+     "Jumlah keturunan berkurang, disebut di kalimat keempat.",
+     "Penyerbuk terbang lebih jauh karena nektarnya sedikit.",
+     "Bacaan hanya menyebut nektarnya sedikit, bukan ditambah."
+    ]
+   },
+   {
+    "id": "a-v1-06",
+    "type": "se",
+    "level": 2,
+    "skill": "se",
+    "stem": "The director’s notes are unexpectedly [[1]]: where one hopes for insight into her methods, one finds only dates, times, and the names of those present.",
+    "choices": [
+     "laconic",
+     "candid",
+     "effusive",
+     "illegible",
+     "contentious",
+     "terse"
+    ],
+    "key": [
+     0,
+     5
+    ],
+    "why": "Catatannya cuma berisi tanggal, jam, dan nama. Artinya sangat singkat: *laconic* dan *terse*.",
+    "notes": [
+     "Hemat kata.",
+     "Terus terang, padahal isinya hampir tidak ada.",
+     "Meluap-luap, kebalikannya.",
+     "Tidak terbaca, padahal isinya bisa disebutkan.",
+     "Memancing perdebatan tidak didukung petunjuk apa pun.",
+     "Singkat dan padat."
+    ]
+   },
+   {
+    "id": "a-v1-07",
+    "type": "se",
+    "level": 3,
+    "skill": "se",
+    "stem": "Far from being the [[1]] figure of legend, the explorer planned each expedition in minute detail and turned back at the first sign of danger.",
+    "choices": [
+     "reclusive",
+     "foolhardy",
+     "methodical",
+     "celebrated",
+     "reckless",
+     "intrepid"
+    ],
+    "key": [
+     1,
+     4
+    ],
+    "why": "“Far from being” meminta lawan dari orang yang merencanakan rinci dan mundur saat ada bahaya. Lawannya nekat: *foolhardy* dan *reckless*.",
+    "notes": [
+     "Suka menyendiri tidak dilawankan dengan apa pun di sini.",
+     "Nekat tanpa perhitungan.",
+     "Justru sama dengan sifat aslinya.",
+     "Terkenal tidak berlawanan dengan hati-hati.",
+     "Ceroboh terhadap bahaya.",
+     "Pemberani memang menggoda, tetapi tidak punya pasangan dan tidak melawan “planned in minute detail”."
+    ]
+   },
+   {
+    "id": "a-v1-08",
+    "type": "se",
+    "level": 2,
+    "skill": "se",
+    "stem": "The senator’s apology did little to [[1]] her critics, who regarded it as one more attempt to avoid responsibility.",
+    "choices": [
+     "embolden",
+     "refute",
+     "mollify",
+     "alienate",
+     "placate",
+     "silence"
+    ],
+    "key": [
+     2,
+     4
+    ],
+    "why": "Tujuan permintaan maaf adalah meredakan kemarahan, dan itu gagal. *Mollify* dan *placate* sama-sama berarti menenangkan.",
+    "notes": [
+     "Membuat berani bukan tujuan permintaan maaf.",
+     "Membantah dilakukan dengan bukti, bukan maaf.",
+     "Meredakan amarah.",
+     "Menjauhkan orang, kebalikan dari tujuannya.",
+     "Menenangkan orang yang marah.",
+     "Masuk akal sendirian, tetapi tidak ada pilihan lain yang semakna."
+    ]
+   },
+   {
+    "id": "a-v1-09",
+    "type": "se",
+    "level": 3,
+    "skill": "se",
+    "stem": "Because the two dialects share so much vocabulary, outsiders often assume that they are mutually intelligible; speakers themselves find the resemblance [[1]], since many of the shared words have drifted far apart in meaning.",
+    "choices": [
+     "heartening",
+     "specious",
+     "negligible",
+     "reassuring",
+     "indisputable",
+     "deceptive"
+    ],
+    "key": [
+     1,
+     5
+    ],
+    "why": "Kosakatanya tampak sama, tetapi artinya sudah jauh berbeda. Kemiripan seperti itu menipu: *specious* (tampak benar padahal tidak) dan *deceptive*.",
+    "notes": [
+     "Menggembirakan; berpasangan dengan *reassuring* tetapi salah arah.",
+     "Tampak meyakinkan padahal keliru.",
+     "Kemiripannya besar, hanya menyesatkan.",
+     "Menenangkan; pasangan jebakan dari *heartening*.",
+     "Penutur justru meragukan makna kemiripan itu.",
+     "Menyesatkan."
+    ]
+   },
+   {
+    "id": "a-v1-10",
+    "type": "rc",
+    "level": 2,
+    "skill": "main",
+    "passage": "a-p2",
+    "stem": "Which of the following best describes the author’s view of the usual explanation of standard time?",
+    "choices": [
+     "It identifies a real cause but gives an incomplete account.",
+     "It rests on evidence that later research has disproved.",
+     "It exaggerates the confusion that several local times created.",
+     "It mistakes a consequence of legal reform for its cause.",
+     "It is accurate only for towns that had no railway."
+    ],
+    "key": [
+     0
+    ],
+    "why": "“The account is not wrong, but it leaves out …” mengatakan dua hal sekaligus: penyebabnya nyata, tetapi ceritanya tidak lengkap.",
+    "notes": [
+     "Persis isi kalimat kedua.",
+     "Penulis bilang “not wrong”.",
+     "Penjelasan umum tidak membahas kebingungan warga.",
+     "Tidak ada klaim bahwa hukum menyebabkan kereta api.",
+     "Penjelasan itu justru soal kota yang dilewati kereta."
+    ]
+   },
+   {
+    "id": "a-v1-11",
+    "type": "rs",
+    "level": 3,
+    "skill": "function",
+    "passage": "a-p2",
+    "stem": "Select the sentence that offers evidence that daily life did not require a single clock.",
+    "key": [
+     2
+    ],
+    "why": "Kalimat ketiga memberi buktinya: dua jam dipasang berdampingan selama puluhan tahun dan warga tidak bingung. Kalimat kedua baru menyatakan bahwa penerimaannya tidak merata, belum memberi bukti."
+   },
+   {
+    "id": "a-v1-12",
+    "type": "rc",
+    "level": 3,
+    "skill": "inference",
+    "passage": "a-p2",
+    "stem": "It can be inferred that the legislatures mentioned in the passage acted primarily in order to",
+    "choices": [
+     "spare towns the cost of maintaining two public clocks",
+     "limit the hours during which businesses were licensed to open",
+     "compel railways to publish their timetables in local time",
+     "overturn rulings that had favored railway companies",
+     "remove uncertainty about which time governed legal obligations"
+    ],
+    "key": [
+     4
+    ],
+    "why": "Kontrak, izin, dan polis diperselisihkan karena beda beberapa menit. Hakim harus memilih “noon” yang sah, lalu legislatif memutuskannya. Tujuannya kepastian hukum.",
+    "notes": [
+     "“Expensive” di sini biaya sengketa, bukan biaya jam.",
+     "Jam izin hanya contoh hal yang disengketakan.",
+     "Tidak disebut.",
+     "Tidak disebut putusan yang menguntungkan kereta api.",
+     "Cocok dengan “which noon the law recognized”."
+    ]
+   }
+  ],
+  "v2m": [
+   {
+    "id": "a-v2m-01",
+    "type": "tc",
+    "level": 2,
+    "skill": "tc1",
+    "stem": "Despite its [[1]] appearance, the little theater is among the best equipped in the region, with lighting and sound systems that larger houses envy.",
+    "choices": [
+     [
+      "unassuming",
+      "lavish",
+      "familiar",
+      "imposing",
+      "inviting"
+     ]
+    ],
+    "key": [
+     0
+    ],
+    "why": "“Despite” meminta lawan dari peralatan yang bikin iri. Dari luar teater itu tampak sederhana: *unassuming*.",
+    "notes": [
+     [
+      "Sederhana dan tidak mencolok, berlawanan dengan isinya.",
+      "Mewah malah searah dengan peralatannya.",
+      "Tidak berlawanan dengan peralatan bagus.",
+      "Megah, searah, dan tidak cocok dengan “little”.",
+      "Mengundang, tidak ada pertentangannya."
+     ]
+    ]
+   },
+   {
+    "id": "a-v2m-02",
+    "type": "tc",
+    "level": 2,
+    "skill": "tc2",
+    "stem": "The new regulations were meant to [[1]] the approval process, but by adding two more rounds of review they have made it more [[2]] than ever.",
+    "choices": [
+     [
+      "publicize",
+      "suspend",
+      "streamline"
+     ],
+     [
+      "transparent",
+      "cumbersome",
+      "predictable"
+     ]
+    ],
+    "key": [
+     2,
+     1
+    ],
+    "why": "Niatnya berlawanan dengan hasilnya. Dua putaran tambahan membuat proses makin merepotkan, *cumbersome*, jadi niat awalnya menyederhanakan, *streamline*.",
+    "notes": [
+     [
+      "Mengumumkan proses tidak berlawanan dengan putaran tambahan.",
+      "Menghentikan sementara bukan lawan dari “adding”.",
+      "Membuat lebih ringkas."
+     ],
+     [
+      "Lebih terbuka bukan akibat yang mengecewakan.",
+      "Berbelit dan merepotkan, akibat dua putaran tambahan.",
+      "Lebih mudah ditebak tidak ada petunjuknya."
+     ]
+    ]
+   },
+   {
+    "id": "a-v2m-03",
+    "type": "tc",
+    "level": 2,
+    "skill": "tc3",
+    "stem": "Popular accounts present the inventor as a solitary genius. The historical record is less [[1]]: notebooks and letters show that he [[2]] the ideas of colleagues at every stage and that several of his patents [[3]] devices already in use elsewhere.",
+    "choices": [
+     [
+      "complete",
+      "romantic",
+      "surprising"
+     ],
+     [
+      "drew on",
+      "dismissed",
+      "foresaw"
+     ],
+     [
+      "predated",
+      "failed to resemble",
+      "merely refined"
+     ]
+    ],
+    "key": [
+     1,
+     0,
+     2
+    ],
+    "why": "Cerita populer memuja jenius yang bekerja sendirian. Catatan sejarah lebih biasa: dia memakai gagasan rekan dan hanya menyempurnakan alat yang sudah ada.",
+    "notes": [
+     [
+      "Titik duanya justru menunjukkan catatannya cukup lengkap.",
+      "Kurang romantis dibanding mitos jenius tunggal.",
+      "Isinya malah mengejutkan bagi pembaca cerita populer."
+     ],
+     [
+      "Memanfaatkan, berlawanan dengan “solitary”.",
+      "Menolak gagasan orang lain malah mendukung mitos.",
+      "Meramalkan gagasan rekan juga mendukung mitos."
+     ],
+     [
+      "Tidak mungkin mendahului alat yang “already in use”.",
+      "Kalau berbeda, itu tidak membantah kejeniusannya.",
+      "Hanya menyempurnakan, sesuai arah kalimat."
+     ]
+    ]
+   },
+   {
+    "id": "a-v2m-04",
+    "type": "tc",
+    "level": 2,
+    "skill": "tc3",
+    "stem": "The river’s annual flood was once feared, and engineers worked for decades to [[1]] it. Only later did farmers downstream notice that their soil was becoming poorer: the flood had carried silt that [[2]] the fields each year. What had looked like [[3]] turned out to have been a service.",
+    "choices": [
+     [
+      "predict",
+      "exploit",
+      "prevent"
+     ],
+     [
+      "replenished",
+      "inundated",
+      "eroded"
+     ],
+     [
+      "a bargain",
+      "a menace",
+      "an accident"
+     ]
+    ],
+    "key": [
+     2,
+     0,
+     1
+    ],
+    "why": "Setelah banjir dicegah, tanah makin miskin. Berarti lumpurnya selama ini menyuburkan ladang, dan yang tampak sebagai ancaman ternyata jasa.",
+    "notes": [
+     [
+      "Meramalkan banjir tidak akan membuat tanah lebih miskin.",
+      "Orang yang takut tidak langsung memanfaatkannya.",
+      "Mencegahnya, dan akibatnya baru terasa kemudian."
+     ],
+     [
+      "Mengisi kembali kesuburan tanah.",
+      "Merendam ladang tidak menjelaskan tanah yang memburuk sesudahnya.",
+      "Mengikis tanah berarti merugikan, bukan jasa."
+     ],
+     [
+      "Untung, tidak cocok dengan “feared”.",
+      "Ancaman, sesuai “once feared”.",
+      "Banjir tahunan bukan kecelakaan."
+     ]
+    ]
+   },
+   {
+    "id": "a-v2m-05",
+    "type": "rc",
+    "level": 2,
+    "skill": "detail",
+    "passage": "a-p7",
+    "stem": "According to the passage, the Roman walls have lasted because",
+    "choices": [
+     "they were made of a denser material than modern concrete",
+     "the lime in them kept water from seeping in",
+     "they were repaired repeatedly over the centuries",
+     "contact with seawater created crystals that strengthen them",
+     "the volcanic ash in them did not react with water"
+    ],
+    "key": [
+     3
+    ],
+    "why": "Air laut melarutkan sebagian abu dan meninggalkan kristal baru. Kristal itu mengikat bahan dan menahan retakan.",
+    "notes": [
+     "Kepadatan tidak dibandingkan.",
+     "Airnya justru merembes masuk.",
+     "Perbaikan tidak disebut.",
+     "Kalimat kedua dan ketiga.",
+     "Abunya justru bereaksi."
+    ]
+   },
+   {
+    "id": "a-v2m-06",
+    "type": "rc",
+    "level": 2,
+    "skill": "inference",
+    "passage": "a-p7",
+    "stem": "The passage suggests that Roman concrete would be a poor choice for",
+    "choices": [
+     "a sea wall intended to last for centuries",
+     "an office tower that must be finished quickly",
+     "the foundation of a lighthouse in shallow water",
+     "a breakwater in a region with volcanic ash",
+     "a structure in constant contact with seawater"
+    ],
+    "key": [
+     1
+    ],
+    "why": "Kelemahannya disebut: mengeras terlalu lambat dan terlalu lemah untuk kebanyakan bangunan. Gedung tinggi yang harus cepat jadi terkena keduanya.",
+    "notes": [
+     "Justru kegunaan yang disarankan.",
+     "Butuh kuat dan cepat mengeras, dua hal yang tidak dimiliki.",
+     "Terkena air laut, cocok untuk campuran ini.",
+     "Kondisinya cocok, bahannya pun ada.",
+     "Air laut membuatnya lebih kuat."
+    ]
+   },
+   {
+    "id": "a-v2m-07",
+    "type": "rc",
+    "level": 2,
+    "skill": "main",
+    "passage": "a-p8",
+    "stem": "The passage is mainly about",
+    "choices": [
+     "the reasons why reading aloud survived into the twentieth century",
+     "the spread of public schooling in the nineteenth century",
+     "the superiority of conversation to print as a source of knowledge",
+     "a dispute over which books were suitable for reading aloud",
+     "what was gained and lost when people began to read silently"
+    ],
+    "key": [
+     4
+    ],
+    "why": "Dua kubu pengamat dibahas: yang satu melihat untungnya, yang lain ruginya. “Neither side was mistaken” menegaskan keduanya.",
+    "notes": [
+     "Abad kedua puluh tidak disebut.",
+     "Sekolah hanya latar belakang.",
+     "Penulis tidak memilih salah satu.",
+     "Jenis buku tidak diperdebatkan.",
+     "Mencakup kebebasan yang didapat dan percakapan yang hilang."
+    ]
+   },
+   {
+    "id": "a-v2m-08",
+    "type": "rs",
+    "level": 2,
+    "skill": "detail",
+    "passage": "a-p8",
+    "stem": "Select the sentence that describes what listeners were able to do that silent readers were not.",
+    "key": [
+     4
+    ],
+    "why": "Kalimat kelima merincinya: pendengar bisa menyela, bertanya arti kata, dan membantah. Kalimat keenam menggambarkan pembaca senyap, bukan pendengar."
+   },
+   {
+    "id": "a-v2m-09",
+    "type": "rc",
+    "level": 2,
+    "skill": "detail",
+    "passage": "a-p8",
+    "stem": "The observers who celebrated the change valued which of the following?",
+    "choices": [
+     "The freedom of individual readers to make up their own minds",
+     "The chance for people who could not read to hear books",
+     "The low price of newspapers compared with novels",
+     "The opportunity to discuss a text with others",
+     "The better manners of audiences at public readings"
+    ],
+    "key": [
+     0
+    ],
+    "why": "Mereka menyebutnya “a gain in independence”: tiap pembaca memilih buku dan menilainya sendiri.",
+    "notes": [
+     "Sama dengan “judge it alone”.",
+     "Itu kelebihan membaca nyaring.",
+     "Tidak ada perbandingan harga.",
+     "Itu yang dirindukan kubu sebelah.",
+     "Tidak disebut."
+    ]
+   },
+   {
+    "id": "a-v2m-10",
+    "type": "se",
+    "level": 2,
+    "skill": "se",
+    "stem": "The manager’s instructions were so [[1]] that two teams, each following them faithfully, produced entirely different designs.",
+    "choices": [
+     "detailed",
+     "stern",
+     "ambiguous",
+     "helpful",
+     "equivocal",
+     "repetitive"
+    ],
+    "key": [
+     2,
+     4
+    ],
+    "why": "Dua tim sama-sama patuh tetapi hasilnya berbeda. Berarti instruksinya bisa dibaca lebih dari satu cara: *ambiguous* dan *equivocal*.",
+    "notes": [
+     "Instruksi rinci akan menghasilkan desain yang mirip.",
+     "Nada keras tidak membuat hasil berbeda.",
+     "Bermakna ganda.",
+     "Instruksi yang membantu tidak akan menyesatkan.",
+     "Bisa ditafsirkan lebih dari satu cara.",
+     "Berulang-ulang tidak menjelaskan perbedaannya."
+    ]
+   },
+   {
+    "id": "a-v2m-11",
+    "type": "se",
+    "level": 2,
+    "skill": "se",
+    "stem": "Once a [[1]] critic of the project, she now defends it with equal energy.",
+    "choices": [
+     "hesitant",
+     "fierce",
+     "obscure",
+     "reluctant",
+     "impartial",
+     "vehement"
+    ],
+    "key": [
+     1,
+     5
+    ],
+    "why": "“With equal energy” berarti dulu dia mengkritik sama kerasnya: *fierce* dan *vehement*.",
+    "notes": [
+     "Ragu-ragu; berpasangan dengan *reluctant*, tetapi tidak berenergi.",
+     "Garang.",
+     "Tidak dikenal, tidak ada petunjuknya.",
+     "Enggan; pasangan jebakan dari *hesitant*.",
+     "Tidak memihak, padahal dia pengkritik.",
+     "Berapi-api."
+    ]
+   },
+   {
+    "id": "a-v2m-12",
+    "type": "se",
+    "level": 2,
+    "skill": "se",
+    "stem": "The museum’s collection is remarkably [[1]], ranging from Bronze Age pottery to posters printed last year.",
+    "choices": [
+     "eclectic",
+     "valuable",
+     "meager",
+     "heterogeneous",
+     "neglected",
+     "orderly"
+    ],
+    "key": [
+     0,
+     3
+    ],
+    "why": "Dari tembikar Zaman Perunggu sampai poster tahun lalu: isinya sangat beragam. *Eclectic* dan *heterogeneous*.",
+    "notes": [
+     "Diambil dari banyak sumber yang berbeda.",
+     "Nilainya tidak ditunjukkan oleh rentang itu.",
+     "Sedikit, padahal rentangnya luas.",
+     "Beraneka ragam.",
+     "Terbengkalai tidak ada petunjuknya.",
+     "Rapi tidak ada petunjuknya."
+    ]
+   },
+   {
+    "id": "a-v2m-13",
+    "type": "rc",
+    "level": 2,
+    "skill": "argument",
+    "passage": "a-p9",
+    "stem": "Which of the following, if true, most seriously weakens the department’s conclusion?",
+    "choices": [
+     "Drivers who enter the center often can buy a pass at a discount.",
+     "Average speeds outside the center did not change during the same year.",
+     "During the year, the city narrowed several central streets to make room for bicycle lanes.",
+     "Most residents of the center opposed the charge when it was introduced.",
+     "Other cities have introduced similar charges in recent years."
+    ],
+    "key": [
+     2
+    ],
+    "why": "Kesimpulannya menganggap mobil berkurang pasti membuat lalu lintas lebih cepat. Kalau jalannya dipersempit pada tahun yang sama, mobil bisa saja berkurang tanpa kecepatan naik.",
+    "notes": [
+     "Diskon tidak menjelaskan kenapa kecepatan tetap.",
+     "Luar pusat kota tidak relevan.",
+     "Penyebab lain yang menahan kecepatan walau mobil berkurang.",
+     "Pendapat warga bukan bukti jumlah mobil.",
+     "Kota lain tidak menjelaskan kota ini."
+    ]
+   },
+   {
+    "id": "a-v2m-14",
+    "type": "rc",
+    "level": 2,
+    "skill": "inference",
+    "passage": "a-p10",
+    "stem": "The passage suggests that, compared with trees that have a dense canopy, trees with open crowns",
+    "choices": [
+     "provide deeper shade in the early afternoon",
+     "store less heat in their own leaves and branches",
+     "need less water in summer",
+     "grow better in narrow streets",
+     "let more of the heat stored during the day escape at night"
+    ],
+    "key": [
+     4
+    ],
+    "why": "Tajuk rapat memerangkap panas tembok dan trotoar di malam hari. Tajuk terbuka disarankan untuk kesejukan “at all hours”, jadi panasnya lebih mudah lepas.",
+    "notes": [
+     "Tajuk terbuka meneduhkan lebih sedikit.",
+     "Panas yang dibahas ada di tembok dan trotoar, bukan di pohon.",
+     "Kebutuhan air tidak disebut.",
+     "Pertumbuhan pohon tidak disebut.",
+     "Alasan di balik saran penulis."
+    ]
+   },
+   {
+    "id": "a-v2m-15",
+    "type": "rm",
+    "level": 2,
+    "skill": "detail",
+    "passage": "a-p10",
+    "stem": "According to the passage, a dense canopy can do which of the following?",
+    "choices": [
+     "Reduce the sunlight that reaches the street",
+     "Slow the movement of air",
+     "Keep walls and pavement from cooling after sunset"
+    ],
+    "key": [
+     0,
+     1,
+     2
+    ],
+    "why": "Ketiganya ada di kalimat ketiga: menghalangi sinar matahari, memperlambat angin, dan memerangkap panas yang tersimpan.",
+    "notes": [
+     "“Blocks sunlight by day”.",
+     "“Slows the wind”.",
+     "“Traps, by night, the heat that walls and pavement have stored”."
+    ]
+   }
+  ],
+  "v2h": [
+   {
+    "id": "a-v2h-01",
+    "type": "tc",
+    "level": 3,
+    "skill": "tc1",
+    "stem": "For all its pretensions to rigor, the study is oddly [[1]] about its central assumption, mentioning only in a footnote that the entire analysis would collapse without it.",
+    "choices": [
+     [
+      "dogmatic",
+      "scrupulous",
+      "sanguine",
+      "reticent",
+      "voluble"
+     ]
+    ],
+    "key": [
+     3
+    ],
+    "why": "Asumsi terpenting hanya muncul di catatan kaki. Jadi studi itu enggan membicarakannya: *reticent*.",
+    "notes": [
+     [
+      "Dogmatis berarti menyatakannya dengan keras, bukan menyembunyikannya.",
+      "Teliti dan jujur, berlawanan dengan “for all its pretensions”.",
+      "Optimistis soal asumsi itu mungkin saja, tetapi petunjuknya soal diam, bukan yakin.",
+      "Enggan bicara, cocok dengan “only in a footnote”.",
+      "Banyak bicara, kebalikannya."
+     ]
+    ]
+   },
+   {
+    "id": "a-v2h-02",
+    "type": "tc",
+    "level": 3,
+    "skill": "tc2",
+    "stem": "The biographer’s refusal to [[1]] her subject’s cruelties is admirable, yet by cataloging them without comment she leaves an impression of indifference; readers may reasonably ask whether candor of this kind is not itself a form of [[2]].",
+    "choices": [
+     [
+      "extenuate",
+      "corroborate",
+      "publicize"
+     ],
+     [
+      "flattery",
+      "hyperbole",
+      "evasion"
+     ]
+    ],
+    "key": [
+     0,
+     2
+    ],
+    "why": "Yang patut dipuji adalah menolak mengecilkan kekejaman itu, *extenuate*. Tetapi mendaftarnya tanpa komentar berarti menghindari penilaian moral, jadi keterbukaan itu pun semacam *evasion*.",
+    "notes": [
+     [
+      "Mengecilkan kesalahan dengan alasan; menolaknya memang patut dipuji.",
+      "Menolak membuktikan bukan hal yang patut dipuji.",
+      "Dia justru memublikasikannya satu per satu."
+     ],
+     [
+      "Mendaftar kekejaman bukan sanjungan.",
+      "Tidak ada yang dilebih-lebihkan.",
+      "Tanpa komentar berarti menghindar dari penilaian."
+     ]
+    ]
+   },
+   {
+    "id": "a-v2h-03",
+    "type": "tc",
+    "level": 3,
+    "skill": "tc3",
+    "stem": "Economists once treated the persistence of family firms as [[1]], a relic that competition would soon sweep away. That prediction has proved [[2]]: such firms remain common even in the most open markets, and some of their supposed weaknesses, such as a reluctance to borrow, turn out to [[3]] them when credit suddenly dries up.",
+    "choices": [
+     [
+      "a necessity",
+      "an anachronism",
+      "an innovation"
+     ],
+     [
+      "unfounded",
+      "incontrovertible",
+      "prescient"
+     ],
+     [
+      "implicate",
+      "hobble",
+      "insulate"
+     ]
+    ],
+    "key": [
+     1,
+     0,
+     2
+    ],
+    "why": "“Relic” menjelaskan *anachronism*. Titik dua sesudah kosong kedua memberi bukti ramalannya meleset, jadi *unfounded*. Kelemahan yang ternyata berguna akan melindungi, *insulate*.",
+    "notes": [
+     [
+      "Kebutuhan tidak disebut “relic”.",
+      "Sesuatu yang ketinggalan zaman, sama dengan “relic”.",
+      "Kebalikan dari peninggalan lama."
+     ],
+     [
+      "Perusahaan itu tetap banyak, jadi ramalannya tidak berdasar.",
+      "Tak terbantahkan, padahal terbantah.",
+      "Meramal dengan tepat, padahal meleset."
+     ],
+     [
+      "Melibatkan dalam kesalahan, tidak nyambung.",
+      "Menghambat, padahal kalimatnya membalik “supposed weaknesses”.",
+      "Melindungi saat kredit macet."
+     ]
+    ]
+   },
+   {
+    "id": "a-v2h-04",
+    "type": "tc",
+    "level": 3,
+    "skill": "tc3",
+    "stem": "It is tempting to read the novelist’s silence about politics as [[1]], but her letters suggest something more [[2]]. She followed public affairs closely and held firm opinions; she simply believed that fiction that announces its author’s convictions [[3]] the reader, who ought to be left to reach them alone.",
+    "choices": [
+     [
+      "ostentation",
+      "candor",
+      "apathy"
+     ],
+     [
+      "mercenary",
+      "principled",
+      "inadvertent"
+     ],
+     [
+      "patronizes",
+      "liberates",
+      "flatters"
+     ]
+    ],
+    "key": [
+     2,
+     1,
+     0
+    ],
+    "why": "Dia mengikuti politik dan punya pendapat, jadi dugaan yang dibantah adalah tidak peduli, *apathy*. Alasannya soal prinsip menulis: pembaca jangan digurui, *patronizes*.",
+    "notes": [
+     [
+      "Pamer tidak bisa dibaca dari sikap diam.",
+      "Diam bukan keterbukaan.",
+      "Dugaan yang dibantah oleh “followed public affairs closely”."
+     ],
+     [
+      "Tidak ada petunjuk soal uang.",
+      "Diamnya berasal dari keyakinan tentang fiksi.",
+      "Dia sengaja, bukan tanpa sadar."
+     ],
+     [
+      "Memperlakukan pembaca seolah tidak bisa berpikir sendiri.",
+      "Berlawanan dengan “ought to be left to reach them alone”.",
+      "Memberi tahu pembaca harus percaya apa bukan sanjungan."
+     ]
+    ]
+   },
+   {
+    "id": "a-v2h-05",
+    "type": "rc",
+    "level": 3,
+    "skill": "function",
+    "passage": "a-p3",
+    "stem": "The author mentions the wobble that a planet induces in its star primarily in order to",
+    "choices": [
+     "show that early searches measured the masses of planets inaccurately",
+     "account for an early pattern of findings without assuming that hot Jupiters are common",
+     "argue that giant planets form closer to their stars than was once thought",
+     "explain why the method has never revealed a planet smaller than Neptune",
+     "illustrate the precision that modern instruments have made possible"
+    ],
+    "key": [
+     1
+    ],
+    "why": "Goyangan bintang paling besar untuk planet yang berat dan dekat. Jadi survei awal penuh hot Jupiter karena cara mencarinya, bukan karena jumlahnya memang banyak.",
+    "notes": [
+     "Ketelitian massa tidak dibahas.",
+     "Pola temuan awal dijelaskan oleh cara mencarinya.",
+     "Tidak ada klaim tentang tempat planet terbentuk.",
+     "“Never” terlalu jauh; bacaan hanya bicara soal survei awal.",
+     "Yang dibahas batas metode lama, bukan ketelitian alat baru."
+    ]
+   },
+   {
+    "id": "a-v2h-06",
+    "type": "rm",
+    "level": 3,
+    "skill": "inference",
+    "passage": "a-p3",
+    "stem": "The passage implies which of the following about our solar system?",
+    "choices": [
+     "It formed through a process unlike the one that produces hot Jupiters.",
+     "Its lack of a hot Jupiter is typical rather than exceptional.",
+     "It contains no planet of the kind that has been detected most often elsewhere."
+    ],
+    "key": [
+     1,
+     2
+    ],
+    "why": "Hanya sekitar satu dari seratus bintang punya hot Jupiter, jadi tidak punya itu biasa. Kalimat terakhir bilang ukuran planet yang paling sering ditemukan tidak ada contohnya di tata surya kita.",
+    "notes": [
+     "Proses pembentukan tidak pernah dibahas.",
+     "Akibat langsung dari “roughly one star in a hundred”.",
+     "Sama dengan “our own system offers no example”."
+    ]
+   },
+   {
+    "id": "a-v2h-07",
+    "type": "rc",
+    "level": 3,
+    "skill": "main",
+    "passage": "a-p4",
+    "stem": "The primary purpose of the passage is to",
+    "choices": [
+     "recommend that conservators leave later changes to a painting untouched",
+     "explain how painters of the past prevented their varnishes from darkening",
+     "reconcile two schools of conservation that disagree about reversibility",
+     "criticize conservators for ignoring evidence about artists’ intentions",
+     "argue that exchanging one ideal of conservation for another has not freed conservators from a difficult judgment"
+    ],
+    "key": [
+     4
+    ],
+    "why": "Bacaan bergerak dari cita-cita lama (keadaan asli) ke prinsip baru (bisa dibatalkan), lalu menunjukkan prinsip baru itu “silent” soal keputusan pokoknya. Kalimat penutup merangkumnya.",
+    "notes": [
+     "Penulis tidak menyuruh membiarkan perubahan.",
+     "Justru sebagian pelukis menduga vernisnya akan menggelap.",
+     "Tidak ada dua aliran yang didamaikan.",
+     "Konservator tidak dituduh mengabaikan bukti.",
+     "Cocok dengan kalimat penutup: kebutuhan menilai tetap ada."
+    ]
+   },
+   {
+    "id": "a-v2h-08",
+    "type": "rc",
+    "level": 3,
+    "skill": "function",
+    "passage": "a-p4",
+    "stem": "The author refers to painters who expected their varnishes to darken in order to",
+    "choices": [
+     "suggest that undoing visible change can contradict what an artist wanted",
+     "show that damage to old paintings is usually the artist’s own fault",
+     "prove that the original state of a painting can be recovered after all",
+     "support the claim that reversible methods produce better results",
+     "question whether painters understood the materials they used"
+    ],
+    "key": [
+     0
+    ],
+    "why": "Contoh itu langsung disimpulkan di kalimat berikutnya: membuang perubahan demi niat pelukis bisa berarti melawan niat pelukis.",
+    "notes": [
+     "Sama dengan “may be to override that intention”.",
+     "Penggelapan di sini bukan kerusakan karena salah.",
+     "Penulis bilang keadaan asli biasanya tidak bisa diketahui.",
+     "Metode yang bisa dibatalkan baru muncul sesudahnya.",
+     "Pelukisnya justru paham dan memperhitungkannya."
+    ]
+   },
+   {
+    "id": "a-v2h-09",
+    "type": "rs",
+    "level": 3,
+    "skill": "function",
+    "passage": "a-p4",
+    "stem": "Select the sentence in which the author identifies what the principle of reversibility leaves undecided.",
+    "key": [
+     6
+    ],
+    "why": "Kalimat ketujuh menyebutnya langsung: prinsip itu diam soal bagaimana lukisan seharusnya terlihat. Kalimat keenam hanya bilang prinsip itu aturan metode, belum menyebut apa yang tidak dijawabnya."
+   },
+   {
+    "id": "a-v2h-10",
+    "type": "se",
+    "level": 3,
+    "skill": "se",
+    "stem": "What her admirers call [[1]] is, to a less charitable eye, mere stubbornness: she has repeated the same argument, unmodified, for thirty years.",
+    "choices": [
+     "perspicacity",
+     "steadfastness",
+     "obduracy",
+     "magnanimity",
+     "acumen",
+     "tenacity"
+    ],
+    "key": [
+     1,
+     5
+    ],
+    "why": "Perlu nama yang memuji untuk sifat yang bisa juga disebut keras kepala: teguh. *Steadfastness* dan *tenacity*.",
+    "notes": [
+     "Ketajaman pikiran; berpasangan dengan *acumen*, tetapi bukan sisi baik dari keras kepala.",
+     "Keteguhan, versi baiknya.",
+     "Keras kepala, sudah bernada negatif, jadi bukan kata pengagum.",
+     "Kemurahan hati, tidak terkait.",
+     "Kecerdasan menilai; pasangan jebakan dari *perspicacity*.",
+     "Kegigihan."
+    ]
+   },
+   {
+    "id": "a-v2h-11",
+    "type": "se",
+    "level": 3,
+    "skill": "se",
+    "stem": "The treaty’s authors left several terms undefined, a vagueness that was anything but [[1]]: each side needed to be able to tell its own public a different story.",
+    "choices": [
+     "felicitous",
+     "culpable",
+     "fortuitous",
+     "lasting",
+     "auspicious",
+     "inadvertent"
+    ],
+    "key": [
+     2,
+     5
+    ],
+    "why": "Kedua pihak sengaja membutuhkan kekaburan itu, jadi sama sekali bukan kebetulan. *Fortuitous* arti utamanya “terjadi karena kebetulan”, bukan “beruntung”.",
+    "notes": [
+     "Tepat atau membahagiakan; jebakan bagi yang mengira *fortuitous* berarti beruntung.",
+     "Patut disalahkan tidak punya pasangan di sini.",
+     "Terjadi karena kebetulan.",
+     "Soal lama berlakunya tidak disinggung.",
+     "Membawa pertanda baik; pasangan jebakan dari *felicitous*.",
+     "Tidak disengaja."
+    ]
+   },
+   {
+    "id": "a-v2h-12",
+    "type": "se",
+    "level": 3,
+    "skill": "se",
+    "stem": "The reviewer’s praise is so [[1]] that one suspects he was asked to write it: every virtue is mentioned, and none with any warmth.",
+    "choices": [
+     "perfunctory",
+     "effusive",
+     "mechanical",
+     "incisive",
+     "fulsome",
+     "grudging"
+    ],
+    "key": [
+     0,
+     2
+    ],
+    "why": "Semua kelebihan disebut, tetapi tanpa kehangatan, seperti menjalankan tugas. *Perfunctory* dan *mechanical* sama-sama berarti asal menggugurkan kewajiban.",
+    "notes": [
+     "Dilakukan sekadar memenuhi kewajiban.",
+     "Meluap-luap, berlawanan dengan “none with any warmth”.",
+     "Seperti mesin, tanpa perasaan.",
+     "Tajam menganalisis, padahal pujiannya hambar.",
+     "Pujian berlebihan; pasangan jebakan dari *effusive*.",
+     "Setengah hati cukup masuk akal, tetapi tidak punya pasangan."
+    ]
+   },
+   {
+    "id": "a-v2h-13",
+    "type": "rc",
+    "level": 3,
+    "skill": "argument",
+    "passage": "a-p5",
+    "stem": "Which of the following, if true, most seriously weakens the physicians’ inference?",
+    "choices": [
+     "Participants in trials are asked to keep a record of the doses they take.",
+     "Some treatments tested in trials have proved less effective than expected.",
+     "Patients who leave a trial early usually continue to receive the treatment.",
+     "Trials of treatments for this condition usually exclude patients who have other serious illnesses.",
+     "The number of patients enrolled in such trials has grown steadily."
+    ],
+    "key": [
+     3
+    ],
+    "why": "Kalau pasien yang sakit berat sudah disaring sejak awal, peserta uji klinis memang lebih sehat dari semula. Umur panjang mereka bisa berasal dari penyaringan itu, bukan dari ikut serta.",
+    "notes": [
+     "Ini malah cocok dengan dugaan pemantauan lebih ketat.",
+     "Perbandingannya soal pengobatan yang sama.",
+     "Tidak menjelaskan beda umur kedua kelompok.",
+     "Memberi penyebab lain: kelompoknya sudah beda sejak awal.",
+     "Jumlah peserta tidak menjelaskan beda umur."
+    ]
+   },
+   {
+    "id": "a-v2h-14",
+    "type": "rc",
+    "level": 3,
+    "skill": "function",
+    "passage": "a-p6",
+    "stem": "In the passage, the finding that gifts shrink when taking is allowed serves to",
+    "choices": [
+     "demonstrate that the original experiments were carried out incorrectly",
+     "confirm that people behave as economic theory predicts",
+     "support another explanation of the behavior seen in the original experiments",
+     "show that participants misunderstood the options open to them",
+     "establish that people are more generous to strangers than to acquaintances"
+    ],
+    "key": [
+     2
+    ],
+    "why": "Orang tetap bebas memberi, tetapi pemberian turun begitu pilihannya berubah. Temuan itu dipakai penulis untuk mengusulkan penjelasan lain: peserta menanggapi isyarat tentang perilaku yang pantas.",
+    "notes": [
+     "Penulis bilang eksperimen awal tetap “reveal something real”.",
+     "Peserta mengikuti isyarat sosial, bukan sekadar mencari untung.",
+     "Mengarah ke “sensitivity to expectations rather than generosity”.",
+     "Tidak ada tanda peserta salah paham.",
+     "Kenalan tidak pernah disebut."
+    ]
+   },
+   {
+    "id": "a-v2h-15",
+    "type": "rc",
+    "level": 3,
+    "skill": "inference",
+    "passage": "a-p6",
+    "stem": "The author would most likely agree that the participants’ behavior in the original experiments",
+    "choices": [
+     "would have been the same whatever options they had been given",
+     "cannot be taken as direct evidence of concern for the stranger",
+     "was an attempt to earn more money in later rounds",
+     "reveals nothing of interest about human motivation",
+     "is inconsistent with the finding that most of them gave something away"
+    ],
+    "key": [
+     1
+    ],
+    "why": "Menurut penulis, jumlah yang diberikan mengukur kuatnya isyarat sosial, bukan kemurahan hati. Jadi pemberian itu bukan bukti langsung kepedulian pada orang asing.",
+    "notes": [
+     "Berlawanan dengan temuan saat pilihan ditambah.",
+     "Sesuai “sensitivity to expectations rather than generosity”.",
+     "Ronde berikutnya tidak pernah disebut.",
+     "Penulis bilang ada sesuatu yang nyata di situ.",
+     "Pemberian itulah perilaku yang dibahas."
+    ]
+   }
+  ],
+  "q1": [
+   {
+    "id": "a-q1-01",
+    "type": "qc",
+    "level": 2,
+    "skill": "arithmetic",
+    "stem": "",
+    "a": "`(-2)^10 + (-2)^11`",
+    "b": "0",
+    "key": [
+     1
+    ],
+    "why": "`(-2)^10 = 1024` karena pangkatnya genap, dan `(-2)^11 = -2048` karena ganjil. Jumlahnya `-1024`, jadi Quantity B lebih besar. Jebakannya: mengira keduanya saling menghapus."
+   },
+   {
+    "id": "a-q1-02",
+    "type": "qc",
+    "level": 2,
+    "skill": "algebra",
+    "stem": "",
+    "given": "`|x - 2| = 5`",
+    "a": "`x`",
+    "b": "4",
+    "key": [
+     3
+    ],
+    "why": "`x - 2` bisa 5 atau `-5`, jadi `x = 7` atau `x = -3`. Yang pertama lebih besar dari 4, yang kedua lebih kecil. Tidak bisa ditentukan."
+   },
+   {
+    "id": "a-q1-03",
+    "type": "qc",
+    "level": 3,
+    "skill": "geometry",
+    "stem": "",
+    "given": "A circle and a square have the same perimeter.",
+    "a": "The area of the circle",
+    "b": "The area of the square",
+    "key": [
+     0
+    ],
+    "why": "Misalkan kelilingnya `P`. Luas lingkaran `P^2/(4 pi)`, luas persegi `P^2/16`. Karena `4 pi` sekitar 12,6 dan lebih kecil dari 16, lingkaran lebih luas."
+   },
+   {
+    "id": "a-q1-04",
+    "type": "qc",
+    "level": 3,
+    "skill": "data",
+    "stem": "",
+    "given": "The average (arithmetic mean) of five different positive integers is 10.",
+    "a": "The greatest of the five integers",
+    "b": "41",
+    "key": [
+     1
+    ],
+    "why": "Jumlahnya 50. Bilangan terbesar paling besar kalau empat lainnya sekecil mungkin: `1 + 2 + 3 + 4 = 10`, sehingga maksimumnya 40. Quantity A tidak pernah mencapai 41."
+   },
+   {
+    "id": "a-q1-05",
+    "type": "ma",
+    "level": 3,
+    "skill": "arithmetic",
+    "stem": "If `n` is a positive integer and `n^2` is divisible by 72, which of the following must be divisors of `n`?",
+    "choices": [
+     "4",
+     "6",
+     "8",
+     "9",
+     "12",
+     "18"
+    ],
+    "key": [
+     0,
+     1,
+     4
+    ],
+    "why": "`72 = 2^3 * 3^2`. Supaya `n^2` memuat `2^3`, `n` harus memuat `2^2`; supaya memuat `3^2`, `n` cukup memuat 3. Jadi `n` pasti kelipatan 12, dan `n = 12` sudah memenuhi (`144 = 72 * 2`).",
+    "notes": [
+     "Pembagi 12, jadi pasti.",
+     "Pembagi 12, jadi pasti.",
+     "`n = 12` memenuhi syarat tetapi tidak habis dibagi 8.",
+     "`n = 12` memenuhi syarat tetapi tidak habis dibagi 9.",
+     "`n` pasti kelipatan 12.",
+     "`n = 12` memenuhi syarat tetapi tidak habis dibagi 18."
+    ]
+   },
+   {
+    "id": "a-q1-06",
+    "type": "mc",
+    "level": 2,
+    "skill": "data",
+    "figure": "a-f1",
+    "stem": "By what percent did the total number of tickets sold by the three museums increase from 2021 to 2024?",
+    "choices": [
+     "33%",
+     "45%",
+     "50%",
+     "60%",
+     "75%"
+    ],
+    "key": [
+     2
+    ],
+    "why": "Total 2021: `40 + 80 + 30 = 150`. Total 2024: `75 + 90 + 60 = 225`. Kenaikannya `75/150 = 50%`.",
+    "notes": [
+     "`75/225`: dibagi total akhir, bukan total awal.",
+     "Bukan hasil dari angka di grafik.",
+     "75 dari 150.",
+     "`90/150`: memakai tiket Science 2024.",
+     "75 adalah selisihnya dalam ribuan, belum dibagi."
+    ]
+   },
+   {
+    "id": "a-q1-07",
+    "type": "ne",
+    "level": 2,
+    "skill": "data",
+    "figure": "a-f1",
+    "stem": "In 2023, what fraction of the tickets sold by the three museums were sold by the Science museum? Give your answer as a fraction.",
+    "answer": {
+     "num": 2,
+     "den": 5
+    },
+    "why": "Total 2023: `60 + 72 + 48 = 180`. Bagian Science `72/180 = 2/5`. Pecahan yang setara, misalnya 72/180, juga diterima."
+   },
+   {
+    "id": "a-q1-08",
+    "type": "mc",
+    "level": 3,
+    "skill": "data",
+    "figure": "a-f1",
+    "stem": "Each ticket to the Art museum cost $12 in 2023 and $15 in 2024. The museum’s revenue from tickets in 2024 was approximately what percent greater than in 2023?",
+    "choices": [
+     "25%",
+     "36%",
+     "50%",
+     "56%",
+     "64%"
+    ],
+    "key": [
+     3
+    ],
+    "why": "Tiket naik dari 48 ke 60 ribu (`1.25` kali) dan harga naik dari 12 ke 15 (`1.25` kali). Pendapatan jadi `1.25 * 1.25 = 1.5625` kali, atau naik sekitar 56%.",
+    "notes": [
+     "Baru menghitung salah satu kenaikan.",
+     "`1 - 576/900`: dibagi pendapatan akhir.",
+     "`25% + 25%`: persen bertingkat tidak dijumlahkan.",
+     "`1.25^2 = 1.5625`.",
+     "`576/900`: pendapatan awal dibanding akhir, bukan kenaikannya."
+    ]
+   },
+   {
+    "id": "a-q1-09",
+    "type": "mc",
+    "level": 2,
+    "skill": "algebra",
+    "stem": "If `3^(x+2) - 3^x = 72`, what is the value of `x`?",
+    "choices": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "8"
+    ],
+    "key": [
+     1
+    ],
+    "why": "Keluarkan `3^x`: `3^x (9 - 1) = 72`, jadi `3^x = 9` dan `x = 2`.",
+    "notes": [
+     "`27 - 3 = 24`.",
+     "`81 - 9 = 72`.",
+     "`243 - 27 = 216`.",
+     "Ini nilai `x + 2`, bukan `x`.",
+     "Ini faktor `9 - 1`."
+    ]
+   },
+   {
+    "id": "a-q1-10",
+    "type": "mc",
+    "level": 3,
+    "skill": "arithmetic",
+    "stem": "A tank holds 60 liters of a solution that is 20 percent salt by volume. How many liters of water must evaporate, with no loss of salt, for the remaining solution to be 25 percent salt?",
+    "choices": [
+     "5",
+     "10",
+     "12",
+     "15",
+     "48"
+    ],
+    "key": [
+     2
+    ],
+    "why": "Garamnya tetap `0.20 * 60 = 12` liter. Supaya 12 menjadi 25%, volumenya harus `12/0.25 = 48`. Jadi 12 liter air menguap.",
+    "notes": [
+     "Ini selisih persennya, bukan liter.",
+     "Sisa 50 liter berarti 24% garam.",
+     "`60 - 48 = 12`.",
+     "`0.25 * 60`: jumlah garam kalau volumenya tetap.",
+     "Ini volume yang tersisa, bukan yang menguap."
+    ]
+   },
+   {
+    "id": "a-q1-11",
+    "type": "mc",
+    "level": 3,
+    "skill": "geometry",
+    "stem": "In the `xy`-plane, what is the distance from the origin to the line with equation `3x + 4y = 24`?",
+    "choices": [
+     "2.4",
+     "3.6",
+     "4.8",
+     "5",
+     "6"
+    ],
+    "key": [
+     2
+    ],
+    "why": "Garis memotong sumbu di `(8, 0)` dan `(0, 6)`, jadi terbentuk segitiga siku-siku 6-8-10. Luasnya `(6 * 8)/2 = 24`. Jarak yang dicari adalah tinggi ke sisi miring: `(2 * 24)/10 = 4.8`.",
+    "notes": [
+     "`24/10`: lupa mengalikan 2.",
+     "Bukan tinggi ke sisi miring.",
+     "Tinggi segitiga 6-8-10 ke sisi miringnya.",
+     "Ini setengah sisi miring, yaitu jarak ke titik tengahnya.",
+     "Ini jarak ke titik potong sumbu `y`."
+    ]
+   },
+   {
+    "id": "a-q1-12",
+    "type": "ne",
+    "level": 3,
+    "skill": "data",
+    "stem": "A box contains 4 red marbles and 6 blue marbles. If 2 marbles are selected at random, without replacement, what is the probability that they are of different colors? Give your answer as a fraction.",
+    "answer": {
+     "num": 8,
+     "den": 15
+    },
+    "why": "Merah lalu biru: `4/10 * 6/9 = 24/90`. Biru lalu merah: `6/10 * 4/9 = 24/90`. Jumlahnya `48/90 = 8/15`. Kesalahan umum: hanya menghitung satu urutan."
+   }
+  ],
+  "q2h": [
+   {
+    "id": "a-q2h-01",
+    "type": "qc",
+    "level": 3,
+    "skill": "arithmetic",
+    "stem": "",
+    "given": "`p` and `q` are different prime numbers.",
+    "a": "The number of positive divisors of `p^3 q`",
+    "b": "The number of positive divisors of `p^2 q^2`",
+    "key": [
+     1
+    ],
+    "why": "Banyak pembagi didapat dari (pangkat + 1) yang dikalikan. `p^3 q` punya `4 * 2 = 8` pembagi, `p^2 q^2` punya `3 * 3 = 9`. Nilai `p` dan `q` tidak berpengaruh."
+   },
+   {
+    "id": "a-q2h-02",
+    "type": "qc",
+    "level": 3,
+    "skill": "algebra",
+    "stem": "",
+    "given": "`a > b > 0`",
+    "a": "`a/b + b/a`",
+    "b": "2",
+    "key": [
+     0
+    ],
+    "why": "`a/b + b/a - 2 = (a - b)^2/(ab)`. Karena `a` dan `b` berbeda dan positif, nilai ini selalu lebih besar dari 0. Quantity A selalu lebih besar."
+   },
+   {
+    "id": "a-q2h-03",
+    "type": "qc",
+    "level": 3,
+    "skill": "geometry",
+    "stem": "",
+    "given": "Two sides of a triangle have lengths 6 and 8.",
+    "a": "The area of the triangle",
+    "b": "25",
+    "key": [
+     1
+    ],
+    "why": "Dengan alas 8, tingginya paling besar 6, yaitu saat kedua sisi tegak lurus. Luas maksimumnya `(8 * 6)/2 = 24`, jadi selalu di bawah 25. Jebakannya: memilih “tidak bisa ditentukan” karena sudutnya tidak diketahui."
+   },
+   {
+    "id": "a-q2h-04",
+    "type": "qc",
+    "level": 3,
+    "skill": "data",
+    "stem": "",
+    "given": "List `S` consists of the numbers `a`, `b`, `c`, and `d`. List `T` consists of the numbers `10 - a`, `10 - b`, `10 - c`, and `10 - d`.",
+    "a": "The standard deviation of the numbers in `S`",
+    "b": "The standard deviation of the numbers in `T`",
+    "key": [
+     2
+    ],
+    "why": "Mengalikan dengan `-1` membalik posisi, menambah 10 menggeser posisi. Jarak setiap bilangan ke rata-ratanya tidak berubah, jadi standar deviasinya sama."
+   },
+   {
+    "id": "a-q2h-05",
+    "type": "qc",
+    "level": 3,
+    "skill": "data",
+    "stem": "",
+    "given": "In a group of 40 people, 25 speak French and 20 speak Spanish.",
+    "a": "The number of people in the group who speak both languages",
+    "b": "10",
+    "key": [
+     3
+    ],
+    "why": "`25 + 20 - 40 = 5` hanya batas bawah, yaitu kalau semua orang bicara setidaknya satu bahasa. Kalau ada yang tidak bisa keduanya, irisannya bisa sampai 20. Jadi nilainya antara 5 dan 20."
+   },
+   {
+    "id": "a-q2h-06",
+    "type": "mc",
+    "level": 3,
+    "skill": "arithmetic",
+    "stem": "When the positive integer `n` is divided by 12, the remainder is 7. What is the remainder when `n^2 + n` is divided by 12?",
+    "choices": [
+     "1",
+     "2",
+     "5",
+     "8",
+     "11"
+    ],
+    "key": [
+     3
+    ],
+    "why": "Sisa pembagian cukup dihitung dari sisanya: `7^2 + 7 = 56`, dan `56 = 4 * 12 + 8`. Sisanya 8.",
+    "notes": [
+     "Ini sisa `n^2` saja: `49 = 48 + 1`.",
+     "`14 = 12 + 2`: menghitung `2n`, bukan `n^2 + n`.",
+     "Tidak muncul dari `7^2 + 7`.",
+     "`56 - 48 = 8`.",
+     "Tidak muncul dari `7^2 + 7`."
+    ]
+   },
+   {
+    "id": "a-q2h-07",
+    "type": "mc",
+    "level": 3,
+    "skill": "algebra",
+    "stem": "Working alone, pump A fills an empty pool in 6 hours and pump B fills it in 9 hours. The two pumps start together on the empty pool, but pump A stops after 2 hours. How many more hours does pump B need to finish filling the pool alone?",
+    "choices": [
+     "3",
+     "4",
+     "4.5",
+     "5",
+     "6"
+    ],
+    "key": [
+     1
+    ],
+    "why": "Dalam 2 jam terisi `2/6 + 2/9 = 5/9`. Sisanya `4/9`, dan pompa B mengisi `1/9` per jam. Jadi perlu 4 jam lagi.",
+    "notes": [
+     "`6 - 3`: waktunya tidak bisa dikurangi begitu.",
+     "`4/9` dibagi `1/9`.",
+     "Setengah dari 9, padahal terisi lebih dari setengah.",
+     "Terisi `5/9`, tetapi yang ditanya sisanya.",
+     "Ini total waktu pompa B, termasuk 2 jam pertama."
+    ]
+   },
+   {
+    "id": "a-q2h-08",
+    "type": "mc",
+    "level": 3,
+    "skill": "geometry",
+    "stem": "An equilateral triangle is inscribed in a circle of radius 6. What is the area of the region that is inside the circle but outside the triangle?",
+    "choices": [
+     "`12 pi - 9 sqrt(3)`",
+     "`36 pi - 36 sqrt(3)`",
+     "`36 pi - 27 sqrt(3)`",
+     "`36 pi - 18 sqrt(3)`",
+     "`36 pi - 9 sqrt(3)`"
+    ],
+    "key": [
+     2
+    ],
+    "why": "Dari pusat lingkaran, segitiga terbagi jadi tiga segitiga sama besar dengan sisi 6, 6 dan sudut 120 derajat. Alas masing-masing `6 sqrt(3)` dan tingginya 3, jadi luasnya `9 sqrt(3)`. Totalnya `27 sqrt(3)`, dan luas lingkaran `36 pi`.",
+    "notes": [
+     "Ini luas satu dari tiga tembereng di luar segitiga.",
+     "Memakai sisi 12 untuk segitiganya, padahal 12 adalah diameter.",
+     "Lingkaran dikurangi `3 * 9 sqrt(3)`.",
+     "Baru mengurangi dua dari tiga bagian segitiga.",
+     "Baru mengurangi satu dari tiga bagian segitiga."
+    ]
+   },
+   {
+    "id": "a-q2h-09",
+    "type": "mc",
+    "level": 3,
+    "skill": "data",
+    "stem": "How many even 4-digit positive integers have four different digits?",
+    "choices": [
+     "2,016",
+     "2,240",
+     "2,268",
+     "2,296",
+     "2,520"
+    ],
+    "key": [
+     3
+    ],
+    "why": "Pisahkan menurut digit terakhir. Kalau 0: `9 * 8 * 7 = 504`. Kalau 2, 4, 6, atau 8: digit pertama tidak boleh 0 dan tidak boleh sama dengan digit terakhir, jadi `4 * 8 * 8 * 7 = 1792`. Totalnya 2296.",
+    "notes": [
+     "`4 * 9 * 8 * 7`: lupa kasus digit terakhir 0 dan membolehkan 0 di depan.",
+     "`5 * 8 * 8 * 7`: memperlakukan 0 seperti digit genap lain.",
+     "Setengah dari semua bilangan berdigit berbeda (4536), padahal genap dan ganjil tidak sama banyak.",
+     "`504 + 1792`.",
+     "`5 * 9 * 8 * 7`: masih menghitung bilangan yang diawali 0."
+    ]
+   },
+   {
+    "id": "a-q2h-10",
+    "type": "mc",
+    "level": 3,
+    "skill": "algebra",
+    "stem": "If `x + 1/x = 5`, what is the value of `(x - 1/x)^2`?",
+    "choices": [
+     "16",
+     "21",
+     "23",
+     "25",
+     "27"
+    ],
+    "key": [
+     1
+    ],
+    "why": "`(x + 1/x)^2 = x^2 + 2 + 1/x^2 = 25` dan `(x - 1/x)^2 = x^2 - 2 + 1/x^2`. Bedanya 4, jadi hasilnya `25 - 4 = 21`. Tidak perlu mencari `x`.",
+    "notes": [
+     "Kuadrat dari 4, tidak sesuai identitasnya.",
+     "`25 - 4`.",
+     "Ini nilai `x^2 + 1/x^2`.",
+     "Ini kuadrat dari jumlahnya.",
+     "`25 + 2`: tandanya terbalik."
+    ]
+   },
+   {
+    "id": "a-q2h-11",
+    "type": "ma",
+    "level": 3,
+    "skill": "algebra",
+    "stem": "For which of the following values of `k` does the equation `x^2 + kx + 9 = 0` have two different real solutions?",
+    "choices": [
+     "`-10`",
+     "`-6`",
+     "0",
+     "4",
+     "6",
+     "7"
+    ],
+    "key": [
+     0,
+     5
+    ],
+    "why": "Perlu diskriminan positif: `k^2 - 36 > 0`, jadi `k > 6` atau `k < -6`. Tepat di `6` dan `-6` hanya ada satu solusi.",
+    "notes": [
+     "`100 - 36 > 0`.",
+     "Diskriminannya 0: hanya satu solusi, `x = 3`.",
+     "`x^2 = -9` tidak punya solusi real.",
+     "`16 - 36 < 0`.",
+     "Diskriminannya 0: hanya satu solusi, `x = -3`.",
+     "`49 - 36 > 0`."
+    ]
+   },
+   {
+    "id": "a-q2h-12",
+    "type": "mc",
+    "level": 3,
+    "skill": "geometry",
+    "stem": "In the `xy`-plane, which of the following is an equation of the line that consists of all points equidistant from `(1, 2)` and `(7, 10)`?",
+    "choices": [
+     "`4x - 3y = -2`",
+     "`3x - 4y = -12`",
+     "`3x + 4y = 25`",
+     "`4x + 3y = 34`",
+     "`3x + 4y = 36`"
+    ],
+    "key": [
+     4
+    ],
+    "why": "Garis itu melewati titik tengah `(4, 6)` dan tegak lurus terhadap ruas garisnya. Kemiringan ruas `8/6 = 4/3`, jadi kemiringan garisnya `-3/4`. Hasilnya `3x + 4y = 3 * 4 + 4 * 6 = 36`.",
+    "notes": [
+     "Ini garis yang melewati kedua titik itu sendiri.",
+     "Melewati titik tengah, tetapi kemiringannya `3/4`.",
+     "Kemiringannya benar, tetapi tidak melewati `(4, 6)`.",
+     "Melewati titik tengah, tetapi kemiringannya `-4/3`.",
+     "Kemiringan `-3/4` dan melewati `(4, 6)`."
+    ]
+   },
+   {
+    "id": "a-q2h-13",
+    "type": "mc",
+    "level": 3,
+    "skill": "data",
+    "stem": "A list consists of 7 different positive integers. The median of the list is 12 and the range is 20. What is the greatest possible value of the average (arithmetic mean) of the list?",
+    "choices": [
+     "14",
+     "15",
+     "16",
+     "17",
+     "18"
+    ],
+    "key": [
+     4
+    ],
+    "why": "Buat semua bilangan sebesar mungkin. Di bawah median: 9, 10, 11. Bilangan terbesar `9 + 20 = 29`, dan dua di bawahnya 28 dan 27. Jumlahnya `9 + 10 + 11 + 12 + 27 + 28 + 29 = 126`, jadi rata-ratanya 18.",
+    "notes": [
+     "Masih bisa lebih besar.",
+     "Masih bisa lebih besar.",
+     "Masih bisa lebih besar.",
+     "Masih bisa lebih besar.",
+     "`126/7`."
+    ]
+   },
+   {
+    "id": "a-q2h-14",
+    "type": "ne",
+    "level": 3,
+    "skill": "arithmetic",
+    "stem": "A store marks each coat at a price 60 percent above the store’s cost. When the store sells a coat at a discount of `x` percent off the marked price, its profit is 20 percent of the cost. What is the value of `x`?",
+    "answer": {
+     "value": 25
+    },
+    "why": "Misalkan modalnya 100. Harga label 160 dan harga jual 120. Diskonnya `40/160 = 25%`. Kesalahan umum: `60 - 20 = 40`, padahal diskon dihitung dari harga label."
+   },
+   {
+    "id": "a-q2h-15",
+    "type": "ma",
+    "level": 3,
+    "skill": "geometry",
+    "stem": "The length of each side of a triangle is an integer. Two of the sides have lengths 5 and 11. Which of the following could be the perimeter of the triangle?",
+    "choices": [
+     "20",
+     "22",
+     "23",
+     "26",
+     "31",
+     "32"
+    ],
+    "key": [
+     2,
+     3,
+     4
+    ],
+    "why": "Sisi ketiga harus lebih dari `11 - 5 = 6` dan kurang dari `11 + 5 = 16`, jadi 7 sampai 15. Kelilingnya antara `16 + 7 = 23` dan `16 + 15 = 31`.",
+    "notes": [
+     "Sisi ketiga 4, terlalu pendek.",
+     "Sisi ketiga 6: segitiganya jadi garis lurus.",
+     "Sisi ketiga 7.",
+     "Sisi ketiga 10.",
+     "Sisi ketiga 15.",
+     "Sisi ketiga 16: segitiganya jadi garis lurus."
+    ]
+   }
+  ],
+  "q2m": [
+   {
+    "id": "a-q2m-01",
+    "type": "qc",
+    "level": 2,
+    "skill": "arithmetic",
+    "stem": "",
+    "a": "25 percent of 84",
+    "b": "84 percent of 25",
+    "key": [
+     2
+    ],
+    "why": "`25/100 * 84 = 84/100 * 25`, keduanya 21. `a` persen dari `b` selalu sama dengan `b` persen dari `a`."
+   },
+   {
+    "id": "a-q2m-02",
+    "type": "qc",
+    "level": 2,
+    "skill": "algebra",
+    "stem": "",
+    "given": "`2x + 3 = 11` and `y = x^2`",
+    "a": "`y`",
+    "b": "15",
+    "key": [
+     0
+    ],
+    "why": "`2x = 8`, jadi `x = 4` dan `y = 16`."
+   },
+   {
+    "id": "a-q2m-03",
+    "type": "qc",
+    "level": 2,
+    "skill": "geometry",
+    "stem": "",
+    "given": "The length of rectangle `R` is increased by 10 percent and its width is decreased by 10 percent to form a new rectangle.",
+    "a": "The area of the new rectangle",
+    "b": "The area of rectangle `R`",
+    "key": [
+     1
+    ],
+    "why": "Luas barunya `1.1 * 0.9 = 0.99` kali luas awal, jadi sedikit lebih kecil. Naik 10% lalu turun 10% tidak kembali ke nilai semula."
+   },
+   {
+    "id": "a-q2m-04",
+    "type": "qc",
+    "level": 2,
+    "skill": "data",
+    "stem": "",
+    "given": "An integer is selected at random from the integers from 1 to 20, inclusive.",
+    "a": "The probability that the integer is prime",
+    "b": "The probability that the integer is a multiple of 3",
+    "key": [
+     0
+    ],
+    "why": "Bilangan prima: 2, 3, 5, 7, 11, 13, 17, 19, ada 8. Kelipatan 3: 3, 6, 9, 12, 15, 18, ada 6. Ingat, 1 bukan prima."
+   },
+   {
+    "id": "a-q2m-05",
+    "type": "qc",
+    "level": 2,
+    "skill": "algebra",
+    "stem": "",
+    "given": "`x > 0`",
+    "a": "`x^2`",
+    "b": "`2x`",
+    "key": [
+     3
+    ],
+    "why": "Coba `x = 1`: 1 lawan 2, B lebih besar. Coba `x = 3`: 9 lawan 6, A lebih besar. Dua hasil berbeda berarti tidak bisa ditentukan."
+   },
+   {
+    "id": "a-q2m-06",
+    "type": "mc",
+    "level": 2,
+    "skill": "arithmetic",
+    "stem": "A recipe calls for flour and sugar in the ratio 5 to 2. If 15 cups of flour are used, how many cups of flour and sugar are used in all?",
+    "choices": [
+     "6",
+     "17",
+     "21",
+     "22",
+     "35"
+    ],
+    "key": [
+     2
+    ],
+    "why": "15 adalah 3 kali 5, jadi gulanya `3 * 2 = 6` cangkir. Totalnya 21.",
+    "notes": [
+     "Ini gulanya saja.",
+     "`15 + 2`: gulanya belum ikut dikali 3.",
+     "`15 + 6`.",
+     "`15 + 5 + 2`.",
+     "`5 * 7`: 5 cangkir dikali jumlah bagian."
+    ]
+   },
+   {
+    "id": "a-q2m-07",
+    "type": "mc",
+    "level": 2,
+    "skill": "algebra",
+    "stem": "A taxi ride costs $4 plus $1.50 for each kilometer traveled. If a ride cost $25, how many kilometers was it?",
+    "choices": [
+     "14",
+     "15",
+     "16",
+     "18",
+     "21"
+    ],
+    "key": [
+     0
+    ],
+    "why": "`25 - 4 = 21` dolar untuk jarak, dan `21/1.5 = 14`.",
+    "notes": [
+     "`21/1.5`.",
+     "Biayanya `4 + 22.5 = 26.5`.",
+     "Biayanya 28.",
+     "Biayanya 31.",
+     "Ini dolarnya, belum dibagi 1,5."
+    ]
+   },
+   {
+    "id": "a-q2m-08",
+    "type": "mc",
+    "level": 2,
+    "skill": "geometry",
+    "stem": "The sum of the measures of the interior angles of a polygon is 1,260 degrees. How many sides does the polygon have?",
+    "choices": [
+     "6",
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "key": [
+     3
+    ],
+    "why": "Jumlah sudut dalam `(n - 2) * 180`. `1260/180 = 7`, jadi `n = 9`.",
+    "notes": [
+     "Jumlah sudutnya 720.",
+     "`1260/180 = 7`, tetapi masih harus ditambah 2.",
+     "Jumlah sudutnya 1080.",
+     "`7 + 2`.",
+     "Jumlah sudutnya 1440."
+    ]
+   },
+   {
+    "id": "a-q2m-09",
+    "type": "mc",
+    "level": 2,
+    "skill": "data",
+    "stem": "The average (arithmetic mean) of 6 numbers is 12. When one of the numbers is removed, the average of the remaining numbers is 10. What number was removed?",
+    "choices": [
+     "2",
+     "12",
+     "14",
+     "20",
+     "22"
+    ],
+    "key": [
+     4
+    ],
+    "why": "Jumlah awal `6 * 12 = 72`, jumlah sisanya `5 * 10 = 50`. Yang dibuang `72 - 50 = 22`.",
+    "notes": [
+     "Ini selisih kedua rata-rata.",
+     "`72 - 60`: sisanya dikira masih 6 bilangan.",
+     "`12 + 2`.",
+     "Tidak cocok: sisanya jadi 52.",
+     "`72 - 50`."
+    ]
+   },
+   {
+    "id": "a-q2m-10",
+    "type": "mc",
+    "level": 2,
+    "skill": "arithmetic",
+    "stem": "A store sold 240 books on Monday, which was 20 percent more than it sold on Sunday. How many books did the store sell on Sunday?",
+    "choices": [
+     "180",
+     "192",
+     "200",
+     "220",
+     "288"
+    ],
+    "key": [
+     2
+    ],
+    "why": "240 adalah 120% dari penjualan Minggu, jadi `240/1.2 = 200`.",
+    "notes": [
+     "Tidak cocok: 180 ditambah 20% adalah 216.",
+     "`240 * 0.8`: mengurangi 20% dari Senin, bukan dari Minggu.",
+     "`200 * 1.2 = 240`.",
+     "`240 - 20`: persen dianggap jumlah buku.",
+     "Menambah 20% lagi, arahnya terbalik."
+    ]
+   },
+   {
+    "id": "a-q2m-11",
+    "type": "ma",
+    "level": 2,
+    "skill": "arithmetic",
+    "stem": "Which of the following integers are multiples of both 4 and 6?",
+    "choices": [
+     "18",
+     "24",
+     "36",
+     "44",
+     "60",
+     "64"
+    ],
+    "key": [
+     1,
+     2,
+     4
+    ],
+    "why": "Kelipatan 4 sekaligus 6 adalah kelipatan 12. Bukan kelipatan 24: 36 dan 60 juga termasuk.",
+    "notes": [
+     "Bukan kelipatan 4.",
+     "`12 * 2`.",
+     "`12 * 3`.",
+     "Bukan kelipatan 6.",
+     "`12 * 5`.",
+     "Bukan kelipatan 6."
+    ]
+   },
+   {
+    "id": "a-q2m-12",
+    "type": "mc",
+    "level": 2,
+    "skill": "algebra",
+    "stem": "If `x` is an integer and `5 - 2x <= 11`, what is the least possible value of `x`?",
+    "choices": [
+     "`-8`",
+     "`-3`",
+     "`-2`",
+     "3",
+     "8"
+    ],
+    "key": [
+     1
+    ],
+    "why": "`-2x <= 6`. Dibagi `-2`, tandanya berbalik: `x >= -3`. Nilai terkecilnya `-3`.",
+    "notes": [
+     "`5 + 16 = 21`, lebih dari 11.",
+     "`5 + 6 = 11`, tepat di batas dan masih boleh.",
+     "Memenuhi, tetapi `-3` lebih kecil dan juga memenuhi.",
+     "Muncul kalau tanda pertidaksamaan atau minusnya terlewat.",
+     "Muncul dari `(5 + 11)/2`."
+    ]
+   },
+   {
+    "id": "a-q2m-13",
+    "type": "mc",
+    "level": 2,
+    "skill": "geometry",
+    "stem": "The radius of a right circular cylinder is doubled and its height is halved. The volume of the new cylinder is what percent of the volume of the original cylinder?",
+    "choices": [
+     "50%",
+     "100%",
+     "150%",
+     "200%",
+     "400%"
+    ],
+    "key": [
+     3
+    ],
+    "why": "Volume `pi r^2 h`. Jari-jari dua kali membuat luas alas 4 kali, tinggi setengah membuat hasilnya `4/2 = 2` kali. Jadi 200% dari semula.",
+    "notes": [
+     "Hanya memperhitungkan tinggi.",
+     "Mengira dua kali dan setengah saling menghapus; jari-jarinya dikuadratkan.",
+     "Tidak sesuai dengan `4 * 1/2`.",
+     "`4 * 1/2 = 2`.",
+     "Lupa bahwa tingginya jadi setengah."
+    ]
+   },
+   {
+    "id": "a-q2m-14",
+    "type": "ne",
+    "level": 2,
+    "skill": "data",
+    "stem": "In a class of 30 students, 18 play soccer, 15 play tennis, and 4 play neither sport. How many of the students play both?",
+    "answer": {
+     "value": 7
+    },
+    "why": "Yang main setidaknya satu olahraga `30 - 4 = 26`. Kalau dijumlah `18 + 15 = 33`, yang main keduanya terhitung dua kali. Jadi `33 - 26 = 7`."
+   },
+   {
+    "id": "a-q2m-15",
+    "type": "ma",
+    "level": 2,
+    "skill": "algebra",
+    "stem": "Which of the following are solutions of the equation `x^2 - x - 12 = 0`?",
+    "choices": [
+     "`-4`",
+     "`-3`",
+     "`-1`",
+     "4",
+     "6",
+     "12"
+    ],
+    "key": [
+     1,
+     3
+    ],
+    "why": "`x^2 - x - 12 = (x - 4)(x + 3)`, jadi `x = 4` atau `x = -3`.",
+    "notes": [
+     "`16 + 4 - 12 = 8`.",
+     "`9 + 3 - 12 = 0`.",
+     "`1 + 1 - 12 = -10`.",
+     "`16 - 4 - 12 = 0`.",
+     "`36 - 6 - 12 = 18`.",
+     "`144 - 12 - 12 = 120`."
+    ]
+   }
+  ]
+ }
+}
