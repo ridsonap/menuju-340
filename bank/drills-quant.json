@@ -1,0 +1,828 @@
+{
+ "passages": {},
+ "figures": {
+  "dq-f1": {
+   "kind": "svg",
+   "viewBox": "0 0 224 200",
+   "body": "<circle cx='110' cy='104' r='80'/><path d='M30 104L190 104L53.7 47.2Z'/><circle class='point' cx='110' cy='104' r='2'/><text x='14' y='109'>A</text><text x='198' y='109'>B</text><text x='38' y='42'>C</text><text x='24' y='76'>5</text><text x='124' y='68'>12</text>",
+   "alt": "Triangle ABC inscribed in a circle. Side AB is a diameter of the circle, AC is labeled 5, and BC is labeled 12."
+  },
+  "dq-f2": {
+   "kind": "svg",
+   "viewBox": "0 0 232 204",
+   "body": "<path d='M112 22L22 182L212 182Z'/><path d='M76 86L152 86'/><text x='107' y='15'>A</text><text x='6' y='196'>B</text><text x='216' y='196'>C</text><text x='58' y='88'>D</text><text x='160' y='88'>E</text><text x='78' y='54'>4</text><text x='32' y='136'>6</text>",
+   "alt": "Triangle ABC with point D on side AB and point E on side AC. Segment DE is parallel to side BC. AD is labeled 4 and DB is labeled 6."
+  },
+  "dq-f3": {
+   "kind": "table",
+   "title": "Commuters surveyed, by means of travel and distance traveled",
+   "head": [
+    "Means of travel",
+    "Less than 5 km",
+    "5 to 10 km",
+    "More than 10 km"
+   ],
+   "rows": [
+    [
+     "Bus",
+     60,
+     90,
+     50
+    ],
+    [
+     "Car",
+     40,
+     90,
+     110
+    ],
+    [
+     "Bicycle",
+     110,
+     40,
+     10
+    ],
+    [
+     "On foot",
+     90,
+     10,
+     0
+    ]
+   ]
+  }
+ },
+ "questions": [
+  {
+   "id": "dq-qc-01",
+   "type": "qc",
+   "level": 2,
+   "skill": "arithmetic",
+   "stem": "",
+   "a": "The number of integers from 15 to 60, inclusive",
+   "b": "45",
+   "key": [
+    0
+   ],
+   "why": "`60 - 15 = 45` belum menghitung ujung pertamanya. Karena kedua ujung ikut, jumlahnya `45 + 1 = 46`. Quantity A lebih besar."
+  },
+  {
+   "id": "dq-qc-02",
+   "type": "qc",
+   "level": 3,
+   "skill": "algebra",
+   "stem": "",
+   "given": "`a > 0 > b`",
+   "a": "`(a + b)^2`",
+   "b": "`a^2 + b^2`",
+   "key": [
+    1
+   ],
+   "why": "`(a + b)^2 = a^2 + b^2 + 2ab`. Karena tandanya berbeda, `2ab` negatif, jadi Quantity A lebih kecil."
+  },
+  {
+   "id": "dq-qc-03",
+   "type": "qc",
+   "level": 2,
+   "skill": "algebra",
+   "stem": "",
+   "given": "`x^2 = 16` and `y^3 = 64`",
+   "a": "`x`",
+   "b": "`y`",
+   "key": [
+    3
+   ],
+   "why": "`y` pasti 4, tetapi `x` bisa 4 atau `-4`. Jadi keduanya bisa sama atau Quantity B lebih besar. Jebakannya: lupa akar negatif."
+  },
+  {
+   "id": "dq-qc-04",
+   "type": "qc",
+   "level": 3,
+   "skill": "geometry",
+   "figure": "dq-f1",
+   "stem": "",
+   "given": "`AB` is a diameter of the circle.",
+   "a": "The area of the circle",
+   "b": "`40 pi`",
+   "key": [
+    0
+   ],
+   "why": "Sudut yang menghadap diameter selalu 90 derajat, jadi `AB = sqrt(5^2 + 12^2) = 13`. Jari-jarinya 6.5 dan luasnya `42.25 pi`, lebih dari `40 pi`."
+  },
+  {
+   "id": "dq-qc-05",
+   "type": "qc",
+   "level": 2,
+   "skill": "data",
+   "stem": "",
+   "given": "A shelf holds 10 different books.",
+   "a": "The number of ways to choose 3 of the books",
+   "b": "The number of ways to choose 7 of the books",
+   "key": [
+    2
+   ],
+   "why": "Memilih 3 buku sama saja dengan menentukan 7 buku yang ditinggal. Jumlah caranya sama, yaitu 120."
+  },
+  {
+   "id": "dq-qc-06",
+   "type": "qc",
+   "level": 3,
+   "skill": "arithmetic",
+   "stem": "",
+   "given": "`p` is a prime number greater than 3.",
+   "a": "The remainder when `p^2` is divided by 12",
+   "b": "1",
+   "key": [
+    2
+   ],
+   "why": "`p^2 - 1 = (p - 1)(p + 1)`. Kedua faktor itu genap, dan salah satunya kelipatan 3, jadi hasilnya habis dibagi 12. Sisa `p^2` selalu 1. Cek: `25 = 24 + 1`, `49 = 48 + 1`."
+  },
+  {
+   "id": "dq-qc-07",
+   "type": "qc",
+   "level": 3,
+   "skill": "algebra",
+   "stem": "",
+   "given": "`0 < x < 1`",
+   "a": "`1/(1 + x)`",
+   "b": "`1 - x`",
+   "key": [
+    0
+   ],
+   "why": "Kalikan keduanya dengan `1 + x`, yang positif: 1 lawan `(1 - x)(1 + x) = 1 - x^2`. Karena `x^2 > 0`, Quantity A selalu lebih besar."
+  },
+  {
+   "id": "dq-qc-08",
+   "type": "qc",
+   "level": 3,
+   "skill": "geometry",
+   "stem": "",
+   "a": "The height of an equilateral triangle with perimeter 12",
+   "b": "The length of a diagonal of a square with perimeter 10",
+   "key": [
+    1
+   ],
+   "why": "Sisi segitiganya 4, tingginya `2 sqrt(3)`, sekitar 3.46. Sisi perseginya 2.5, diagonalnya `2.5 sqrt(2)`, sekitar 3.54. Quantity B sedikit lebih besar."
+  },
+  {
+   "id": "dq-qc-09",
+   "type": "qc",
+   "level": 3,
+   "skill": "data",
+   "stem": "",
+   "given": "List `L` consists of 10 numbers that are not all equal. List `M` consists of the same 10 numbers and one more number, which is equal to the average (arithmetic mean) of the 10 numbers.",
+   "a": "The standard deviation of the numbers in `L`",
+   "b": "The standard deviation of the numbers in `M`",
+   "key": [
+    0
+   ],
+   "why": "Rata-ratanya tidak berubah, dan angka tambahan berjarak 0 dari rata-rata. Jumlah kuadrat jaraknya tetap, tetapi dibagi 11, bukan 10. Simpangan baku `M` lebih kecil."
+  },
+  {
+   "id": "dq-qc-10",
+   "type": "qc",
+   "level": 2,
+   "skill": "algebra",
+   "stem": "",
+   "given": "`3 < x < 5` and `4 < y < 6`",
+   "a": "`xy`",
+   "b": "20",
+   "key": [
+    3
+   ],
+   "why": "`xy` bisa mendekati 12 (misalnya `3.1 * 4.1`) atau mendekati 30 (misalnya `4.9 * 5.9`). Dibanding 20, hasilnya berubah-ubah."
+  },
+  {
+   "id": "dq-qc-11",
+   "type": "qc",
+   "level": 2,
+   "skill": "arithmetic",
+   "stem": "",
+   "given": "The price of a lamp was increased by 25 percent. The new price was then decreased by `x` percent, which returned the lamp to its original price.",
+   "a": "`x`",
+   "b": "25",
+   "key": [
+    1
+   ],
+   "why": "Misalkan harga awalnya 100. Naik `25%` menjadi 125. Untuk kembali ke 100, turunnya 25 dari 125, yaitu `20%`. Quantity B lebih besar."
+  },
+  {
+   "id": "dq-qc-12",
+   "type": "qc",
+   "level": 3,
+   "skill": "geometry",
+   "stem": "",
+   "given": "In the `xy`-plane, line `k` has a negative slope and passes through the point `(2, 3)`.",
+   "a": "The `x`-intercept of line `k`",
+   "b": "2",
+   "key": [
+    0
+   ],
+   "why": "Garisnya turun ke kanan. Di `x = 2` tingginya masih 3, jadi garis baru menyentuh sumbu `x` di sebelah kanan 2."
+  },
+  {
+   "id": "dq-qc-13",
+   "type": "qc",
+   "level": 3,
+   "skill": "data",
+   "stem": "",
+   "given": "The probability that event `E` occurs is 0.6, and the probability that event `F` occurs is 0.5.",
+   "a": "The probability that both `E` and `F` occur",
+   "b": "0.3",
+   "key": [
+    3
+   ],
+   "why": "0.3 hanya benar kalau `E` dan `F` saling bebas, dan soal tidak bilang begitu. Peluang keduanya terjadi bisa dari 0.1 sampai 0.5."
+  },
+  {
+   "id": "dq-qc-14",
+   "type": "qc",
+   "level": 3,
+   "skill": "algebra",
+   "stem": "",
+   "given": "`r` and `s` are the two solutions of the equation `x^2 - 7x + 5 = 0`.",
+   "a": "`1/r + 1/s`",
+   "b": "`7/5`",
+   "key": [
+    2
+   ],
+   "why": "`1/r + 1/s = (r + s)/(rs)`. Dari persamaannya, jumlah akarnya 7 dan hasil kalinya 5, jadi nilainya tepat `7/5`."
+  },
+  {
+   "id": "dq-mc-01",
+   "type": "mc",
+   "level": 2,
+   "skill": "arithmetic",
+   "stem": "If 40 percent of `x` is equal to 30 percent of 60, what is the value of `x`?",
+   "choices": [
+    "24",
+    "40",
+    "45",
+    "54",
+    "80"
+   ],
+   "key": [
+    2
+   ],
+   "why": "`30%` dari 60 adalah 18. Kalau 18 adalah `40%` dari `x`, maka `x = 18/0.4 = 45`.",
+   "notes": [
+    "Ini `40%` dari 60.",
+    "`40%` dari 40 adalah 16, bukan 18.",
+    "`0.4 * 45 = 18`.",
+    "`40%` dari 54 lebih dari 21.",
+    "`60 * 40/30`: kedua persennya tertukar."
+   ]
+  },
+  {
+   "id": "dq-mc-02",
+   "type": "mc",
+   "level": 3,
+   "skill": "algebra",
+   "stem": "If `2^a = 8^(b+1)` and `a + b = 11`, what is the value of `b`?",
+   "choices": [
+    "2",
+    "3",
+    "5",
+    "8",
+    "9"
+   ],
+   "key": [
+    0
+   ],
+   "why": "`8^(b+1) = 2^(3b+3)`, jadi `a = 3b + 3`. Masukkan ke `a + b = 11`: `4b + 3 = 11`, dan `b = 2`.",
+   "notes": [
+    "`a = 9`, dan `2^9 = 8^3`.",
+    "Kalau `b = 3`, `a` harus 12, dan jumlahnya 15.",
+    "Kalau `b = 5`, `a` harus 18, dan jumlahnya 23.",
+    "Ini bilangan pokoknya, bukan nilai `b`.",
+    "Ini nilai `a`."
+   ]
+  },
+  {
+   "id": "dq-mc-03",
+   "type": "mc",
+   "level": 3,
+   "skill": "geometry",
+   "figure": "dq-f2",
+   "stem": "In the figure, `DE` is parallel to `BC`. If the area of triangle `ADE` is 16, what is the area of quadrilateral `DBCE`?",
+   "choices": [
+    "24",
+    "40",
+    "60",
+    "84",
+    "100"
+   ],
+   "key": [
+    3
+   ],
+   "why": "Segitiga `ADE` dan `ABC` sebangun dengan perbandingan sisi `4/10 = 2/5`, jadi perbandingan luasnya `4/25`. Luas `ABC` adalah `16 * 25/4 = 100`, dan sisanya `100 - 16 = 84`.",
+   "notes": [
+    "`16 * 6/4`: luas tidak sebanding dengan panjang sisi.",
+    "`16 * 10/4`: luas mengikuti kuadrat perbandingan sisi.",
+    "Bukan hasil dari perbandingan `4/25`.",
+    "`100 - 16`.",
+    "Ini luas seluruh segitiga `ABC`."
+   ]
+  },
+  {
+   "id": "dq-mc-04",
+   "type": "mc",
+   "level": 3,
+   "skill": "data",
+   "stem": "A box contains 10 light bulbs, 3 of which are defective. If 3 of the bulbs are selected at random, without replacement, what is the probability that at least one of the selected bulbs is defective?",
+   "choices": [
+    "`7/24`",
+    "`3/10`",
+    "`21/40`",
+    "`657/1000`",
+    "`17/24`"
+   ],
+   "key": [
+    4
+   ],
+   "why": "Hitung kebalikannya: tidak ada yang rusak. Peluangnya `7/10 * 6/9 * 5/8 = 7/24`. Jadi peluang minimal satu rusak adalah `1 - 7/24 = 17/24`.",
+   "notes": [
+    "Ini peluang tidak ada yang rusak.",
+    "Ini peluang untuk satu lampu saja.",
+    "Ini peluang tepat satu yang rusak.",
+    "Ini kalau setiap lampu dikembalikan dulu.",
+    "`1 - 7/24`."
+   ]
+  },
+  {
+   "id": "dq-mc-05",
+   "type": "mc",
+   "level": 3,
+   "skill": "algebra",
+   "stem": "For how many integer values of `x` is `x^2 - 9x + 14 < 0`?",
+   "choices": [
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "key": [
+    1
+   ],
+   "why": "`x^2 - 9x + 14 = (x - 2)(x - 7)`. Nilainya negatif di antara 2 dan 7, tanpa kedua ujungnya: 3, 4, 5, 6. Ada 4.",
+   "notes": [
+    "Ada satu bilangan yang terlewat.",
+    "3, 4, 5, dan 6.",
+    "`7 - 2`: ini jaraknya, bukan banyaknya bilangan.",
+    "Ini kalau 2 dan 7 ikut dihitung.",
+    "Ini salah satu ujungnya."
+   ]
+  },
+  {
+   "id": "dq-mc-06",
+   "type": "mc",
+   "level": 2,
+   "skill": "arithmetic",
+   "stem": "A cyclist rides up a hill at an average speed of 12 kilometers per hour and returns down the same road at an average speed of 36 kilometers per hour. What is the cyclist’s average speed, in kilometers per hour, for the entire trip?",
+   "choices": [
+    "18",
+    "20",
+    "24",
+    "27",
+    "30"
+   ],
+   "key": [
+    0
+   ],
+   "why": "Misalkan jalannya 36 km. Naik perlu 3 jam, turun 1 jam. Totalnya 72 km dalam 4 jam, jadi rata-ratanya 18.",
+   "notes": [
+    "72 km dalam 4 jam.",
+    "Waktu naik tiga kali lebih lama, jadi hasilnya lebih rendah.",
+    "Rata-rata 12 dan 36: salah, karena waktunya tidak sama.",
+    "Memberi bobot lebih besar ke kecepatan turun.",
+    "Terlalu dekat ke kecepatan turun."
+   ]
+  },
+  {
+   "id": "dq-mc-07",
+   "type": "mc",
+   "level": 2,
+   "skill": "geometry",
+   "stem": "In the `xy`-plane, the vertices of a triangle are `(0, 0)`, `(8, 0)`, and `(3, k)`, where `k > 0`. If the area of the triangle is 24, what is the value of `k`?",
+   "choices": [
+    "3",
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "key": [
+    3
+   ],
+   "why": "Alasnya di sumbu `x`, panjangnya 8, dan tingginya `k`. `8k/2 = 24`, jadi `k = 6`.",
+   "notes": [
+    "`24/8`: lupa bahwa luas segitiga dibagi 2.",
+    "Luasnya baru 16.",
+    "Luasnya baru 20.",
+    "`8 * 6/2 = 24`.",
+    "Luasnya 32."
+   ]
+  },
+  {
+   "id": "dq-mc-08",
+   "type": "mc",
+   "level": 2,
+   "skill": "data",
+   "stem": "The average (arithmetic mean) of `n` numbers is 20. When the number 35 is added to the list, the average becomes 21. What is the value of `n`?",
+   "choices": [
+    "7",
+    "12",
+    "14",
+    "15",
+    "21"
+   ],
+   "key": [
+    2
+   ],
+   "why": "Angka 35 lebih 14 dari rata-rata baru, dan kelebihan itu menaikkan setiap angka lama 1. Jadi ada 14 angka lama. Cek: `(14 * 20 + 35)/15 = 21`.",
+   "notes": [
+    "Rata-ratanya akan menjadi 21.875.",
+    "Rata-ratanya akan sedikit di atas 21.",
+    "`315/15 = 21`.",
+    "Ini jumlah angka sesudah ditambah 35.",
+    "Ini rata-rata barunya."
+   ]
+  },
+  {
+   "id": "dq-mc-09",
+   "type": "mc",
+   "level": 3,
+   "skill": "arithmetic",
+   "stem": "What is the least positive integer `n` for which `60n` is the square of an integer?",
+   "choices": [
+    "5",
+    "15",
+    "30",
+    "60",
+    "240"
+   ],
+   "key": [
+    1
+   ],
+   "why": "`60 = 2^2 * 3 * 5`. Supaya semua pangkatnya genap, perlu satu 3 dan satu 5 lagi: `n = 15`. Cek: `60 * 15 = 900 = 30^2`.",
+   "notes": [
+    "`300 = 2^2 * 3 * 5^2`: pangkat 3 masih ganjil.",
+    "`900 = 30^2`.",
+    "Ini akar dari 900, bukan `n`.",
+    "`60 * 60` memang kuadrat, tetapi bukan yang terkecil.",
+    "`60 * 240 = 120^2`, tetapi bukan yang terkecil."
+   ]
+  },
+  {
+   "id": "dq-mc-10",
+   "type": "mc",
+   "level": 2,
+   "skill": "algebra",
+   "stem": "If `f(x) = (x + 3)/(x - 2)` and `f(k) = 6`, what is the value of `k`?",
+   "choices": [
+    "`-3`",
+    "1",
+    "`9/5`",
+    "2",
+    "3"
+   ],
+   "key": [
+    4
+   ],
+   "why": "`k + 3 = 6(k - 2) = 6k - 12`. Jadi `15 = 5k` dan `k = 3`. Cek: `6/1 = 6`.",
+   "notes": [
+    "Membuat pembilangnya 0, jadi `f(-3) = 0`.",
+    "Lupa mengalikan 6 dengan 2: `k + 3 = 6k - 2`.",
+    "Salah tanda: `12 - 3`, seharusnya `12 + 3`.",
+    "Membuat penyebutnya 0.",
+    "`f(3) = 6/1`."
+   ]
+  },
+  {
+   "id": "dq-ma-01",
+   "type": "ma",
+   "level": 3,
+   "skill": "arithmetic",
+   "stem": "If `p` and `q` are different prime numbers greater than 2, which of the following must be even?",
+   "choices": [
+    "`pq`",
+    "`p + q`",
+    "`p^2 + q`",
+    "`p + q + 1`",
+    "`pq + p`",
+    "`p - q + 1`"
+   ],
+   "key": [
+    1,
+    2,
+    4
+   ],
+   "why": "Semua bilangan prima di atas 2 ganjil. Ganjil kali ganjil tetap ganjil, dan ganjil ditambah ganjil menjadi genap.",
+   "notes": [
+    "Ganjil kali ganjil: ganjil.",
+    "Ganjil tambah ganjil: genap.",
+    "`p^2` ganjil, ditambah `q` yang ganjil: genap.",
+    "Genap tambah 1: ganjil.",
+    "`pq` ganjil, ditambah `p` yang ganjil: genap.",
+    "Selisihnya genap, tambah 1: ganjil."
+   ]
+  },
+  {
+   "id": "dq-ma-02",
+   "type": "ma",
+   "level": 2,
+   "skill": "algebra",
+   "stem": "Which of the following values of `x` satisfy the inequality `|2x - 5| > 7`?",
+   "choices": [
+    "`-3`",
+    "`-1`",
+    "0",
+    "5",
+    "6",
+    "8"
+   ],
+   "key": [
+    0,
+    5
+   ],
+   "why": "Artinya `2x - 5 > 7` atau `2x - 5 < -7`, jadi `x > 6` atau `x < -1`. Tepat di `-1` dan 6 nilainya sama dengan 7, tidak lebih.",
+   "notes": [
+    "`|-11| = 11`.",
+    "`|-7| = 7`, tidak lebih dari 7.",
+    "`|-5| = 5`.",
+    "`|5| = 5`.",
+    "`|7| = 7`, tidak lebih dari 7.",
+    "`|11| = 11`."
+   ]
+  },
+  {
+   "id": "dq-ma-03",
+   "type": "ma",
+   "level": 3,
+   "skill": "geometry",
+   "stem": "Two sides of a right triangle have lengths 6 and 8. Which of the following could be the length of the third side?",
+   "choices": [
+    "2",
+    "`2 sqrt(7)`",
+    "7",
+    "10",
+    "14"
+   ],
+   "key": [
+    1,
+    3
+   ],
+   "why": "Kalau 6 dan 8 adalah kedua kaki, sisi miringnya `sqrt(36 + 64) = 10`. Kalau 8 yang sisi miring, sisi ketiganya `sqrt(64 - 36) = sqrt(28) = 2 sqrt(7)`.",
+   "notes": [
+    "`8 - 6`: segitiganya menjadi garis lurus.",
+    "8 sebagai sisi miring.",
+    "`49` bukan `100` dan bukan `28`.",
+    "6 dan 8 sebagai kaki.",
+    "`6 + 8`: segitiganya menjadi garis lurus."
+   ]
+  },
+  {
+   "id": "dq-ma-04",
+   "type": "ma",
+   "level": 3,
+   "skill": "data",
+   "stem": "A list consists of 5 different positive integers. The median of the list is 9 and the average (arithmetic mean) is 10. Which of the following could be the greatest integer in the list?",
+   "choices": [
+    "12",
+    "13",
+    "14",
+    "20",
+    "28",
+    "30"
+   ],
+   "key": [
+    2,
+    3,
+    4
+   ],
+   "why": "Jumlahnya 50. Yang terbesar paling tinggi kalau yang lain sekecil mungkin: `50 - (1 + 2 + 9 + 10) = 28`. Paling rendah kalau dua terkecil sebesar mungkin, 7 dan 8: sisanya `50 - 24 = 26`, dibagi menjadi 12 dan 14.",
+   "notes": [
+    "Jumlahnya tidak akan sampai 50.",
+    "Paling banyak `7 + 8 + 9 + 12 + 13 = 49`.",
+    "`7, 8, 9, 12, 14`.",
+    "Misalnya `4, 5, 9, 12, 20`.",
+    "`1, 2, 9, 10, 28`.",
+    "Angka lainnya paling sedikit berjumlah 22."
+   ]
+  },
+  {
+   "id": "dq-ma-05",
+   "type": "ma",
+   "level": 2,
+   "skill": "arithmetic",
+   "stem": "In a jar that contains only red marbles and blue marbles, the ratio of the number of red marbles to the number of blue marbles is 3 to 5. Which of the following could be the total number of marbles in the jar?",
+   "choices": [
+    "15",
+    "20",
+    "24",
+    "35",
+    "40",
+    "64"
+   ],
+   "key": [
+    2,
+    4,
+    5
+   ],
+   "why": "Setiap 3 merah ditemani 5 biru, jadi totalnya kelipatan 8.",
+   "notes": [
+    "Kelipatan 3 dan 5, bukan kelipatan 8.",
+    "Bukan kelipatan 8.",
+    "9 merah dan 15 biru.",
+    "Bukan kelipatan 8.",
+    "15 merah dan 25 biru.",
+    "24 merah dan 40 biru."
+   ]
+  },
+  {
+   "id": "dq-ma-06",
+   "type": "ma",
+   "level": 3,
+   "skill": "algebra",
+   "stem": "If `a < b` and `c < 0`, which of the following must be true?",
+   "choices": [
+    "`a + c < b + c`",
+    "`ac > bc`",
+    "`a/c < b/c`",
+    "`a - c < b - c`",
+    "`a^2 < b^2`"
+   ],
+   "key": [
+    0,
+    1,
+    3
+   ],
+   "why": "Menambah atau mengurangi bilangan yang sama tidak mengubah arah tanda. Mengalikan atau membagi dengan bilangan negatif membaliknya. Kuadrat tidak menjaga urutan kalau ada bilangan negatif.",
+   "notes": [
+    "Kedua sisi ditambah `c`.",
+    "Dikali bilangan negatif: tandanya berbalik.",
+    "Dibagi bilangan negatif: seharusnya `a/c > b/c`.",
+    "Kedua sisi dikurangi `c`.",
+    "Coba `a = -3` dan `b = 1`."
+   ]
+  },
+  {
+   "id": "dq-ne-01",
+   "type": "ne",
+   "level": 2,
+   "skill": "arithmetic",
+   "stem": "After a discount of 15 percent, the price of a shirt is $51. What was the price of the shirt, in dollars, before the discount?",
+   "unit": "dollars",
+   "answer": {
+    "value": 60
+   },
+   "why": "Harga sesudah diskon adalah `85%` dari harga awal. `51/0.85 = 60`. Menambah `15%` ke 51 memberi 58.65, dan itu salah karena `15%`-nya dihitung dari harga awal."
+  },
+  {
+   "id": "dq-ne-02",
+   "type": "ne",
+   "level": 3,
+   "skill": "data",
+   "stem": "How many 3-digit positive integers contain the digit 7 at least once?",
+   "answer": {
+    "value": 252
+   },
+   "why": "Ada 900 bilangan tiga angka. Yang tanpa 7: `8 * 9 * 9 = 648` (angka pertama tidak boleh 0 atau 7). Sisanya `900 - 648 = 252`."
+  },
+  {
+   "id": "dq-ne-03",
+   "type": "ne",
+   "level": 3,
+   "skill": "geometry",
+   "stem": "A point is chosen at random inside a circle of radius 10. What is the probability that the point is closer to the center of the circle than to the circle itself? Give your answer as a fraction.",
+   "answer": {
+    "num": 1,
+    "den": 4
+   },
+   "why": "Titik itu harus berjarak kurang dari 5 dari pusat. Luas lingkaran berjari-jari 5 adalah `25 pi`, dan luas seluruhnya `100 pi`. Peluangnya `1/4`, bukan `1/2`."
+  },
+  {
+   "id": "dq-ne-04",
+   "type": "ne",
+   "level": 2,
+   "skill": "algebra",
+   "stem": "If `x/(x + 4) = 3/5`, what is the value of `x`?",
+   "answer": {
+    "value": 6
+   },
+   "why": "Kalikan silang: `5x = 3x + 12`, jadi `2x = 12` dan `x = 6`. Cek: `6/10 = 3/5`."
+  },
+  {
+   "id": "dq-ne-05",
+   "type": "ne",
+   "level": 3,
+   "skill": "arithmetic",
+   "stem": "What is the sum of the even integers from 2 to 100, inclusive, that are not multiples of 5?",
+   "answer": {
+    "value": 2000
+   },
+   "why": "Jumlah semua bilangan genap: 50 bilangan dengan rata-rata 51, yaitu 2,550. Bilangan genap yang kelipatan 5 adalah 10, 20, sampai 100, jumlahnya 550. Sisanya 2,000."
+  },
+  {
+   "id": "dq-ne-06",
+   "type": "ne",
+   "level": 3,
+   "skill": "data",
+   "stem": "Machine A makes 40 percent of the bolts produced at a factory, and machine B makes the other 60 percent. Of the bolts made by machine A, 2 percent are defective; of those made by machine B, 3 percent are defective. What fraction of the defective bolts produced at the factory are made by machine A? Give your answer as a fraction.",
+   "answer": {
+    "num": 4,
+    "den": 13
+   },
+   "why": "Misalkan ada 1,000 baut. Mesin A membuat 400, dan 8 di antaranya rusak. Mesin B membuat 600, dan 18 di antaranya rusak. Bagian mesin A: `8/26 = 4/13`."
+  },
+  {
+   "id": "dq-di-01",
+   "type": "mc",
+   "level": 2,
+   "skill": "data",
+   "figure": "dq-f3",
+   "stem": "Of the commuters surveyed who travel less than 5 kilometers, approximately what percent go by bicycle or on foot?",
+   "choices": [
+    "29%",
+    "37%",
+    "55%",
+    "67%",
+    "77%"
+   ],
+   "key": [
+    3
+   ],
+   "why": "Yang menempuh kurang dari 5 km: `60 + 40 + 110 + 90 = 300`. Yang bersepeda atau berjalan kaki: 200. `200/300` kira-kira `67%`.",
+   "notes": [
+    "`200/700`: dibagi semua orang yang disurvei.",
+    "`110/300`: baru pesepeda.",
+    "`110/200`: bagian pesepeda dari kedua kelompok itu.",
+    "200 dari 300.",
+    "`200/260`: dibagi semua pesepeda dan pejalan kaki."
+   ]
+  },
+  {
+   "id": "dq-di-02",
+   "type": "ne",
+   "level": 3,
+   "skill": "data",
+   "figure": "dq-f3",
+   "stem": "One commuter is selected at random from those who travel 5 kilometers or more. What is the probability that the commuter goes by bus? Give your answer as a fraction.",
+   "answer": {
+    "num": 7,
+    "den": 20
+   },
+   "why": "Kolom kedua berjumlah 230 dan kolom ketiga 170, jadi ada 400 orang. Yang naik bus `90 + 50 = 140`. Peluangnya `140/400 = 7/20`."
+  },
+  {
+   "id": "dq-di-03",
+   "type": "ma",
+   "level": 3,
+   "skill": "data",
+   "figure": "dq-f3",
+   "stem": "For which of the following means of travel was the median distance traveled by the commuters surveyed from 5 to 10 kilometers?",
+   "choices": [
+    "Bus",
+    "Car",
+    "Bicycle",
+    "On foot"
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "why": "Cari orang yang di tengah. Bus: 200 orang, urutan ke-100 dan 101 ada di kolom kedua (61 sampai 150). Mobil: 240 orang, urutan ke-120 dan 121 juga di kolom kedua (41 sampai 130).",
+   "notes": [
+    "Urutan ke-100 dan 101 dari 200.",
+    "Urutan ke-120 dan 121 dari 240.",
+    "110 dari 160 orang ada di kolom pertama, jadi mediannya kurang dari 5 km.",
+    "90 dari 100 orang ada di kolom pertama."
+   ]
+  },
+  {
+   "id": "dq-di-04",
+   "type": "mc",
+   "level": 3,
+   "skill": "data",
+   "figure": "dq-f3",
+   "stem": "If half of the car commuters who travel less than 5 kilometers switched to bicycles, the total number of bicycle commuters would increase by approximately what percent?",
+   "choices": [
+    "11%",
+    "12.5%",
+    "18%",
+    "20%",
+    "50%"
+   ],
+   "key": [
+    1
+   ],
+   "why": "Yang pindah `40/2 = 20` orang. Pesepeda sekarang `110 + 40 + 10 = 160`. Kenaikannya `20/160 = 12.5%`.",
+   "notes": [
+    "`20/180`: dibagi jumlah sesudah bertambah.",
+    "20 dari 160.",
+    "`20/110`: baru pesepeda jarak dekat.",
+    "Ini jumlah orangnya, bukan persennya.",
+    "Setengah adalah bagian pemakai mobil yang pindah."
+   ]
+  }
+ ]
+}

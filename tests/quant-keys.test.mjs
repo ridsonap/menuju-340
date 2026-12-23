@@ -137,6 +137,53 @@ const ANSWERS = {
   'b-q2h-13': () => { for (const total of range(2, 100)) for (const old of range(1, total - 1)) if (near((24 * (total - old) + 45 * old) / total, 36)) return old / total; },
   'b-q2h-14': () => range(1, 999).filter(n => n % 4 && n % 6).length,
   'b-q2h-15': () => ({ every: n => { const list = [4, 9, 11, 15, n].sort((a, b) => a - b); return near(list[2], mean(list)); } }),
+
+  'dq-qc-01': () => compare([[range(15, 60).length, 45]]),
+  'dq-qc-02': () => compare([[1, -1], [5, -0.1], [0.3, -8]].map(([a, b]) => [(a + b) ** 2, a * a + b * b])),
+  'dq-qc-03': () => compare(range(-20, 20).filter(x => x * x === 16).flatMap(x => range(-20, 20).filter(y => y ** 3 === 64).map(y => [x, y]))),
+  'dq-qc-04': () => compare([[Math.PI * (Math.hypot(5, 12) / 2) ** 2, 40 * Math.PI]]),
+  'dq-qc-05': () => compare([[subsets(range(1, 10), 3).length, subsets(range(1, 10), 7).length]]),
+  'dq-qc-06': () => compare(range(4, 400).filter(isPrime).map(p => [p * p % 12, 1])),
+  'dq-qc-07': () => compare(range(1, 99).map(i => i / 100).map(x => [1 / (1 + x), 1 - x])),
+  'dq-qc-08': () => compare([[Math.sqrt((12 / 3) ** 2 - (12 / 6) ** 2), Math.hypot(10 / 4, 10 / 4)]]),
+  'dq-qc-09': () => compare([range(1, 10), [0, 0, 0, 0, 0, 0, 0, 0, 0, 1], [-5, 2, 2, 8, 90, 3, 3, 1, 0, 7]].map(l => [variance(l), variance([...l, mean(l)])])),
+  'dq-qc-10': () => compare([[3.1, 4.1], [4.9, 5.9], [4, 5]].map(([x, y]) => [x * y, 20])),
+  'dq-qc-11': () => compare(range(0, 100).filter(x => near(1.25 * (1 - x / 100), 1)).map(x => [x, 25])),
+  'dq-qc-12': () => compare([-0.01, -0.5, -1, -3, -200].map(m => [2 - 3 / m, 2])),
+  'dq-qc-13': () => compare(range(0, 50).map(i => i / 100).filter(both => 0.6 + 0.5 - both <= 1 + 1e-12).map(both => [both, 0.3])),
+  'dq-qc-14': () => { const d = Math.sqrt(49 - 20), [r, s] = [(7 + d) / 2, (7 - d) / 2]; return compare([[1 / r + 1 / s, 7 / 5]]); },
+  'dq-mc-01': () => range(1, 200).find(x => near(0.4 * x, 0.3 * 60)),
+  'dq-mc-02': () => range(-20, 20).find(b => near(2 ** (11 - b), 8 ** (b + 1))),
+  'dq-mc-03': () => 16 * ((4 + 6) / 4) ** 2 - 16,
+  'dq-mc-04': () => { const all = subsets([...'DDDGGGGGGG'], 3); return all.filter(s => s.includes('D')).length / all.length; },
+  'dq-mc-05': () => range(-100, 100).filter(x => x * x - 9 * x + 14 < 0).length,
+  'dq-mc-06': () => 2 * 5 / (5 / 12 + 5 / 36),
+  'dq-mc-07': () => range(1, 50).find(k => Math.abs(8 * k - 0 * 3) / 2 === 24),
+  'dq-mc-08': () => range(1, 100).find(n => near((20 * n + 35) / (n + 1), 21)),
+  'dq-mc-09': () => range(1, 1000).find(n => Number.isInteger(Math.sqrt(60 * n))),
+  'dq-mc-10': () => range(-30, 30).filter(k => k !== 2).find(k => near((k + 3) / (k - 2), 6)),
+  'dq-ma-01': () => ({ index: c => {
+    const js = Function('p', 'q', `return ${c.replace(/`/g, '').replace(/pq/g, 'p*q').replace(/\^/g, '**')}`), odd = range(3, 60).filter(isPrime);
+    return odd.every(a => odd.every(b => a === b || js(a, b) % 2 === 0));
+  } }),
+  'dq-ma-02': () => ({ every: x => Math.abs(2 * x - 5) > 7 }),
+  'dq-ma-03': () => ({ every: c => { const [x, y, z] = [6, 8, c].sort((a, b) => a - b); return x + y > z && near(x * x + y * y, z * z); } }),
+  'dq-ma-04': () => { const tops = new Set(subsets(range(1, 8), 2).flatMap(([a, b]) => range(10, 40).map(c => [c, 50 - a - b - 9 - c])).filter(([c, d]) => d > c).map(([, d]) => d)); return { every: d => tops.has(d) }; },
+  'dq-ma-05': () => ({ every: total => range(1, total).some(red => red * 5 === (total - red) * 3) }),
+  'dq-ma-06': () => ({ index: c => {
+    const js = Function('a', 'b', 'c', `return ${c.replace(/`/g, '').replace(/\b([ab])c\b/g, '$1*c').replace(/\b([ab])\^2/g, '$1**2')}`);
+    return [[-3, 1], [1, 2], [-5, -4], [0, 7]].every(([a, b]) => [-1, -0.5, -6].every(n => js(a, b, n)));
+  } }),
+  'dq-ne-01': () => range(1, 200).find(p => near(p * 0.85, 51)),
+  'dq-ne-02': () => range(100, 999).filter(n => String(n).includes('7')).length,
+  'dq-ne-03': () => [5 * 5, 10 * 10],
+  'dq-ne-04': () => range(1, 100).find(x => near(x / (x + 4), 3 / 5)),
+  'dq-ne-05': () => sum(range(2, 100).filter(n => n % 2 === 0 && n % 5)),
+  'dq-ne-06': () => [400 * 2, 400 * 2 + 600 * 3],
+  'dq-di-01': (q, b) => { const near5 = b.figures[q.figure].rows.map(r => [r[0], r[1]]), of = name => near5.find(r => r[0] === name)[1]; return { closest: (of('Bicycle') + of('On foot')) / sum(near5.map(r => r[1])) * 100 }; },
+  'dq-di-02': (q, b) => { const far = b.figures[q.figure].rows.map(r => [r[0], r[2] + r[3]]); return [far.find(r => r[0] === 'Bus')[1], sum(far.map(r => r[1]))]; },
+  'dq-di-03': (q, b) => ({ index: name => { const [, ...n] = b.figures[q.figure].rows.find(r => r[0] === name), each = n.flatMap((k, i) => Array(k).fill(i)), half = each.length / 2; return each[half - 1] === 1 && each[half] === 1; } }),
+  'dq-di-04': (q, b) => { const row = name => b.figures[q.figure].rows.find(r => r[0] === name).slice(1); return row('Car')[0] / 2 / sum(row('Bicycle')) * 100; },
 };
 
 /** The response a perfect test taker would give, from the recomputed value. */
@@ -156,7 +203,7 @@ function respond(q, found) {
   return pick(v => Math.abs(v - found.closest) === best);
 }
 
-const banks = [read('pack-a'), read('pack-b')].map(p => ({ ...p, questions: Object.values(p.sections).flat() }));
+const banks = [read('pack-a'), read('pack-b'), read('drills-quant')].map(p => ({ ...p, questions: p.questions ?? Object.values(p.sections).flat() }));
 
 test('the key of every quantitative question agrees with a second calculation', () => {
   const wrong = [];
