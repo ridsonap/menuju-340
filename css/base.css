@@ -1,0 +1,54 @@
+/* Graphite, paper and the yellow of a No. 2 pencil: the tools of a pencil-and-paper test.
+   Yellow marks one thing per screen: the target, the main action or the place you are. */
+
+@font-face { font-family: 'Public Sans'; src: url('../fonts/public-sans.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'STIX Two Text'; src: url('../fonts/stix-text.woff2') format('woff2'); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: 'STIX Two Text'; src: url('../fonts/stix-text-italic.woff2') format('woff2'); font-weight: 400 700; font-style: italic; font-display: swap; }
+@font-face { font-family: 'STIX Math 340'; src: url('../fonts/stix-math.woff2') format('woff2'); font-display: swap; }
+
+:root {
+  color-scheme: light;
+  --paper: #f3f4f5;
+  --sheet: #ffffff;
+  --well: #e8eaec;
+  --ink: #23272b;
+  --ink-2: #555c63;
+  --on-ink: #ffffff;
+  --line: #d4d8dc;
+  --edge: #747c84;
+  --pencil: #f7bb1b;
+  --on-pencil: #23272b;
+  --mark: #fdefc3;
+  --right: #1b6e45;
+  --right-wash: #e0f0e6;
+  --wrong: #a9302a;
+  --wrong-wash: #fae6e3;
+  --s1: #257de0;
+  --s2: #c9540f;
+  --s3: #00856b;
+
+  --ui: 'Public Sans', system-ui, sans-serif;
+  --text: 'STIX Two Text', 'Times New Roman', serif;
+  --math: 'STIX Math 340', 'STIX Two Math', 'Cambria Math', math;
+}
+:root[data-theme=dark] {
+  color-scheme: dark;
+  --paper: #1a1d20;
+  --sheet: #23272b;
+  --well: #2f353a;
+  --ink: #eceef0;
+  --ink-2: #b1b8bf;
+  --on-ink: #1a1d20;
+  --line: #3b4147;
+  --edge: #8a939b;
+  --pencil: #f7c033;
+  --on-pencil: #1e2225;
+  --mark: #453a17;
+  --right: #7fd3a5;
+  --right-wash: #1f3a2c;
+  --wrong: #f4a097;
+  --wrong-wash: #4a2723;
+  --s1: #4d9df0;
+  --s2: #ea7a3c;
+  --s3: #1fb396;
+}

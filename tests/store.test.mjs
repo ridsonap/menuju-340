@@ -22,11 +22,10 @@ test('changes survive the next visit and stay under our own key', () => {
 });
 
 test('fields added in a later version get their defaults', () => {
-  const box = memory({ 'menuju-340:data': JSON.stringify({ v: 1, words: { abate: { box: 2 } }, settings: { newPerDay: 25 } }) });
+  const box = memory({ 'menuju-340:data': JSON.stringify({ v: 1, words: { abate: { box: 2 } }, settings: { other: 1 }, attempts: 'broken' }) });
   const s = createStore(box).get();
-  assert.equal(s.settings.newPerDay, 25);
-  assert.equal(s.settings.targetV, 170);
-  assert.deepEqual(s.attempts, []);
+  assert.deepEqual(s.settings, { newPerDay: 10, other: 1 });
+  assert.deepEqual([s.words.abate.box, s.attempts, s.essays, s.drill], [2, [], [], null]);
 });
 
 test('blocked storage keeps working for this visit and says so', () => {

@@ -11,7 +11,7 @@ const empty = () => ({
   mistakes: {},                  // question id -> review state (see practice.js)
   words: {},                     // word -> review state (see words.js)
   essays: [],
-  settings: { newPerDay: 10, targetV: 170, targetQ: 170 },
+  settings: { newPerDay: 10 },
 });
 
 const isRecord = x => x != null && typeof x === 'object' && !Array.isArray(x);

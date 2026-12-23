@@ -25,3 +25,14 @@ export function trend(attempts) {
     .map(a => ({ at: a.finishedAt, v: a.scores.v?.scaled ?? null, q: a.scores.q?.scaled ?? null }))
     .sort((a, b) => a.at - b.at);
 }
+
+/** How often each question was answered, and how often correctly. */
+export function seen(attempts) {
+  const out = {};
+  for (const { id, ok } of attempts.flatMap(a => a.items)) {
+    out[id] ??= { n: 0, ok: 0 };
+    out[id].n++;
+    if (ok) out[id].ok++;
+  }
+  return out;
+}
