@@ -156,6 +156,14 @@ test('a backup brings everything back, and a wrong file changes nothing', async 
   assert.deepEqual((await saved()).attempts, before.attempts);
 });
 
+test('a backup made early in the morning carries the local date', async () => {
+  await open({ timezoneId: 'Asia/Makassar' });
+  await page.clock.setFixedTime(new Date('2026-12-23T06:30:00+08:00'));
+  await visit('kemajuan');
+  const [file] = await Promise.all([page.waitForEvent('download'), press('Unduh cadangan')]);
+  assert.equal(file.suggestedFilename(), 'menuju-340-2026-12-23.json');
+});
+
 test('the theme follows the device until it is switched, and the choice is remembered', async () => {
   const theme = () => page.evaluate(() => document.documentElement.dataset.theme ?? 'light');
   await open({ colorScheme: 'dark' });

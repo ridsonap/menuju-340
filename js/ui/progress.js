@@ -25,8 +25,9 @@ function Line({ measure, rows }) {
 function Data() {
   const [message, say] = useState(null);
   function save() {
+    // Swedish writes the local date as 2026-12-23.
     const url = URL.createObjectURL(new Blob([store.exportText()], { type: 'application/json' }));
-    Object.assign(document.createElement('a'), { href: url, download: `menuju-340-${new Date().toISOString().slice(0, 10)}.json` }).click();
+    Object.assign(document.createElement('a'), { href: url, download: `menuju-340-${new Date().toLocaleDateString('sv')}.json` }).click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
     say(['ok', 'Cadangan diunduh.']);
   }
