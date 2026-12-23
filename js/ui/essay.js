@@ -29,7 +29,14 @@ function Writing({ essay, topic }) {
 
 function Copy({ topic, essay }) {
   const [state, set] = useState(''), text = request(topic, essay.text);
-  const copy = () => navigator.clipboard.writeText(text).then(() => set('ok'), () => set('failed'));
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(text); // no clipboard at all outside https
+      set('ok');
+    } catch {
+      set('failed');
+    }
+  }
   return html`<div class="copy">
     <p><button type="button" class="button second" onClick=${copy}>Salin untuk dinilai Claude</button> <span role="status">${state === 'ok' ? 'Tersalin. Tempel di percakapan baru dengan Claude.' : ''}</span></p>
     ${state === 'failed' && html`<label class="writing">Browser menolak akses papan klip. Salin teks ini sendiri:<textarea readonly value=${text} onFocus=${e => e.target.select()}></textarea></label>`}

@@ -139,6 +139,16 @@ test('an essay survives a reload, stops after 30 minutes, and can be rated and c
   assert.deepEqual(problems, []);
 });
 
+test('without a clipboard the text for Claude can still be copied by hand', async () => {
+  await page.addInitScript(() => Object.defineProperty(navigator, 'clipboard', { value: undefined }));
+  await visit('kemajuan');
+  await page.evaluate(() => localStorage.setItem('menuju-340:data', JSON.stringify({ v: 1, essays: [{ id: '9', prompt: 'issue-03', text: 'Some words', at: 1, rating: null }] })));
+  await visit('esai/nilai/9', true);
+  await press('Salin untuk dinilai Claude');
+  assert.match(await page.getByLabel('Browser menolak akses papan klip').inputValue(), /Some words$/);
+  assert.deepEqual(problems, []);
+});
+
 test('a backup brings everything back, and a wrong file changes nothing', async () => {
   page.on('dialog', d => d.accept());
   await drillThrough(await beginDrill('qc'), () => true);
