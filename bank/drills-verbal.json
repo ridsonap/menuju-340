@@ -1534,7 +1534,7 @@
    "type": "se",
    "level": 2,
    "skill": "se",
-   "stem": "The museum withdrew the statue after tests showed that the documents describing its origin were [[1]].",
+   "stem": "The museum withdrew the statue after tests of the ink showed that the documents describing its origin were [[1]].",
    "choices": [
     "fragmentary",
     "confidential",
@@ -1547,12 +1547,12 @@
     2,
     5
    ],
-   "why": "Patungnya ditarik setelah dokumennya diuji: dokumen itu palsu, *spurious* dan *counterfeit*.",
+   "why": "Uji tinta memeriksa keaslian dokumen, dan hasilnya membuat patung itu ditarik: dokumennya palsu, *spurious* dan *counterfeit*.",
    "notes": [
-    "Tidak utuh punya pasangan (*incomplete*), tetapi itu terlihat tanpa pengujian.",
+    "Tidak utuh punya pasangan (*incomplete*), tetapi itu terlihat tanpa menguji tinta.",
     "Rahasia tidak diketahui lewat pengujian.",
     "Palsu.",
-    "Sama dengan *fragmentary*, dan sama-sama kurang kuat sebagai alasan penarikan.",
+    "Sama dengan *fragmentary*: bukan hal yang ditemukan lewat uji tinta.",
     "Kalau dokumennya tua, patungnya tidak perlu ditarik.",
     "Palsu."
    ]

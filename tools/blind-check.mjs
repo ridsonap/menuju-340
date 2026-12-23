@@ -57,7 +57,7 @@ export function parseAnswers(output) {
     } catch { /* not the start of the list yet */ }
     if (start === 0) break;
   }
-  throw new Error('The solver returned no answers');
+  throw new Error(`The solver returned no answers. It ended with: ${output.trim().split('\n').at(-1).slice(0, 200)}`);
 }
 
 export function compare(questions, answers) {
@@ -112,7 +112,8 @@ if (import.meta.main) {
       for (let attempt = 0; attempt < 3 && !answers; attempt++) {
         try { answers = solve(prompt(batch, holder)); } catch (e) { console.error(`${batch[0].id}: ${e.message}`); }
       }
-      const found = compare(batch, answers ?? []);
+      if (!answers) throw new Error(`No answers for ${batch[0].id} to ${batch.at(-1).id}, so the check stops here`);
+      const found = compare(batch, answers);
       report.push({ file, asked: batch.map(q => q.id), answers, found });
       console.log(`${batch[0].id} … ${batch.at(-1).id}: ${batch.length - found.length} of ${batch.length} agree`);
       for (const f of found) console.log(`  ${f.id} ${f.reason}: key ${f.expected}, solver ${f.given ?? '-'} ${f.doubt ?? ''}`);

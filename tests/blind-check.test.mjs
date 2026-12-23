@@ -21,7 +21,7 @@ test('answers are read from the last JSON block, whatever surrounds it', () => {
   const answers = [{ id: 'a-1', answer: ['B', 'A'] }];
   const out = `Thinking {"not": "this"}\n\`\`\`json\n${JSON.stringify(answers)}\n\`\`\`\nDone.`;
   assert.deepEqual(parseAnswers(out), answers);
-  assert.throws(() => parseAnswers('no answers here'));
+  assert.throws(() => parseAnswers('> build\nError: HTTP 403 (reset after 34s)\n\n'), /no answers.*HTTP 403/);
 });
 
 test('letters are compared with the key in the way each type is graded', () => {
