@@ -1,0 +1,7 @@
+.DS_Store
+node_modules/
+.playwright-mcp/
+.claude/
+# planning notes stay on this machine
+docs/superpowers/
+.superpowers/
