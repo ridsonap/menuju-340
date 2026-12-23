@@ -1,0 +1,102 @@
+[
+ {
+  "id": "issue-01",
+  "statement": "Institutions that never make mistakes are probably not attempting anything worth doing.",
+  "task": "Explain how far you agree or disagree with this statement, and why. As you build your case, consider situations in which the statement would hold and situations in which it would not, and show how they shape your position.",
+  "angles": [
+   "Bedakan kesalahan dari percobaan yang terukur dengan kesalahan karena lalai.",
+   "Bidang tempat kegagalan terlalu mahal (penerbangan, bedah) menguji batas pernyataan ini.",
+   "Apa arti “worth doing”: hal baru saja, atau juga menjaga yang sudah jalan?"
+  ]
+ },
+ {
+  "id": "issue-02",
+  "statement": "Universities should require every student to take at least one course that has no connection to their intended career.",
+  "task": "Explain your view of this recommendation and your reasons for it. Consider what would follow if it were adopted in specific circumstances, and show how those consequences shape your position.",
+  "angles": [
+   "Siapa yang menanggung biaya waktu dan uangnya?",
+   "Apakah manfaatnya datang dari mata kuliahnya, atau dari kebebasan memilih?",
+   "Bayangkan program yang jadwalnya sudah penuh, seperti keperawatan atau teknik."
+  ]
+ },
+ {
+  "id": "issue-03",
+  "statement": "The easier it becomes to look up a fact, the less reason there is to remember it.",
+  "task": "Explain how far you agree or disagree with this statement, and why. As you build your case, consider situations in which the statement would hold and situations in which it would not, and show how they shape your position.",
+  "angles": [
+   "Fakta sebagai bahan berpikir, bukan hanya jawaban yang dicari.",
+   "Menilai apakah hasil pencarian benar juga memerlukan pengetahuan.",
+   "Kasus ketika mengingat memang tidak lagi berguna."
+  ]
+ },
+ {
+  "id": "issue-04",
+  "statement": "Claim: Governments should fund scientific research without asking what it will be used for. Reason: Nobody can predict which discoveries will turn out to be useful.",
+  "task": "Explain how far you agree or disagree with the claim and with the reason given for it. Show whether the reason, if it were true, would be enough to support the claim.",
+  "angles": [
+   "Alasannya bisa benar tanpa klaimnya ikut benar: tidak bisa diramal bukan berarti semua taruhan sama baiknya.",
+   "Apa yang menggantikan pertanyaan “untuk apa”: mutu, etika, biaya?",
+   "Dana publik terbatas; siapa yang memutuskan?"
+  ]
+ },
+ {
+  "id": "issue-05",
+  "statement": "Some people believe that a leader should mainly carry out what the public wants. Others believe that a leader should mainly do what they judge to be best, even when the public disagrees.",
+  "task": "Explain which of the two views comes closer to your own, and why. Address the strongest point on the other side as you develop your position.",
+  "angles": [
+   "Jenis keputusan mengubah jawabannya: teknis, moral, mendesak.",
+   "Mekanisme pertanggungjawaban sesudahnya, seperti pemilu.",
+   "Keinginan publik sendiri bisa terbelah atau berubah."
+  ]
+ },
+ {
+  "id": "issue-06",
+  "statement": "A work of art that needs an explanation has failed.",
+  "task": "Explain how far you agree or disagree with this statement, and why. As you build your case, consider situations in which the statement would hold and situations in which it would not, and show how they shape your position.",
+  "angles": [
+   "Bagi siapa ia gagal: penonton awam, penonton sezaman, atau semua orang?",
+   "Jarak waktu dan budaya membuat hampir semua karya butuh konteks.",
+   "Bedakan butuh penjelasan dengan menjadi lebih kaya karena penjelasan."
+  ]
+ },
+ {
+  "id": "issue-07",
+  "statement": "Cities should make it slower and more expensive to drive a private car, even before good public transport is in place.",
+  "task": "Explain your view of this recommendation and your reasons for it. Consider what would follow if it were adopted in specific circumstances, and show how those consequences shape your position.",
+  "angles": [
+   "Urutan kebijakan: siapa yang terjebak di masa peralihan?",
+   "Dampak bagi pekerja berpenghasilan rendah di pinggir kota.",
+   "Biaya kemacetan dan polusi kalau menunggu."
+  ]
+ },
+ {
+  "id": "issue-08",
+  "statement": "Claim: Competition brings out the best work people are capable of. Reason: Without a rival, there is no way to know how good one’s work is.",
+  "task": "Explain how far you agree or disagree with the claim and with the reason given for it. Show whether the reason, if it were true, would be enough to support the claim.",
+  "angles": [
+   "Alasannya bicara soal mengukur, klaimnya bicara soal menghasilkan.",
+   "Pekerjaan yang ukurannya bukan rival: standar, masalah yang harus selesai.",
+   "Bidang yang maju karena berbagi, bukan bersaing."
+  ]
+ },
+ {
+  "id": "issue-09",
+  "statement": "People learn more about their own society by living in another one than by studying their own.",
+  "task": "Explain how far you agree or disagree with this statement, and why. As you build your case, consider situations in which the statement would hold and situations in which it would not, and show how they shape your position.",
+  "angles": [
+   "Apa yang jadi terlihat hanya lewat perbandingan?",
+   "Yang tidak kelihatan dari jauh: sejarah, data, struktur.",
+   "Tidak semua orang bisa pergi; apakah bacaan bisa menggantikan?"
+  ]
+ },
+ {
+  "id": "issue-10",
+  "statement": "Some people think that schools should reward students for how much they improve. Others think that schools should reward them only for how well they finally perform.",
+  "task": "Explain which of the two views comes closer to your own, and why. Address the strongest point on the other side as you develop your position.",
+  "angles": [
+   "Fungsi penghargaan: memotivasi, atau memberi informasi kepada pihak luar?",
+   "Siswa yang sudah tinggi sejak awal di sistem berbasis kemajuan.",
+   "Kemungkinan memakai dua ukuran untuk dua tujuan."
+  ]
+ }
+]

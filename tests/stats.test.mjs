@@ -1,22 +1,17 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { byKind, trend, weakest } from '../js/lib/stats.js';
+import { byKind, latest, trend, weakest } from '../js/lib/stats.js';
 
-const index = { a: 'tc', b: 'tc', c: 'se', d: 'qc' };
-const item = (id, ok, ms) => ({ id, ok, ms, r: [0] });
+const item = (kind, ok, ms) => ({ id: `${kind}-1`, kind, ok, ms, r: [0] });
 
 test('accuracy and median time are grouped by kind over all attempts', () => {
-  const rows = byKind([{ items: [item('a', true, 60), item('c', false, 90)] }, { items: [item('b', false, 100), item('a', true, 80)] }], id => index[id]);
+  const rows = byKind([{ items: [item('tc', true, 60), item('se', false, 90)] }, { items: [item('tc', false, 100), item('tc', true, 80)] }]);
   assert.deepEqual(rows.find(r => r.kind === 'tc'), { kind: 'tc', n: 3, ok: 2, medianMs: 80 });
   assert.deepEqual(rows.find(r => r.kind === 'se'), { kind: 'se', n: 1, ok: 0, medianMs: 90 });
 });
 
 test('an even count takes the middle of the two central times', () => {
-  assert.equal(byKind([{ items: [item('a', true, 60), item('b', true, 100)] }], id => index[id])[0].medianMs, 80);
-});
-
-test('questions that left the bank are skipped', () => {
-  assert.deepEqual(byKind([{ items: [item('gone', true, 60)] }], id => index[id]), []);
+  assert.equal(byKind([{ items: [item('tc', true, 60), item('tc', true, 100)] }])[0].medianMs, 80);
 });
 
 test('the weakest kind needs enough answers to count', () => {
@@ -29,4 +24,15 @@ test('the trend lists mock tests in order of time', () => {
   const mock = (finishedAt, v, q) => ({ kind: 'mock', finishedAt, scores: { ...(v && { v: { scaled: v } }), ...(q && { q: { scaled: q } }) }, items: [] });
   assert.deepEqual(trend([mock(20, 160, 165), { kind: 'drill', finishedAt: 15, items: [] }, mock(10, 155)]), [{ at: 10, v: 155, q: null }, { at: 20, v: 160, q: 165 }]);
   assert.deepEqual(trend([{ kind: 'mock', finishedAt: 5, scores: { v: null }, items: [] }]), []);
+});
+
+test('the latest estimate of each measure may come from different tests', () => {
+  const v = { scaled: 158 }, q = { scaled: 163 }, old = { scaled: 150 };
+  const attempts = [
+    { kind: 'mock', finishedAt: 2, scores: { v, q: null } },
+    { kind: 'mock', finishedAt: 1, scores: { v: old, q } },
+    { kind: 'drill', finishedAt: 3 },
+  ];
+  assert.deepEqual(latest(attempts), { v, q });
+  assert.deepEqual(latest([]), { v: null, q: null });
 });

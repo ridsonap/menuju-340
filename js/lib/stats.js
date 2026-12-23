@@ -5,13 +5,10 @@ function median(list) {
   return s.length % 2 ? s[mid] : (s[mid - 1] + s[mid]) / 2;
 }
 
-/** Accuracy and median time per kind; `kindOfId` returns undefined for questions no longer in the bank. */
-export function byKind(attempts, kindOfId) {
+/** Accuracy and median time per question kind. */
+export function byKind(attempts) {
   const groups = new Map();
-  for (const item of attempts.flatMap(a => a.items)) {
-    const kind = kindOfId(item.id);
-    if (kind) groups.set(kind, [...(groups.get(kind) ?? []), item]);
-  }
+  for (const item of attempts.flatMap(a => a.items)) groups.set(item.kind, [...(groups.get(item.kind) ?? []), item]);
   return [...groups].map(([kind, items]) => ({ kind, n: items.length, ok: items.filter(i => i.ok).length, medianMs: median(items.map(i => i.ms)) }));
 }
 
@@ -24,6 +21,13 @@ export function trend(attempts) {
     .filter(a => a.kind === 'mock' && (a.scores.v || a.scores.q))
     .map(a => ({ at: a.finishedAt, v: a.scores.v?.scaled ?? null, q: a.scores.q?.scaled ?? null }))
     .sort((a, b) => a.at - b.at);
+}
+
+/** The newest estimate of each measure; a test can cover only one of them. */
+export function latest(attempts) {
+  const tests = attempts.filter(a => a.kind === 'mock').sort((a, b) => b.finishedAt - a.finishedAt);
+  const find = measure => tests.find(a => a.scores[measure])?.scores[measure] ?? null;
+  return { v: find('v'), q: find('q') };
 }
 
 /** How often each question was answered, and how often correctly. */

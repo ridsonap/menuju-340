@@ -38,3 +38,11 @@ test('any question can be found by its id, with its passage or figure', async ()
   assert.equal(index.get('a-q1-01').holder.id, 'a');
   assert.equal(index.get('nothing'), undefined);
 });
+
+test('the index of one pack does not download the rest of the bank', async () => {
+  const asked = [];
+  globalThis.fetch = async url => { asked.push(url); return { ok: true, json: async () => ({ passages: {}, figures: {}, sections: { v1: [{ id: 'c-1' }] } }) }; };
+  const index = await loadIndex('c');
+  assert.deepEqual([...index.keys()], ['c-1']);
+  assert.deepEqual(asked, ['bank/pack-c.json']);
+});

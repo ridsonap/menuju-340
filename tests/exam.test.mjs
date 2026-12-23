@@ -129,4 +129,5 @@ test('an answer that was picked and then cleared counts as not answered', () => 
   const r = report(exam, pack);
   assert.equal(r.scores.v, null);
   assert.equal(r.items[0].r, null);
+  assert.equal(r.items[0].kind, 'ps');
 });

@@ -1,6 +1,7 @@
 // Turns a finished test or a checked drill question into progress: attempts, mistakes and essays.
 import { report } from './exam.js';
 import { dayNumber } from './days.js';
+import { kindOf } from './kinds.js';
 import { addMistake, reviewMistake } from './practice.js';
 import { grade } from './score.js';
 
@@ -32,7 +33,7 @@ export const nextQuestion = (drill, now) => ({ ...drill, pos: drill.pos + 1, sin
 export function checkAnswer(state, q, r, now) {
   const { drill } = state;
   if (isChecked(drill)) return state;
-  const item = { id: q.id, r, ok: grade(q, r), ms: now - drill.since };
+  const item = { id: q.id, kind: kindOf(q), r, ok: grade(q, r), ms: now - drill.since };
   return { ...state, drill: { ...drill, items: [...drill.items, item] }, mistakes: file(state.mistakes, item, now) };
 }
 

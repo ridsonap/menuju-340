@@ -1,0 +1,111 @@
+/* One question of any type, in the exam, in drills and in reviews. */
+
+.question { display: grid; gap: 1.5rem; }
+.ask { display: grid; gap: 1.25rem; align-content: start; min-width: 0; }
+.side { min-width: 0; }
+.stem, .passage, .given, .quantities, .choices .words, .blanks .words { font-family: var(--text); }
+.stem, .given { font-size: 1.2rem; line-height: 1.55; }
+.stem p + p, .passage p + p { margin-top: .9rem; }
+.passage { font-size: 1.12rem; line-height: 1.62; }
+.how { font-size: .95rem; color: var(--ink-2); }
+.blank { display: inline-block; min-width: 5.5rem; border-bottom: 2px solid var(--ink); text-align: center; line-height: 1.2; }
+.blank small { font-family: var(--ui); }
+
+/* Lettered bubbles, as on a machine-scored answer sheet: a circle for one answer, a square for several. */
+.choices ul { display: grid; gap: .25rem; margin-inline: -.5rem; }
+.option label { position: relative; display: grid; align-items: center; min-height: 2.9rem; border-radius: 6px; }
+.option input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; }
+.choices .option label { grid-template-columns: 2rem 1fr; gap: .9rem; padding: .4rem .5rem; }
+.choices .words { font-size: 1.15rem; line-height: 1.45; }
+.bubble { display: grid; place-items: center; width: 2rem; height: 2rem; border: 2px solid var(--edge); border-radius: 50%; font-size: .9rem; font-weight: 650; }
+.bubble.several { border-radius: 4px; }
+.option label:hover .bubble { border-color: var(--ink); }
+.option :checked ~ .bubble { border-color: var(--ink); background: var(--ink); color: var(--on-ink); }
+.option label:has(:focus-visible) { outline: 3px solid var(--ink); outline-offset: 1px; }
+.option :disabled { cursor: default; }
+.option label:has(:disabled) { cursor: default; }
+
+.blanks { display: grid; gap: 1rem; }
+.blanks legend { padding-bottom: .4rem; font-weight: 650; }
+.blanks ul { border: 1px solid var(--edge); border-radius: 6px; background: var(--sheet); overflow: hidden; }
+.blanks .option + .option { border-top: 1px solid var(--line); }
+.blanks .option label { padding: .5rem .9rem; border-radius: 0; }
+.blanks .words { font-size: 1.12rem; line-height: 1.35; }
+.blanks .option label:hover { background: var(--well); }
+.blanks .option label:has(:checked) { background: var(--ink); color: var(--on-ink); }
+.blanks .option label:has(:focus-visible) { outline-offset: -4px; outline-color: var(--ink); }
+.blanks .option label:has(:checked:focus-visible) { outline-color: var(--on-ink); }
+.blanks.of-1 { max-width: 24rem; }
+@media (min-width: 40rem) {
+  .blanks.of-2 { grid-template-columns: 1fr 1fr; }
+  .blanks.of-3 { grid-template-columns: 1fr 1fr 1fr; }
+}
+
+/* With the key shown, every choice carries a word for its state as well as a colour. */
+.option.right, .option.missed { background: var(--right-wash); }
+.option.wrong { background: var(--wrong-wash); }
+.choices .option { border-radius: 6px; }
+.option.right label:has(:checked), .option.wrong label:has(:checked) { background: none; color: inherit; }
+.option .after { padding: 0 .9rem .7rem; font-size: .95rem; }
+.choices .option .after { padding-left: 3.4rem; }
+.option .after p { color: var(--ink); }
+.verdict { font-weight: 700; }
+.verdict.right, .verdict.missed { color: var(--right); }
+.verdict.wrong { color: var(--wrong); }
+.why { padding-top: 1rem; border-top: 1px solid var(--line); }
+.why h3 { margin-bottom: .3rem; }
+.why p + p { margin-top: .6rem; }
+
+.sentence { border-radius: 3px; }
+.sentence[aria-pressed=false]:hover { background: var(--well); }
+.sentence.chosen { background: var(--ink); color: var(--on-ink); }
+.sentence.right, .sentence.missed { background: var(--right-wash); }
+.sentence.wrong { background: var(--wrong-wash); }
+.passage .after { margin-top: 1rem; font: .95rem/1.5 var(--ui); }
+
+.compare { display: grid; gap: 1.25rem; }
+.quantities { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; font-size: 1.2rem; }
+.quantities > div { padding: 1rem; border-radius: 6px; background: var(--sheet); text-align: center; overflow-x: auto; }
+.quantities h3 { margin-bottom: .75rem; font-family: var(--ui); }
+
+.entry { display: grid; gap: .75rem; }
+.box { display: grid; gap: .35rem; justify-items: start; }
+.box-label { font-weight: 600; }
+.box input { width: 11rem; font-size: 1.2rem; }
+.fraction { display: grid; gap: .75rem; }
+.hint { min-height: 1.4em; font-size: .9rem; color: var(--wrong); }
+.entry.right input { border-color: var(--right); }
+.entry.wrong input { border-color: var(--wrong); }
+
+/* Figures. Data colours s1 to s3 were checked for colour-blind readers in both themes. */
+figcaption { font-weight: 650; }
+.panels { display: grid; gap: 1.5rem; }
+.note { font-size: .9rem; color: var(--ink-2); }
+.chart, .data { display: grid; gap: .75rem; }
+.legend { display: flex; flex-wrap: wrap; gap: .35rem 1.1rem; font-size: .95rem; }
+.legend li::before { content: ''; display: inline-block; width: .8rem; height: .8rem; margin-right: .4rem; border-radius: 2px; background: var(--fill); }
+.s1 { --fill: var(--s1); }
+.s2 { --fill: var(--s2); }
+.s3 { --fill: var(--s3); }
+.bars { display: flex; gap: .75rem; }
+.group { flex: 1; min-width: 0; }
+.cluster { display: flex; align-items: flex-end; justify-content: center; gap: 2px; height: 13rem; padding-top: 1.4rem; border-bottom: 1px solid var(--edge); }
+.column { position: relative; flex: 0 1 24px; border-radius: 4px 4px 0 0; background: var(--fill); }
+.column span { position: absolute; left: 50%; bottom: 100%; transform: translateX(-50%); font-size: .8rem; line-height: 1.4; }
+.category { padding-top: .35rem; font-size: .9rem; text-align: center; overflow-wrap: anywhere; }
+.data th, .data td { padding: .5rem .75rem .5rem 0; border-bottom: 1px solid var(--line); }
+.data td, .data thead th:not(:first-child) { text-align: right; }
+.pie { max-width: 24rem; width: 100%; }
+.pie path { fill: var(--well); stroke: var(--ink); stroke-width: 1; }
+.pie text { fill: var(--ink); font: 500 9.5px var(--ui); }
+.pie .value { font-weight: 700; }
+.drawing svg { display: block; width: 100%; max-width: 22rem; }
+.drawing svg :is(path, line, circle, rect, polygon, polyline, ellipse) { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+.drawing svg .dash { stroke-dasharray: 4 4; }
+.drawing svg .fill { fill: var(--well); }
+.drawing svg .point { fill: var(--ink); }
+.drawing svg text { fill: var(--ink); stroke: none; font: 14px var(--text); }
+
+@media (min-width: 60rem) {
+  .question.split { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+}

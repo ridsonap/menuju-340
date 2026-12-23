@@ -1,5 +1,6 @@
 // The state of one mock test. Every function is pure: it takes the state, the pack and the current
 // time, and returns the next state, so a saved test continues exactly where it was.
+import { kindOf } from './kinds.js';
 import { SECTIONS, estimate, grade, progress, routeLevel } from './score.js';
 
 const measureOf = sec => SECTIONS[sec].measure;
@@ -70,7 +71,7 @@ export function tick(exam, pack, now) {
 export function report(exam, pack) {
   const items = exam.log.flatMap(({ sec }) => (pack.sections[sec] ?? []).map(q => {
     const r = exam.answers[q.id];
-    return { id: q.id, sec, r: progress(q, r) === 'none' ? null : r, ok: grade(q, r), ms: exam.spent[q.id] ?? 0, marked: !!exam.marks[q.id] };
+    return { id: q.id, kind: kindOf(q), sec, r: progress(q, r) === 'none' ? null : r, ok: grade(q, r), ms: exam.spent[q.id] ?? 0, marked: !!exam.marks[q.id] };
   }));
   const scores = {};
   for (const measure of ['v', 'q'].filter(m => exam.parts.includes(m))) {

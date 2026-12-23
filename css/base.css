@@ -1,5 +1,5 @@
 /* Graphite, paper and the yellow of a No. 2 pencil: the tools of a pencil-and-paper test.
-   Yellow marks one thing per screen: the target, the main action or the place you are. */
+   Yellow marks one thing per screen: the pencil itself or the main action. */
 
 @font-face { font-family: 'Public Sans'; src: url('../fonts/public-sans.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: 'STIX Two Text'; src: url('../fonts/stix-text.woff2') format('woff2'); font-weight: 400 700; font-display: swap; }
@@ -19,6 +19,8 @@
   --pencil: #f7bb1b;
   --on-pencil: #23272b;
   --mark: #fdefc3;
+  --wood: #e6c497;
+  --rubber: #d98f86;
   --right: #1b6e45;
   --right-wash: #e0f0e6;
   --wrong: #a9302a;
@@ -44,6 +46,8 @@
   --pencil: #f7c033;
   --on-pencil: #1e2225;
   --mark: #453a17;
+  --wood: #c7a375;
+  --rubber: #c27f77;
   --right: #7fd3a5;
   --right-wash: #1f3a2c;
   --wrong: #f4a097;
@@ -51,4 +55,55 @@
   --s1: #4d9df0;
   --s2: #ea7a3c;
   --s3: #1fb396;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1rem/1.55 var(--ui); font-variant-numeric: tabular-nums; }
+h1, h2, h3, p, ul, ol, dl, dd, figure, fieldset, legend { margin: 0; padding: 0; }
+fieldset { border: 0; min-width: 0; }
+ul, ol { list-style: none; }
+h1 { font-size: clamp(1.75rem, 1.35rem + 1.8vw, 2.5rem); font-weight: 750; line-height: 1.12; letter-spacing: -.02em; text-wrap: balance; }
+h1.small { font-size: 1.2rem; letter-spacing: 0; line-height: 1.3; }
+h2 { font-size: 1.3rem; font-weight: 700; line-height: 1.25; letter-spacing: -.01em; }
+h3 { font-size: 1rem; font-weight: 650; line-height: 1.35; }
+small { font-size: .85rem; }
+a { color: inherit; text-decoration-color: var(--edge); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+a:hover { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
+button, input, select, textarea { font: inherit; color: inherit; }
+table { border-collapse: collapse; width: 100%; }
+th { font-weight: 600; text-align: left; }
+math { font-family: var(--math); font-size: 1.04em; }
+
+a[href], button, summary, select, [role=button], label:has(input:not([type=text], [type=search])), input:is([type=radio], [type=checkbox], [type=file]) { cursor: pointer; }
+:disabled, label:has(input:disabled) { cursor: not-allowed; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; border-radius: 3px; }
+/* Focus moves here by script after a page change; these are places to read, not controls. */
+[tabindex='-1']:focus { outline: 0; }
+
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.muted { color: var(--ink-2); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; }
+
+.button { display: inline-flex; flex-direction: column; justify-content: center; min-height: 2.875rem; padding: .5rem 1.15rem; border: 2px solid var(--pencil); border-radius: 6px; background: var(--pencil); color: var(--on-pencil); font-weight: 650; line-height: 1.25; text-align: center; text-decoration: none; }
+.button.second { border-color: var(--edge); background: transparent; color: var(--ink); }
+.button:hover { box-shadow: inset 0 0 0 2px var(--on-pencil); }
+.button.second:hover { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.button:active { transform: translateY(1px); }
+.button.second[aria-pressed=true] { background: var(--ink); color: var(--on-ink); }
+.button:disabled { border-color: var(--line); background: var(--well); color: var(--ink-2); box-shadow: none; transform: none; }
+.plain { min-height: 2.75rem; margin-inline: -.4rem; padding: .25rem .4rem; border: 0; background: none; text-decoration: underline; text-decoration-color: var(--edge); text-underline-offset: .2em; }
+.plain:hover { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
+.plain:active { color: var(--ink-2); }
+
+select, input[type=text], input[type=search], textarea { min-height: 2.75rem; padding: .45rem .7rem; border: 1px solid var(--edge); border-radius: 6px; background: var(--sheet); }
+select:hover, input:hover, textarea:hover { border-color: var(--ink); }
+input:is([type=radio], [type=checkbox]) { width: 1.2rem; height: 1.2rem; margin: 0; accent-color: var(--ink); flex: none; }
+
+.boot, .loading, .notice { padding: 1.5rem 0; }
+.boot { padding: 1.5rem; }
+.notice { display: grid; gap: .75rem; justify-items: start; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .button, a { transition: box-shadow .12s, border-color .12s, transform .06s; }
 }

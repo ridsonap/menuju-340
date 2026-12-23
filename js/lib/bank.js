@@ -30,11 +30,10 @@ export async function loadDrills() {
   };
 }
 
-/** Every question by id, as { q, holder }. */
-export async function loadIndex() {
-  const [drills, ...packs] = await Promise.all([loadDrills(), ...PACKS.map(p => loadPack(p.id))]);
-  const all = [drills, ...packs].flatMap(holder => (holder.questions ?? Object.values(holder.sections).flat()).map(q => [q.id, { q, holder }]));
-  return new Map(all);
+/** Questions by id, as { q, holder }: those of one pack, or of the whole bank. */
+export async function loadIndex(packId) {
+  const holders = await Promise.all(packId ? [loadPack(packId)] : [loadDrills(), ...PACKS.map(p => loadPack(p.id))]);
+  return new Map(holders.flatMap(holder => (holder.questions ?? Object.values(holder.sections).flat()).map(q => [q.id, { q, holder }])));
 }
 
 export const contextOf = (q, holder) => ({ passage: holder.passages[q.passage]?.text, figure: holder.figures[q.figure] });

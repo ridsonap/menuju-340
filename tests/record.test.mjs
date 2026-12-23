@@ -49,7 +49,7 @@ test('a drill shows feedback after each question and files a miss at once', () =
   assert.equal(isChecked(s.drill), false);
   s = checkAnswer(s, a, [1], at(5) + 40_000);
   assert.equal(isChecked(s.drill), true);
-  assert.deepEqual(s.drill.items, [{ id: 'd-1', r: [1], ok: false, ms: 40_000 }]);
+  assert.deepEqual(s.drill.items, [{ id: 'd-1', kind: 'ps', r: [1], ok: false, ms: 40_000 }]);
   assert.equal(s.mistakes['d-1'].wrong, 1);
   s = { ...s, drill: nextQuestion(s.drill, at(5) + 60_000) };
   s = checkAnswer(s, b, [0], at(5) + 90_000);
