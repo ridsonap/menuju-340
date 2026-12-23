@@ -90,8 +90,8 @@ function Entry({ q, r, onAnswer, shown }) {
 const Comparison = ({ q }) => html`<div class="compare">
   ${q.given && html`<${Rich} class="given" text=${q.given} />`}
   <div class="quantities">
-    <div><h3>Quantity A</h3><${Rich} text=${q.a} /></div>
-    <div><h3>Quantity B</h3><${Rich} text=${q.b} /></div>
+    <div><h2>Quantity A</h2><${Rich} text=${q.a} /></div>
+    <div><h2>Quantity B</h2><${Rich} text=${q.b} /></div>
   </div>
 </div>`;
 
@@ -122,7 +122,7 @@ export function Question({ q, passage, figure, r, onAnswer, shown = false }) {
       ${q.type === 'qc' ? html`<${Comparison} q=${q} />` : html`<${Rich} class="stem" text=${q.stem} />`}
       ${!shown && html`<p class="how">${how(q)}</p>`}
       ${Answer && html`<${Answer} key=${q.id} ...${props} />`}
-      ${shown && html`<div class="why"><h3>Pembahasan</h3><${Rich} text=${q.why} /></div>`}
+      ${shown && html`<div class="why"><h2>Pembahasan</h2><${Rich} text=${q.why} /></div>`}
     </div>
   </article>`;
 }

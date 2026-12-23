@@ -1,5 +1,5 @@
 // The one store of this page, and hooks for screens that read it, load the bank or follow the address.
-import { useEffect, useReducer, useState } from 'preact/hooks';
+import { useEffect, useLayoutEffect, useReducer, useState } from 'preact/hooks';
 import { createStore } from '../lib/store.js';
 import { html } from './html.js';
 
@@ -8,9 +8,11 @@ try { storage = localStorage; } catch { /* blocked: the store then works for thi
 export const store = createStore(storage);
 addEventListener('storage', e => { if (e.key === 'menuju-340:data' || e.key === null) store.reload(); });
 
+// Both hooks below listen from a layout effect: an ordinary effect runs after the first paint and
+// would miss a change made in between.
 export function useStore() {
   const [, redraw] = useReducer(n => n + 1, 0);
-  useEffect(() => store.subscribe(redraw), []);
+  useLayoutEffect(() => store.subscribe(redraw), []);
   return store.get();
 }
 
@@ -40,7 +42,7 @@ export const go = path => { location.hash = `#/${path}`; };
 
 export function useRoute() {
   const [hash, set] = useState(location.hash);
-  useEffect(() => {
+  useLayoutEffect(() => {
     const follow = () => set(location.hash);
     addEventListener('hashchange', follow);
     return () => removeEventListener('hashchange', follow);

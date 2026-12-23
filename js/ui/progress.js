@@ -8,17 +8,16 @@ import { store, useStore } from './state.js';
 
 const LOW = 130, HEIGHT = 120, y = score => HEIGHT - (score - LOW) * HEIGHT / 40;
 
-/** One measure over the tests taken. Every point carries its score, so no axis has to be read. */
+/** One measure over the tests taken. Points carry their score; a long run names only its ends. */
 function Line({ measure, rows }) {
-  const points = rows.filter(r => r[measure]), x = i => 4 + i * 92 / Math.max(1, points.length - 1);
+  const points = rows.filter(r => r[measure]), last = points.length - 1, x = i => 4 + i * 92 / Math.max(1, last), named = i => last < 8 || i === 0 || i === last;
   if (points.length < 2) return html`<p>${NAME[measure]}: grafik muncul setelah dua tes.</p>`;
   return html`<figure class="line">
     <figcaption>${NAME[measure]}</figcaption>
-    <svg width="100%" height=${HEIGHT + 34} role="img" aria-label=${`${NAME[measure]}: ${points.map(p => `${p[measure]} pada ${date(p.at)}`).join(', ')}`}>
-      ${[130, 150, 170].map(n => html`<line key=${n} class="grid" x1="0" x2="100%" y1=${y(n) + 16} y2=${y(n) + 16} />`)}
+    <svg height=${HEIGHT + 34} role="img" aria-label=${`${NAME[measure]}: ${points.map(p => `${p[measure]} pada ${date(p.at)}`).join(', ')}`}>
+      ${[130, 150, 170].map(n => html`<g key=${n}><line class="grid" x1="0" x2="100%" y1=${y(n) + 16} y2=${y(n) + 16} /><text class="edge" x="100%" dx="8" y=${y(n) + 20}>${n}</text></g>`)}
       ${points.slice(1).map((p, i) => html`<line key=${p.at} class="path" x1=${`${x(i)}%`} y1=${y(points[i][measure]) + 16} x2=${`${x(i + 1)}%`} y2=${y(p[measure]) + 16} />`)}
-      ${points.map((p, i) => html`<g key=${p.at}><circle cx=${`${x(i)}%`} cy=${y(p[measure]) + 16} r="5" /><text x=${`${x(i)}%`} y=${y(p[measure]) + 4} text-anchor="middle">${p[measure]}</text></g>`)}
-      <text class="edge" x="100%" y=${y(170) + 28} text-anchor="end">170</text><text class="edge" x="100%" y=${y(130) + 12} text-anchor="end">130</text>
+      ${points.map((p, i) => html`<g key=${p.at}><circle cx=${`${x(i)}%`} cy=${y(p[measure]) + 16} r="5" />${named(i) && html`<text x=${`${x(i)}%`} y=${y(p[measure]) + 4} text-anchor="middle">${p[measure]}</text>`}</g>`)}
     </svg>
   </figure>`;
 }

@@ -42,7 +42,8 @@ function Rating({ essay, topic }) {
     <h1>${score ? `Penilaianmu: ${points(score)} dari 6` : 'Nilai esaimu'}</h1>
     <p class="lead">${score ? (BELOW[score] ? `Skor ${points(score)} lebih tinggi daripada ${BELOW[score]}% peserta tes. Penilaian sendiri cenderung murah hati, jadi minta juga pendapat kedua.` : 'Mulai dari kriteria yang paling rendah.') : 'Baca ulang esaimu, lalu beri angka untuk kelima kriteria. Angka ganjil berarti di antara dua uraian.'}</p>
     <div class="columns even">
-      <section><h2>Esai</h2><${Topic} topic=${topic} /><div class="essay-text" lang="en">${essay.text.trim() ? essay.text.split(/\n+/).map(p => html`<p>${p}</p>`) : html`<p class="muted" lang="id">Kosong.</p>`}</div><p class="muted">${words(essay.text)} kata, ${date(essay.at)}</p></section>
+      <section><h2>Esai</h2><${Topic} topic=${topic} /><div class="essay-text" lang="en">${essay.text.trim() ? essay.text.split(/\n+/).map(p => html`<p>${p}</p>`) : html`<p class="muted" lang="id">Kosong.</p>`}</div><p class="muted">${words(essay.text)} kata, ${date(essay.at)}</p>
+        <h3>Yang bisa ditimbang di topik ini</h3><ul class="angles">${topic.angles.map(a => html`<li key=${a}>${a}</li>`)}</ul></section>
       <section><h2>Kriteria</h2>
         ${CRITERIA.map(c => html`<fieldset key=${c.id} class="criterion"><legend>${c.name}</legend>
           <ul>${[6, 4, 2].map(n => html`<li key=${n}><b>${n}</b> ${c[n]}</li>`)}</ul>
@@ -65,7 +66,7 @@ function Overview({ topics, essays }) {
     ${open && html`<p class="actions"><a class="button" href=${`#/esai/tulis/${open.id}`}>Lanjutkan esai yang berjalan</a></p>`}
     ${essays.length > 0 && html`<section><h2>Yang sudah kamu tulis</h2><ul class="misses">${[...essays].reverse().map(e => html`<li key=${e.id}><a href=${`#/esai/nilai/${e.id}`}>${topics.find(t => t.id === e.prompt)?.statement}</a><p class="muted">${date(e.at)}, ${words(e.text)} kata, ${essayScore(e.rating) ? `nilaimu ${points(essayScore(e.rating))}` : 'belum dinilai'}</p></li>`)}</ul></section>`}
     <section><h2>Topik</h2><p>Jam mulai berjalan begitu kamu memilih.</p>
-      <ul class="topics">${topics.map(t => html`<li key=${t.id}><p class="statement" lang="en">${t.statement}</p><button type="button" class="button second" disabled=${!!open} onClick=${() => begin(t.id)}>Tulis topik ini</button></li>`)}</ul>
+      <ul class="topics">${topics.map(t => html`<li key=${t.id}><p class="statement" lang="en" id=${t.id}>${t.statement}</p><button type="button" class="button second" aria-describedby=${t.id} disabled=${!!open} onClick=${() => begin(t.id)}>Tulis topik ini</button></li>`)}</ul>
     </section>`;
 }
 

@@ -39,6 +39,8 @@ section > h2 { margin-bottom: .75rem; }
 .back { font-size: .95rem; }
 .columns { display: grid; gap: 2.5rem clamp(2rem, 5vw, 4rem); }
 .wide { overflow-x: auto; }
+#isi .wide + .muted { margin-top: .75rem; }
+section > p + .actions { margin-top: 1rem; }
 @media (min-width: 56rem) {
   .columns { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); }
   .columns.even { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
@@ -119,6 +121,11 @@ section > h2 { margin-bottom: .75rem; }
 .kinds th, .kinds td { padding: .6rem .75rem .6rem 0; border-bottom: 1px solid var(--line); white-space: nowrap; }
 .kinds thead th { color: var(--ink-2); font-size: .9rem; }
 .kinds small { color: var(--ink-2); }
+@media (max-width: 40rem) {
+  .kinds .meter { display: none; }
+  .kinds tbody th { white-space: normal; }
+  .kinds small { display: block; }
+}
 .meter { display: inline-block; width: 4rem; height: 8px; margin-right: .5rem; border-radius: 2px; background: var(--well); overflow: hidden; }
 .meter i { display: block; height: 100%; border-radius: 0 2px 2px 0; background: var(--edge); }
 .answers { display: flex; flex-wrap: wrap; gap: .5rem; }
@@ -163,14 +170,15 @@ section > h2 { margin-bottom: .75rem; }
 .ratings .second small { color: var(--ink-2); }
 .field { display: grid; gap: .35rem; max-width: 24rem; font-weight: 600; }
 .field input { font-weight: 400; }
-.lexicon { display: grid; gap: .75rem; }
 .lexicon h2 { margin: 0; }
+.lexicon > * + * { margin-top: .75rem; }
+.groups { display: grid; gap: 0 3rem; align-items: start; }
+@media (min-width: 56rem) { .groups { grid-template-columns: 1fr 1fr; } }
 details { border-top: 1px solid var(--line); }
 summary { padding-block: .8rem; font-weight: 600; }
 summary:hover { text-decoration: underline; text-underline-offset: .2em; }
 summary small { color: var(--ink-2); font-weight: 400; }
 dl { display: grid; padding-bottom: 1rem; }
-@media (min-width: 48rem) { dl { grid-template-columns: 1fr 1fr; gap: 0 2.5rem; } }
 dl > div { padding-block: .5rem; }
 dt { font: 600 1.12rem/1.4 var(--text); }
 dt small, dd small { font-family: var(--ui); font-weight: 400; color: var(--ink-2); }
@@ -179,13 +187,17 @@ dd small { display: block; }
 /* Essays. */
 .statement { font: 500 1.2rem/1.5 var(--text); }
 .topic { display: grid; gap: .75rem; padding: 1.25rem; border-radius: 8px; background: var(--sheet); font-family: var(--text); font-size: 1.08rem; }
-.topics li { display: grid; gap: .75rem; justify-items: start; }
+.topics { margin-top: .75rem; }
+.topics li { display: grid; gap: .75rem 2.5rem; justify-items: start; align-items: center; }
+@media (min-width: 48rem) { .topics li { grid-template-columns: minmax(0, 44rem) auto; justify-content: space-between; } }
 .writing-room { display: grid; gap: 1.5rem; }
 .writing-room .actions { margin-top: .75rem; }
 @media (min-width: 60rem) { .writing-room { grid-template-columns: 1fr 1.4fr; } }
 .writing { display: grid; gap: .4rem; }
 .writing textarea { width: 100%; min-height: 24rem; margin-top: .5rem; padding: 1rem; font: 1.1rem/1.6 var(--text); resize: vertical; }
 .essay-text { display: grid; gap: .9rem; margin-block: 1.25rem; font: 1.1rem/1.6 var(--text); overflow-wrap: anywhere; }
+.angles { display: grid; gap: .5rem; padding-left: 1.2rem; list-style: disc; }
+.essay-text ~ h3 { margin-block: 1.5rem .5rem; }
 .criterion { padding-block: 1rem; border-top: 1px solid var(--line); }
 .criterion legend { float: left; width: 100%; padding-bottom: .4rem; font-weight: 700; }
 .criterion ul { clear: both; display: grid; gap: .3rem; color: var(--ink-2); font-size: .95rem; }
@@ -203,13 +215,14 @@ dd small { display: block; }
 .lines { display: grid; gap: 1.5rem 3rem; }
 @media (min-width: 48rem) { .lines { grid-template-columns: 1fr 1fr; } }
 .line figcaption { font-weight: 650; }
-.line svg { display: block; overflow: visible; }
+.line svg { display: block; width: calc(100% - 2.25rem); overflow: visible; }
 .line .grid { stroke: var(--line); }
 .line .path { stroke: var(--edge); stroke-width: 2; }
 .line circle { fill: var(--ink); stroke: var(--paper); stroke-width: 2; }
 .line text { fill: var(--ink); font-size: .95rem; font-weight: 650; }
 .line .edge { fill: var(--ink-2); font-size: .8rem; font-weight: 400; }
 .history li { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem 1.25rem; }
+@media (min-width: 48rem) { .history li { display: grid; grid-template-columns: 14rem 7rem 1fr; } }
 .tracks { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
 .file { position: relative; overflow: hidden; }
 .file input { position: absolute; inset: 0; opacity: 0; }

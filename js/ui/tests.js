@@ -52,7 +52,7 @@ export function Tests() {
   const next = [...PACKS].sort((a, b) => (last[a.id]?.finishedAt ?? 0) - (last[b.id]?.finishedAt ?? 0))[0];
   return html`
     <h1>Tes lengkap</h1>
-    <p class="lead">Jumlah soal, waktu, dan jalurnya mengikuti tes asli: 8 dari 12 benar di Section 1 membuka Section 2 yang sulit. Layar ujiannya berbahasa Inggris.</p>
+    <p class="lead">Jumlah soal dan waktunya sama dengan tes asli. Section 2 yang sulit terbuka mulai 8 dari 12 benar di Section 1, taksiran dari data ETS. Layar ujiannya berbahasa Inggris.</p>
     ${exam && html`<${RunningTest} exam=${exam} />`}
     ${!exam && html`<div class="packs">${PACKS.map(p => html`<${Pack} key=${p.id} pack=${p} last=${last[p.id]} main=${p === next} />`)}</div>`}
     <section class="aside">

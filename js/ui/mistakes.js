@@ -1,5 +1,6 @@
 import { contextOf, loadIndex } from '../lib/bank.js';
 import { dayNumber } from '../lib/days.js';
+import { short } from '../lib/format.js';
 import { KINDS, kindOf } from '../lib/kinds.js';
 import { dueMistakes } from '../lib/practice.js';
 import { plain } from '../lib/rich.js';
@@ -11,7 +12,7 @@ import { Loaded, useLoad, useStore } from './state.js';
 
 const LIMIT = 10;
 
-const excerpt = q => { const text = plain(q.stem || q.given || `${q.a} vs ${q.b}`); return text.length > 110 ? `${text.slice(0, 108).trimEnd()}…` : text; };
+const excerpt = q => short(plain(q.stem || q.given || `${q.a} vs ${q.b}`), 110);
 
 function when(due, today) {
   const days = due - today;

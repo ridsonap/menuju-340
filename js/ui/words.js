@@ -44,8 +44,8 @@ function List({ words, state }) {
     <label class="field">Cari kata atau arti<input type="search" value=${find} onInput=${e => setFind(e.target.value)} /></label>
     <p class="muted" role="status">${hits.length} dari ${words.length} kata, dikelompokkan menurut makna karena Sentence Equivalence mencari pasangan yang searti.</p>
     ${!hits.length && html`<p>Tidak ada kata yang cocok dengan “${find}”. Coba sebagian katanya saja.</p>`}
-    ${groups.map(g => html`<details key=${g} open=${!!needle}><summary>${g} <small>${hits.filter(w => w.group === g).length}</small></summary>
-      <dl>${hits.filter(w => w.group === g).map(w => html`<div key=${w.w}><dt lang="en">${w.w} <small>${w.pos}</small></dt><dd>${w.id}<small>${statusOf(state.words[w.w], today)}</small></dd></div>`)}</dl></details>`)}
+    <div class="groups">${groups.map(g => html`<details key=${g} open=${!!needle}><summary>${g} <small>${hits.filter(w => w.group === g).length}</small></summary>
+      <dl>${hits.filter(w => w.group === g).map(w => html`<div key=${w.w}><dt lang="en">${w.w} <small>${w.pos}</small></dt><dd>${w.id}<small>${statusOf(state.words[w.w], today)}</small></dd></div>`)}</dl></details>`)}</div>
   </section>`;
 }
 

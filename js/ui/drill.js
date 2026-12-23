@@ -87,7 +87,7 @@ function Runner({ drill, index }) {
       ${checked
         ? html`<button type="button" class="button" onClick=${next}>${last ? 'Lihat ringkasan' : 'Soal berikutnya'}</button>`
         : html`<button type="button" class="button" disabled=${progress(q, r) !== 'full'} onClick=${() => check(r)}>Periksa jawaban</button>
-          <button type="button" class="plain" onClick=${() => check(null)}>Tidak tahu, lihat kuncinya</button>
+          <button type="button" class="plain" onClick=${() => check(null)}>Lihat kuncinya</button>
           ${measure === 'q' && html`<button type="button" class="button second" aria-pressed=${calculator} onClick=${() => setCalculator(!calculator)}>Kalkulator</button>`}`}
     </div>
     ${calculator && !checked && html`<${Calculator} onClose=${() => setCalculator(false)} onTransfer=${q.type === 'ne' && !('den' in q.answer) ? setR : undefined} />`}`;

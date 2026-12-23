@@ -12,3 +12,9 @@ export function duration(ms) {
 
 const DATE = new Intl.DateTimeFormat('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
 export const date = ms => DATE.format(ms);
+
+/** The first `limit` characters at most, cut between words. */
+export function short(text, limit) {
+  if (text.length <= limit) return text;
+  return `${text.slice(0, limit).replace(/\W*\s\S*$/, '')}…`;
+}
