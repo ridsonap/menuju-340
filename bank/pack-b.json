@@ -1,0 +1,2201 @@
+{
+ "id": "b",
+ "order": [
+  "q",
+  "v"
+ ],
+ "essay": "issue-02",
+ "passages": {
+  "b-p1": {
+   "text": "Many birds can sleep with half of the brain at a time, keeping open the eye that serves the waking half. The arrangement has often been explained as a means of staying airborne on lengthy flights. Observations of ducks resting in a row suggest an additional function. Birds at the ends of the row sleep in this way far more often than birds in the middle, and when they do, the open eye tends to face away from the group. The difference implies that the behavior is not a fixed property of the species but something an individual adjusts to its circumstances, giving up some depth of sleep for vigilance when no neighbor stands between it and a possible predator."
+  },
+  "b-p2": {
+   "text": "The first printed books in Europe look remarkably like manuscripts.¦ Their type copies the letterforms of professional scribes, and many pages leave blank spaces where a painter could add a colored initial by hand.¦ Older accounts took this resemblance as a sign that printers had failed to grasp the possibilities of their own invention.¦ Yet a printer in the 1460s had every reason to be conservative about appearances, however radical the process behind them: the buyers who could afford books knew what a serious book was supposed to look like, and an unfamiliar page would have raised doubts about its contents.¦ Imitation, in other words, was less a failure of imagination than a commercial judgment.¦ Features that had no manuscript model, such as the title page, spread only once printers had to sell to strangers, who could not be told in person what a bundle of sheets contained."
+  },
+  "b-p3": {
+   "text": "When a whale dies and sinks, its body can feed a community of deep-sea animals for decades. After scavengers strip the flesh, bacteria break down fats stored in the bones and release sulfide, which in turn supports mussels, clams, and worms that rely on chemical energy rather than sunlight. Several of these animals are close relatives of species found at hydrothermal vents, isolated hot springs that may lie hundreds of kilometers apart. Some biologists have therefore proposed that whale carcasses serve as stepping-stones, allowing vent animals to spread from one spring to the next. The idea remains difficult to test: although many animals at carcasses have relatives at vents, only a small number of species have been found at both."
+  },
+  "b-p4": {
+   "text": "It was once widely assumed that a resource shared by many users, such as a pasture or an irrigation canal, was bound to be ruined: each user gains by taking more, while the damage is spread over everyone. The remedies usually proposed were private ownership or control by the state. Field studies of irrigation systems, fisheries, and forests complicated this view by documenting communities that had managed shared resources successfully for generations, sometimes for centuries, without either remedy. What these communities had in common was not goodwill but rules that the users themselves had made, together with inexpensive ways of noticing when the rules were broken. Penalties for a first offense were typically mild. Their purpose seems to have been less to punish than to reassure others that cheating did not go unseen, since people are more willing to restrain themselves when they are confident that their neighbors are doing the same."
+  },
+  "b-p5": {
+   "text": "After a hospital began requiring surgical teams to complete a written checklist before every operation, the number of complications recorded in its files rose by a fifth over the following year. A member of the hospital’s board concluded that the checklist was distracting the teams and should be withdrawn."
+  },
+  "b-p6": {
+   "text": "For more than a century, lichens were a textbook example of partnership between two organisms: a fungus, which provides structure, and an alga or a bacterium, which supplies food through photosynthesis. The pairing seemed sufficient to define a lichen, yet attempts to grow lichens in the laboratory by combining the two partners rarely produced anything resembling the forms seen in nature. The discovery that the outer layer of many lichens also contains yeasts, which had been overlooked for decades, offers one possible reason. Whether the yeasts are full partners or merely common residents, however, has yet to be settled."
+  },
+  "b-p7": {
+   "text": "Air trapped in polar ice is younger than the ice that surrounds it. Snow near the surface is porous, and air continues to circulate through it until the weight of later snowfall seals the pores, often at a depth of fifty to a hundred meters. Where snow accumulates slowly, as in the interior of Antarctica, the ice at that depth may be thousands of years old when its air is finally sealed. The gap matters because the ice records temperature while the bubbles record the composition of the atmosphere. Early comparisons seemed to show that carbon dioxide rose centuries after temperature at the end of the last ice age, but the size of that delay depended heavily on the estimated age of the air, and later estimates, based on improved methods of dating it, shrank the delay considerably."
+  },
+  "b-p8": {
+   "text": "The Homeric poems describe Achilles as “swift-footed” even when he is sitting down.¦ Readers were long troubled by such epithets, some defending them as subtle comments on the scene and others dismissing them as careless.¦ In the early twentieth century, close study of the poems’ meter suggested that both camps had asked the wrong question.¦ For each major hero there exists a set of epithets of different lengths, and which one appears is determined largely by how much of the line remains to be filled.¦ Such a system, too extensive to be the work of one poet, pointed to generations of singers who composed as they performed.¦ It did not follow, though some concluded as much, that the words had no meaning for their audiences.¦ A phrase chosen for its length can still carry the weight of every earlier occasion on which it was sung, and a listener steeped in the tradition may have heard in “swift-footed” not a description of the moment but a reminder of who Achilles is."
+  },
+  "b-p9": {
+   "text": "When a mid-sized city made its buses free, ridership rose by nearly a third within a year, yet the volume of car traffic stayed the same. A columnist concluded that the new riders must be people who would otherwise have stayed at home."
+  },
+  "b-p10": {
+   "text": "Introductory economics predicts that a minimum wage set above the going rate will reduce employment, since employers who must pay more will hire fewer workers. The prediction assumes that each employer is too small to influence wages. Where a few employers dominate a local labor market, however, the logic can reverse. Such an employer holds wages down by leaving some positions unfilled, because attracting one more worker would mean raising pay for everyone already on the staff. A legal minimum removes the reward for this restraint: the wage must be paid in any case, so nothing is saved by keeping a position vacant. Within limits, then, a higher minimum may increase employment. How often real labor markets resemble this case is an empirical matter, and studies of it have not yielded a single answer."
+  }
+ },
+ "figures": {
+  "b-f1": {
+   "panels": [
+    {
+     "kind": "pie",
+     "title": "Household water use by purpose, 2024",
+     "slices": [
+      {
+       "name": "Showers",
+       "value": 30
+      },
+      {
+       "name": "Toilets",
+       "value": 25
+      },
+      {
+       "name": "Laundry",
+       "value": 20
+      },
+      {
+       "name": "Faucets",
+       "value": 15
+      },
+      {
+       "name": "Leaks",
+       "value": 10
+      }
+     ],
+     "alt": "Pie chart of household water use in 2024. Showers 30 percent, toilets 25 percent, laundry 20 percent, faucets 15 percent, leaks 10 percent."
+    },
+    {
+     "kind": "bars",
+     "title": "Total household water use (millions of liters)",
+     "categories": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+     ],
+     "series": [
+      {
+       "name": "Total",
+       "values": [
+        400,
+        420,
+        450,
+        480,
+        500
+       ]
+      }
+     ],
+     "alt": "Bar chart of total household water use in millions of liters. 2020: 400. 2021: 420. 2022: 450. 2023: 480. 2024: 500."
+    }
+   ]
+  }
+ },
+ "sections": {
+  "v1": [
+   {
+    "id": "b-v1-01",
+    "type": "tc",
+    "level": 2,
+    "skill": "tc1",
+    "stem": "Far from being the [[1]] account that reviewers had feared, the memoir moves quickly, skipping whole decades to dwell on the handful of afternoons that mattered.",
+    "choices": [
+     [
+      "partisan",
+      "fragmentary",
+      "candid",
+      "plodding",
+      "polished"
+     ]
+    ],
+    "key": [
+     3
+    ],
+    "why": "“Far from being” meminta lawan dari “moves quickly”. Yang ditakutkan adalah cerita yang berjalan lambat dan berat: *plodding*.",
+    "notes": [
+     [
+      "Berpihak tidak berlawanan dengan bergerak cepat.",
+      "Memoar ini memang meloncat-loncat, jadi “far from fragmentary” justru salah.",
+      "Jujur bukan hal yang ditakutkan pembaca, dan tidak ada petunjuknya.",
+      "Lambat dan membosankan, lawan dari “moves quickly”.",
+      "Rapi tidak ada hubungannya dengan kecepatan cerita."
+     ]
+    ]
+   },
+   {
+    "id": "b-v1-02",
+    "type": "tc",
+    "level": 2,
+    "skill": "tc2",
+    "stem": "The new director’s reputation for [[1]] was well earned: she declined to describe any plan until every department had been heard, and when she finally spoke, the plan she outlined was so [[2]] that it committed the institute to almost nothing.",
+    "choices": [
+     [
+      "impetuosity",
+      "circumspection",
+      "extravagance"
+     ],
+     [
+      "tentative",
+      "meticulous",
+      "contentious"
+     ]
+    ],
+    "key": [
+     1,
+     0
+    ],
+    "why": "Menunggu semua bagian bicara menunjukkan kehati-hatian (*circumspection*). Rencana yang “committed the institute to almost nothing” masih sementara (*tentative*).",
+    "notes": [
+     [
+      "Gegabah, kebalikan dari menunggu semua pihak.",
+      "Kehati-hatian, sesuai dengan caranya menunda bicara.",
+      "Boros tidak disinggung."
+     ],
+     [
+      "Masih sementara, jadi hampir tidak mengikat apa pun.",
+      "Rencana yang teliti justru mengikat banyak hal.",
+      "Bisa saja diperdebatkan, tetapi itu tidak menjelaskan “almost nothing”."
+     ]
+    ]
+   },
+   {
+    "id": "b-v1-03",
+    "type": "tc",
+    "level": 3,
+    "skill": "tc3",
+    "stem": "Historians once treated the recipe books of early modern households as [[1]] sources, good for little beyond antiquarian trivia. Recent work has [[2]] that view: read closely, the books show households testing remedies, recording failures, and revising instructions, habits of inquiry that we are used to [[3]] laboratories alone.",
+    "choices": [
+     [
+      "inexhaustible",
+      "authoritative",
+      "negligible"
+     ],
+     [
+      "entrenched",
+      "overturned",
+      "anticipated"
+     ],
+     [
+      "attributing to",
+      "concealing from",
+      "borrowing from"
+     ]
+    ],
+    "key": [
+     2,
+     1,
+     0
+    ],
+    "why": "“Good for little” berarti dianggap tidak penting (*negligible*). Penelitian baru membalik pandangan itu (*overturned*). Kebiasaan menguji dan mencatat biasanya kita kaitkan hanya dengan laboratorium (*attributing to*).",
+    "notes": [
+     [
+      "Tak ada habisnya bertentangan dengan “good for little”.",
+      "Berwibawa juga bertentangan dengan “good for little”.",
+      "Bisa diabaikan, sejalan dengan “trivia”."
+     ],
+     [
+      "Memperkuat, padahal isi sesudah titik dua membantahnya.",
+      "Membalikkan, sesuai dengan bukti yang disebut.",
+      "Mendahului tidak cocok untuk penelitian yang lebih baru."
+     ],
+     [
+      "Kita biasa menganggapnya hanya milik laboratorium.",
+      "Tidak ada yang disembunyikan dari laboratorium.",
+      "Rumah tangga tidak meminjamnya, dan “we” di sini adalah kita."
+     ]
+    ]
+   },
+   {
+    "id": "b-v1-04",
+    "type": "rc",
+    "level": 2,
+    "skill": "main",
+    "passage": "b-p1",
+    "stem": "The primary purpose of the passage is to",
+    "choices": [
+     "question whether birds are able to sleep while flying",
+     "present evidence that a behavior serves a purpose beyond the one usually given for it",
+     "compare the sleeping habits of several species of waterfowl",
+     "describe how predators choose targets within a group",
+     "argue that sleeping in groups costs more than it appears to"
+    ],
+    "key": [
+     1
+    ],
+    "why": "Kalimat kedua menyebut penjelasan yang biasa (tetap terbang), kalimat ketiga bilang “an additional function”, dan sisanya adalah buktinya.",
+    "notes": [
+     "Penjelasan soal terbang tidak dibantah, hanya ditambah.",
+     "“An additional function” lalu bukti dari bebek yang berjajar.",
+     "Hanya bebek yang dibahas, tanpa perbandingan spesies.",
+     "Cara pemangsa memilih tidak dibahas.",
+     "Tidak ada klaim tentang biaya tidur berkelompok."
+    ]
+   },
+   {
+    "id": "b-v1-05",
+    "type": "rc",
+    "level": 3,
+    "skill": "inference",
+    "passage": "b-p1",
+    "stem": "It can be inferred from the passage that a duck moved from the end of a row to the middle would probably",
+    "choices": [
+     "keep open the eye facing its nearest neighbor",
+     "rest for a shorter time overall",
+     "stay fully awake until it returned to the end",
+     "sleep with one eye open as often as before",
+     "sleep with both halves of its brain at once more often"
+    ],
+    "key": [
+     4
+    ],
+    "why": "Bebek di tengah jauh lebih jarang tidur setengah otak, dan perilaku itu disesuaikan dengan keadaan. Jadi bebek yang pindah ke tengah akan lebih sering tidur penuh.",
+    "notes": [
+     "Mata yang terbuka menghadap ke luar, dan di tengah alasan untuk itu hilang.",
+     "Lama tidur tidak pernah disebut.",
+     "Yang berubah kedalaman tidurnya, bukan bangun atau tidurnya.",
+     "Itu berarti sifatnya tetap, padahal bacaan bilang “not a fixed property”.",
+     "Di tengah ada tetangga di kedua sisi, jadi kewaspadaan tidak perlu dibeli dengan tidur dangkal."
+    ]
+   },
+   {
+    "id": "b-v1-06",
+    "type": "se",
+    "level": 2,
+    "skill": "se",
+    "stem": "The popularity of the exhibition proved [[1]]: crowds filled the galleries in the first week, but by the second month the guards outnumbered the visitors.",
+    "choices": [
+     "fleeting",
+     "deserved",
+     "profitable",
+     "contagious",
+     "transient",
+     "lucrative"
+    ],
+    "key": [
+     0,
+     4
+    ],
+    "why": "Ramai di minggu pertama, sepi di bulan kedua: popularitasnya sebentar saja, *fleeting* dan *transient*.",
+    "notes": [
+     "Sebentar saja.",
+     "Pantas atau tidaknya tidak dibahas.",
+     "Menguntungkan punya pasangan (*lucrative*), tetapi tidak didukung kalimat.",
+     "Menular berlawanan dengan pengunjung yang habis.",
+     "Tidak bertahan lama.",
+     "Sama dengan *profitable*, dan sama-sama tidak didukung."
+    ]
+   },
+   {
+    "id": "b-v1-07",
+    "type": "se",
+    "level": 2,
+    "skill": "se",
+    "stem": "Colleagues who had expected the famously [[1]] professor to dominate the meeting were surprised when he sat through two hours of debate without a word.",
+    "choices": [
+     "erudite",
+     "loquacious",
+     "diffident",
+     "learned",
+     "impartial",
+     "garrulous"
+    ],
+    "key": [
+     1,
+     5
+    ],
+    "why": "Mereka kaget karena ia diam. Berarti ia terkenal banyak bicara: *loquacious* dan *garrulous*.",
+    "notes": [
+     "Berpengetahuan luas, tetapi itu tidak membuat diamnya mengejutkan.",
+     "Banyak bicara.",
+     "Pemalu, jadi diamnya tidak akan mengejutkan.",
+     "Sama dengan *erudite*. Pasangan yang serasi, tetapi salah arah.",
+     "Netral tidak berhubungan dengan bicara atau diam.",
+     "Cerewet."
+    ]
+   },
+   {
+    "id": "b-v1-08",
+    "type": "se",
+    "level": 3,
+    "skill": "se",
+    "stem": "Because the witnesses had no reason to favor either party, the judge treated them as [[1]] observers.",
+    "choices": [
+     "seasoned",
+     "apathetic",
+     "disinterested",
+     "hostile",
+     "impartial",
+     "veteran"
+    ],
+    "key": [
+     2,
+     4
+    ],
+    "why": "Tidak punya alasan memihak berarti netral: *disinterested* dan *impartial*. *Disinterested* bukan “tidak tertarik”, melainkan tidak punya kepentingan.",
+    "notes": [
+     "Berpengalaman, padahal alasannya soal keberpihakan.",
+     "Acuh tak acuh. Ini jebakan bagi yang mengira *disinterested* berarti tidak tertarik.",
+     "Tidak punya kepentingan pribadi.",
+     "Bermusuhan berarti memihak.",
+     "Tidak memihak.",
+     "Sama dengan *seasoned*, dan sama-sama tidak didukung."
+    ]
+   },
+   {
+    "id": "b-v1-09",
+    "type": "se",
+    "level": 3,
+    "skill": "se",
+    "stem": "The later excavations did more than [[1]] the original findings: every claim made by the first team held up, and the settlement turned out to be older and larger than even they had guessed.",
+    "choices": [
+     "corroborate",
+     "dispute",
+     "publicize",
+     "contest",
+     "obscure",
+     "substantiate"
+    ],
+    "key": [
+     0,
+     5
+    ],
+    "why": "“Every claim held up” berarti temuan awal dikuatkan: *corroborate* dan *substantiate*.",
+    "notes": [
+     "Menguatkan dengan bukti.",
+     "Membantah, padahal semua klaimnya bertahan.",
+     "Menyebarluaskan tidak didukung kalimat.",
+     "Sama dengan *dispute*, dan sama-sama bertentangan dengan “held up”.",
+     "Mengaburkan, kebalikannya.",
+     "Memberi bukti."
+    ]
+   },
+   {
+    "id": "b-v1-10",
+    "type": "rc",
+    "level": 2,
+    "skill": "function",
+    "passage": "b-p2",
+    "stem": "The author mentions the title page primarily in order to",
+    "choices": [
+     "show that printers eventually abandoned manuscript models altogether",
+     "suggest that scribes had used it before the invention of printing",
+     "give an example of a feature whose spread followed from a change in how books were sold",
+     "argue that strangers were better customers than wealthy patrons",
+     "illustrate the failure of imagination of which printers were once accused"
+    ],
+    "key": [
+     2
+    ],
+    "why": "Halaman judul menyebar “only once printers had to sell to strangers”. Jadi contohnya mendukung gagasan bahwa bentuk buku mengikuti cara menjualnya.",
+    "notes": [
+     "Satu ciri baru tidak berarti semua model lama ditinggalkan.",
+     "Bacaan justru bilang ciri itu tidak punya contoh di naskah tulisan tangan.",
+     "Penyebarannya dikaitkan dengan pembeli yang tidak dikenal.",
+     "Tidak ada perbandingan mutu pembeli.",
+     "Halaman judul adalah kebaruan, bukan contoh kurangnya imajinasi."
+    ]
+   },
+   {
+    "id": "b-v1-11",
+    "type": "rs",
+    "level": 3,
+    "skill": "function",
+    "passage": "b-p2",
+    "stem": "Select the sentence that states an interpretation the author goes on to reject.",
+    "key": [
+     2
+    ],
+    "why": "Kalimat ketiga berisi tafsiran lama (printer gagal memahami penemuannya). Kalimat berikutnya dibuka dengan “Yet” dan membantahnya."
+   },
+   {
+    "id": "b-v1-12",
+    "type": "rc",
+    "level": 2,
+    "skill": "vocab",
+    "passage": "b-p2",
+    "stem": "In the context in which it appears, “radical” most nearly means",
+    "choices": [
+     "extremist",
+     "basic",
+     "risky",
+     "novel",
+     "hasty"
+    ],
+    "key": [
+     3
+    ],
+    "why": "“However radical the process behind them” dipertentangkan dengan “conservative about appearances”. Yang dimaksud adalah proses cetak yang serba baru.",
+    "notes": [
+     "Arti politiknya, tidak cocok untuk proses mencetak.",
+     "Arti asal katanya (akar), tetapi di sini lawannya adalah konservatif.",
+     "Mungkin saja berisiko, tetapi kontrasnya baru lawan lama.",
+     "Baru, lawan dari “conservative”.",
+     "Tergesa tidak disinggung."
+    ]
+   }
+  ],
+  "v2m": [
+   {
+    "id": "b-v2m-01",
+    "type": "tc",
+    "level": 2,
+    "skill": "tc1",
+    "stem": "The engineers insisted that the delay was not a sign of [[1]]; on the contrary, it was the price of testing every weld twice.",
+    "choices": [
+     [
+      "laxity",
+      "thrift",
+      "rivalry",
+      "foresight",
+      "secrecy"
+     ]
+    ],
+    "key": [
+     0
+    ],
+    "why": "“On the contrary” menuntut lawan dari menguji setiap las dua kali, yaitu kelalaian: *laxity*.",
+    "notes": [
+     [
+      "Kelonggaran atau kurang teliti, lawan dari pengujian ganda.",
+      "Hemat tidak berlawanan dengan pengujian ganda.",
+      "Persaingan tidak disinggung.",
+      "Pandangan jauh ke depan justru sejalan dengan pengujian ganda.",
+      "Kerahasiaan tidak disinggung."
+     ]
+    ]
+   },
+   {
+    "id": "b-v2m-02",
+    "type": "tc",
+    "level": 2,
+    "skill": "tc2",
+    "stem": "Early critics called the composer’s late quartets [[1]], complaining that no listener could follow them; today the same works are admired for their [[2]], each phrase growing out of the last like a step in an argument.",
+    "choices": [
+     [
+      "derivative",
+      "unintelligible",
+      "sentimental"
+     ],
+     [
+      "brevity",
+      "eccentricity",
+      "coherence"
+     ]
+    ],
+    "key": [
+     1,
+     2
+    ],
+    "why": "“No listener could follow them” berarti tidak bisa dipahami (*unintelligible*). “Each phrase growing out of the last” berarti saling terhubung (*coherence*).",
+    "notes": [
+     [
+      "Meniru karya lain, padahal keluhannya soal sulit diikuti.",
+      "Tidak bisa dipahami, persis keluhannya.",
+      "Cengeng tidak disinggung."
+     ],
+     [
+      "Singkat tidak sama dengan saling terhubung.",
+      "Keanehan justru cocok untuk kritik lama, bukan pujian sekarang.",
+      "Keterpaduan, sesuai dengan “like a step in an argument”."
+     ]
+    ]
+   },
+   {
+    "id": "b-v2m-03",
+    "type": "tc",
+    "level": 2,
+    "skill": "tc3",
+    "stem": "Maps are often taken to be [[1]] records of the land, but every map is also an argument. What a cartographer chooses to [[2]], whether a footpath, a shrine, or a disputed border, can matter as much as what is drawn, and readers who forget this are apt to mistake a map’s [[3]] for the absence of the thing itself.",
+    "choices": [
+     [
+      "fanciful",
+      "obsolete",
+      "neutral"
+     ],
+     [
+      "omit",
+      "enlarge",
+      "name"
+     ],
+     [
+      "age",
+      "silence",
+      "precision"
+     ]
+    ],
+    "key": [
+     2,
+     0,
+     1
+    ],
+    "why": "“But every map is also an argument” membantah anggapan bahwa peta itu netral. Lawan dari “what is drawn” adalah yang tidak digambar (*omit*), dan itulah diamnya peta (*silence*).",
+    "notes": [
+     [
+      "Penuh khayalan bukan lawan dari “argument”.",
+      "Usang tidak disinggung.",
+      "Netral, lawan dari peta sebagai argumen."
+     ],
+     [
+      "Tidak mencantumkan, lawan dari “what is drawn”.",
+      "Yang diperbesar tetap digambar.",
+      "Yang diberi nama tetap digambar."
+     ],
+     [
+      "Umur peta tidak disinggung.",
+      "Tidak menyebut sesuatu bukan berarti sesuatu itu tidak ada.",
+      "Ketelitian tidak bisa disangka ketiadaan."
+     ]
+    ]
+   },
+   {
+    "id": "b-v2m-04",
+    "type": "tc",
+    "level": 2,
+    "skill": "tc3",
+    "stem": "It would be [[1]] to conclude from a single wet year that the drought is over. Reservoirs can be [[2]] by one season of heavy rain, but the groundwater on which the region’s farms depend recovers only over decades, and the wells that went dry last summer remain [[3]].",
+    "choices": [
+     [
+      "prudent",
+      "customary",
+      "premature"
+     ],
+     [
+      "refilled",
+      "polluted",
+      "dwarfed"
+     ],
+     [
+      "overflowing",
+      "unusable",
+      "unmetered"
+     ]
+    ],
+    "key": [
+     2,
+     0,
+     1
+    ],
+    "why": "Air tanah pulih dalam puluhan tahun, jadi kesimpulan itu terlalu dini (*premature*). Waduk bisa terisi lagi (*refilled*) dalam satu musim, tetapi sumurnya tetap tidak bisa dipakai (*unusable*).",
+    "notes": [
+     [
+      "Bijak, kebalikannya.",
+      "Lazim tidak menjelaskan kenapa kesimpulannya salah.",
+      "Terlalu dini."
+     ],
+     [
+      "Terisi kembali.",
+      "Tercemar tidak dipertentangkan dengan pulihnya air tanah.",
+      "Kerdil karena dibandingkan, tidak masuk akal di sini."
+     ],
+     [
+      "Meluap bertentangan dengan “went dry”.",
+      "Tidak bisa dipakai karena masih kering.",
+      "Tanpa meteran tidak ada hubungannya."
+     ]
+    ]
+   },
+   {
+    "id": "b-v2m-05",
+    "type": "rc",
+    "level": 2,
+    "skill": "detail",
+    "passage": "b-p3",
+    "stem": "According to the passage, the mussels, clams, and worms found at whale carcasses depend on",
+    "choices": [
+     "flesh left behind by scavengers",
+     "sunlight that reaches the upper ocean",
+     "energy from a compound released when bacteria break down fats",
+     "hot water carried by currents from nearby vents",
+     "smaller animals that arrive with the carcass"
+    ],
+    "key": [
+     2
+    ],
+    "why": "Bakteri memecah lemak di tulang dan melepaskan sulfida, “which in turn supports mussels, clams, and worms”.",
+    "notes": [
+     "Mereka muncul setelah dagingnya habis.",
+     "Bacaan bilang “rather than sunlight”.",
+     "Senyawanya sulfida, dari lemak di dalam tulang.",
+     "Air panas hanya disebut untuk lubang hidrotermal.",
+     "Tidak disebut."
+    ]
+   },
+   {
+    "id": "b-v2m-06",
+    "type": "rc",
+    "level": 2,
+    "skill": "inference",
+    "passage": "b-p3",
+    "stem": "Which of the following discoveries would most strengthen the proposal described in the passage?",
+    "choices": [
+     "A whale carcass whose flesh was removed within a few weeks",
+     "A species of vent mussel living on several carcasses that lie between two distant vents",
+     "A group of vents where no animal is related to any found at carcasses",
+     "A carcass whose bones contained almost no fat",
+     "A vent that cooled and lost all of its animals within a few decades"
+    ],
+    "key": [
+     1
+    ],
+    "why": "Usulnya: bangkai paus jadi batu loncatan antarlubang. Bukti terkuat adalah spesies lubang yang sama hidup di bangkai yang terletak di antara dua lubang.",
+    "notes": [
+     "Hanya soal cepatnya daging habis.",
+     "Spesies yang sama di titik-titik di antara dua lubang, persis yang diperkirakan usul itu.",
+     "Ini justru melemahkan.",
+     "Bangkai seperti ini tidak bisa menghidupi hewan-hewan itu.",
+     "Menjelaskan perlunya berpindah, bukan jalannya."
+    ]
+   },
+   {
+    "id": "b-v2m-07",
+    "type": "rc",
+    "level": 2,
+    "skill": "main",
+    "passage": "b-p4",
+    "stem": "Which of the following best states the main idea of the passage?",
+    "choices": [
+     "Shared resources can last without private ownership or state control where users make and monitor their own rules.",
+     "Shared resources are usually ruined because no user bears the full cost of the damage.",
+     "Severe penalties are the most reliable way to protect a shared resource.",
+     "Communities that share resources are more generous than those that do not.",
+     "The state manages irrigation systems better than it manages fisheries and forests."
+    ],
+    "key": [
+     0
+    ],
+    "why": "Anggapan lama (pasti rusak kecuali dimiliki atau diatur negara) dibantah dengan masyarakat yang berhasil lewat aturan buatan sendiri dan pengawasan murah.",
+    "notes": [
+     "Memuat bantahannya sekaligus sebabnya.",
+     "Itu anggapan lama yang justru dipersoalkan.",
+     "Bacaan bilang hukumannya ringan.",
+     "“Not goodwill but rules”.",
+     "Tidak ada perbandingan seperti itu."
+    ]
+   },
+   {
+    "id": "b-v2m-08",
+    "type": "rc",
+    "level": 2,
+    "skill": "function",
+    "passage": "b-p4",
+    "stem": "The author notes that penalties for a first offense were typically mild in order to",
+    "choices": [
+     "explain why some of the communities eventually failed",
+     "contrast the communities with one another",
+     "criticize the users for tolerating dishonesty",
+     "prepare for a claim about what the penalties were meant to accomplish",
+     "suggest that the rules were rarely broken"
+    ],
+    "key": [
+     3
+    ],
+    "why": "Kalimat berikutnya menafsirkan hukuman ringan itu: tujuannya meyakinkan tetangga bahwa kecurangan terlihat, bukan menghukum.",
+    "notes": [
+     "Masyarakat ini berhasil, bukan gagal.",
+     "Yang dibahas kesamaannya.",
+     "Penulis tidak mengecam.",
+     "“Their purpose seems to have been…” langsung menyusul.",
+     "Tidak ada keterangan seberapa sering aturan dilanggar."
+    ]
+   },
+   {
+    "id": "b-v2m-09",
+    "type": "rm",
+    "level": 2,
+    "skill": "inference",
+    "passage": "b-p4",
+    "stem": "The passage suggests which of the following about the communities that were studied?",
+    "choices": [
+     "Their members could tell without great expense whether others were following the rules.",
+     "Their success depended mainly on the unusual kindness of their members.",
+     "Some of them had managed a shared resource for a very long time."
+    ],
+    "key": [
+     0,
+     2
+    ],
+    "why": "“Inexpensive ways of noticing when the rules were broken” mendukung yang pertama, “sometimes for centuries” mendukung yang ketiga. Yang kedua dibantah oleh “not goodwill”.",
+    "notes": [
+     "Pengawasannya murah.",
+     "Bacaan bilang kuncinya bukan niat baik.",
+     "“For generations, sometimes for centuries”."
+    ]
+   },
+   {
+    "id": "b-v2m-10",
+    "type": "se",
+    "level": 2,
+    "skill": "se",
+    "stem": "The climb is not technically difficult, but the thin air makes even the last gentle slope [[1]] for anyone who has not adjusted to the altitude.",
+    "choices": [
+     "scenic",
+     "grueling",
+     "trivial",
+     "picturesque",
+     "unfamiliar",
+     "arduous"
+    ],
+    "key": [
+     1,
+     5
+    ],
+    "why": "“But” mempertentangkan mudahnya teknik dengan beratnya udara tipis: *grueling* dan *arduous*.",
+    "notes": [
+     "Indah tidak disebabkan udara tipis.",
+     "Sangat melelahkan.",
+     "Sepele, kebalikannya.",
+     "Sama dengan *scenic*, dan sama-sama tidak didukung.",
+     "Asing bukan akibat udara tipis.",
+     "Berat dan menguras tenaga."
+    ]
+   },
+   {
+    "id": "b-v2m-11",
+    "type": "se",
+    "level": 2,
+    "skill": "se",
+    "stem": "Far from [[1]] the tension between the two unions, the minister’s remarks made it worse.",
+    "choices": [
+     "inciting",
+     "easing",
+     "describing",
+     "alleviating",
+     "provoking",
+     "concealing"
+    ],
+    "key": [
+     1,
+     3
+    ],
+    "why": "“Far from” ditambah “made it worse” meminta lawannya, yaitu meredakan: *easing* dan *alleviating*.",
+    "notes": [
+     "Memicu searah dengan “made it worse”.",
+     "Meredakan.",
+     "Menggambarkan bukan lawan dari memperburuk.",
+     "Meringankan.",
+     "Sama dengan *inciting*, dan sama-sama salah arah.",
+     "Menyembunyikan bukan lawan dari memperburuk."
+    ]
+   },
+   {
+    "id": "b-v2m-12",
+    "type": "se",
+    "level": 2,
+    "skill": "se",
+    "stem": "Readers who found the first novel [[1]] were won over by the second, whose plot never lets them rest.",
+    "choices": [
+     "tedious",
+     "scandalous",
+     "ambitious",
+     "dull",
+     "shocking",
+     "lucid"
+    ],
+    "key": [
+     0,
+     3
+    ],
+    "why": "Novel kedua memikat karena alurnya tidak memberi jeda. Berarti novel pertama membosankan: *tedious* dan *dull*.",
+    "notes": [
+     "Membosankan.",
+     "Menggemparkan punya pasangan (*shocking*), tetapi bukan lawan dari alur yang seru.",
+     "Ambisius bukan keluhan yang dijawab novel kedua.",
+     "Membosankan.",
+     "Sama dengan *scandalous*, dan sama-sama tidak didukung.",
+     "Jernih adalah pujian."
+    ]
+   },
+   {
+    "id": "b-v2m-13",
+    "type": "rc",
+    "level": 2,
+    "skill": "argument",
+    "passage": "b-p5",
+    "stem": "Which of the following, if true, most seriously weakens the board member’s conclusion?",
+    "choices": [
+     "Several members of the surgical teams had asked for a checklist before it was introduced.",
+     "The number of operations performed at the hospital did not change during the year.",
+     "Other hospitals that use checklists have adopted versions of different lengths.",
+     "Most of the complications recorded during the year were not life-threatening.",
+     "One item on the checklist requires teams to report complications that had often gone unrecorded."
+    ],
+    "key": [
+     4
+    ],
+    "why": "Yang naik adalah komplikasi yang *tercatat*. Kalau daftar periksa memaksa tim melaporkan yang dulu tidak dicatat, kenaikan itu tidak membuktikan operasinya memburuk.",
+    "notes": [
+     "Keinginan tim tidak menjelaskan kenaikan angkanya.",
+     "Ini menyingkirkan penjelasan lain, jadi malah menguatkan.",
+     "Panjang versi lain tidak relevan.",
+     "Ringan atau berat, jumlahnya tetap naik.",
+     "Memberi sebab lain untuk kenaikan catatan."
+    ]
+   },
+   {
+    "id": "b-v2m-14",
+    "type": "rc",
+    "level": 2,
+    "skill": "detail",
+    "passage": "b-p6",
+    "stem": "The passage suggests that the discovery of yeasts in lichens could help explain",
+    "choices": [
+     "how lichens survive without photosynthesis",
+     "why unrelated fungi can look alike",
+     "how lichens spread from one place to another",
+     "why combining only a fungus and an alga rarely produces a natural-looking lichen",
+     "why bacteria are less common in lichens than algae"
+    ],
+    "key": [
+     3
+    ],
+    "why": "Percobaan yang hanya menggabungkan dua pasangan itu jarang berhasil. Ragi yang terlewat “offers one possible reason”.",
+    "notes": [
+     "Alga atau bakteri tetap berfotosintesis.",
+     "Tidak dibahas.",
+     "Tidak dibahas.",
+     "Mungkin ada bahan ketiga yang selama ini terlewat.",
+     "Tidak ada perbandingan jumlahnya."
+    ]
+   },
+   {
+    "id": "b-v2m-15",
+    "type": "rc",
+    "level": 2,
+    "skill": "inference",
+    "passage": "b-p6",
+    "stem": "The author’s attitude toward the claim that yeasts are full partners in lichens is best described as",
+    "choices": [
+     "dismissive, because the claim lacks any evidence",
+     "confident that the claim will be confirmed",
+     "interested but not yet persuaded",
+     "indifferent to how the question is answered",
+     "critical of the biologists who overlooked the yeasts"
+    ],
+    "key": [
+     2
+    ],
+    "why": "Penulis menyebut temuan itu bisa jadi penjelasan, lalu menutup dengan “has yet to be settled”. Terbuka, tetapi belum yakin.",
+    "notes": [
+     "Ia menganggapnya “one possible reason”, jadi tidak menepisnya.",
+     "“Has yet to be settled” bukan kepastian.",
+     "Terbuka sekaligus menahan kesimpulan.",
+     "Kalau acuh, ia tidak akan membahasnya.",
+     "“Overlooked” di sini laporan, bukan kecaman."
+    ]
+   }
+  ],
+  "v2h": [
+   {
+    "id": "b-v2h-01",
+    "type": "tc",
+    "level": 3,
+    "skill": "tc1",
+    "stem": "What made the prosecutor’s closing statement effective was its [[1]]: without raising her voice or reaching for a single adjective, she listed the dates in order and sat down.",
+    "choices": [
+     [
+      "vehemence",
+      "levity",
+      "erudition",
+      "austerity",
+      "ambiguity"
+     ]
+    ],
+    "key": [
+     3
+    ],
+    "why": "Tanpa suara keras, tanpa kata sifat, cuma tanggal. Gayanya polos dan tanpa hiasan: *austerity*.",
+    "notes": [
+     [
+      "Berapi-api, kebalikan dari “without raising her voice”.",
+      "Kelakar tidak ada di sini.",
+      "Luasnya pengetahuan tidak terlihat dari daftar tanggal.",
+      "Kesederhanaan yang tegas, tanpa hiasan.",
+      "Daftar tanggal yang urut justru jelas."
+     ]
+    ]
+   },
+   {
+    "id": "b-v2h-02",
+    "type": "tc",
+    "level": 3,
+    "skill": "tc2",
+    "stem": "The essayist’s admirers mistake her [[1]] for humility. She does list her own errors at length, but they are always errors of a flattering kind, so that each confession ends by [[2]] the very virtues it pretends to question.",
+    "choices": [
+     [
+      "reticence",
+      "self-deprecation",
+      "erudition"
+     ],
+     [
+      "advertising",
+      "undermining",
+      "regretting"
+     ]
+    ],
+    "key": [
+     1,
+     0
+    ],
+    "why": "Ia panjang lebar menyebut kesalahannya sendiri: merendahkan diri (*self-deprecation*). Tetapi kesalahannya jenis yang membanggakan, jadi pengakuannya malah memamerkan (*advertising*) kebaikannya.",
+    "notes": [
+     [
+      "Pendiam bertentangan dengan “at length”.",
+      "Merendahkan diri sendiri, sesuai dengan daftar kesalahannya.",
+      "Keluasan ilmu tidak akan disangka kerendahan hati di sini."
+     ],
+     [
+      "Memamerkan, sesuai dengan “of a flattering kind”.",
+      "Melemahkan justru yang ia pura-pura lakukan.",
+      "Menyesali tidak cocok dengan “flattering”."
+     ]
+    ]
+   },
+   {
+    "id": "b-v2h-03",
+    "type": "tc",
+    "level": 3,
+    "skill": "tc3",
+    "stem": "The rule that scientific papers should be written in the passive voice rests on a [[1]] premise: that hiding the observer makes the observation more objective. But objectivity is secured by procedures that others can repeat, not by grammar. A sentence that [[2]] who measured the sample tells the reader less, not more, and a convention meant to signal rigor can thus end by [[3]] it.",
+    "choices": [
+     [
+      "dubious",
+      "modest",
+      "novel"
+     ],
+     [
+      "specifies",
+      "praises",
+      "suppresses"
+     ],
+     [
+      "guaranteeing",
+      "eroding",
+      "outlasting"
+     ]
+    ],
+    "key": [
+     0,
+     2,
+     1
+    ],
+    "why": "“But objectivity is secured by procedures” membantah premisnya, jadi premis itu meragukan (*dubious*). Kalimat yang memberi tahu lebih sedikit adalah yang menyembunyikan (*suppresses*) pelakunya, dan itu mengikis (*eroding*) ketelitian.",
+    "notes": [
+     [
+      "Meragukan, karena langsung dibantah.",
+      "Bersahaja tidak menjelaskan bantahannya.",
+      "Baru tidak disinggung."
+     ],
+     [
+      "Menyebutkan pelakunya justru memberi tahu lebih banyak.",
+      "Memuji tidak membuat pembaca tahu lebih sedikit.",
+      "Menyembunyikan, jadi pembaca tahu lebih sedikit."
+     ],
+     [
+      "Menjamin bertentangan dengan arah kalimat.",
+      "Mengikis, hasil yang berlawanan dengan niatnya.",
+      "Bertahan lebih lama tidak masuk akal di sini."
+     ]
+    ]
+   },
+   {
+    "id": "b-v2h-04",
+    "type": "tc",
+    "level": 3,
+    "skill": "tc3",
+    "stem": "Some economists regard gift giving as [[1]], since a giver can rarely match the recipient’s tastes as well as the recipient could with the same sum of cash. The objection is sound as far as it goes, but it treats a gift as nothing more than a means of [[2]] goods. If a gift is instead a signal, its very inefficiency may be the point: an afternoon spent searching for the right book conveys an attention that cash, being [[3]], cannot.",
+    "choices": [
+     [
+      "virtuous",
+      "wasteful",
+      "inevitable"
+     ],
+     [
+      "concealing",
+      "coveting",
+      "transferring"
+     ],
+     [
+      "effortless",
+      "scarce",
+      "traceable"
+     ]
+    ],
+    "key": [
+     1,
+     2,
+     0
+    ],
+    "why": "Uang tunai lebih pas dengan selera penerima, jadi hadiah tampak boros (*wasteful*). Keberatan itu hanya melihat hadiah sebagai cara memindahkan (*transferring*) barang. Yang menyampaikan perhatian adalah usahanya, dan uang tunai tidak butuh usaha (*effortless*).",
+    "notes": [
+     [
+      "Mulia bukan sebuah keberatan.",
+      "Boros, karena seleranya sering meleset.",
+      "Tak terelakkan tidak dijelaskan oleh alasan itu."
+     ],
+     [
+      "Menyembunyikan barang bukan pandangan ekonom itu.",
+      "Mengidamkan barang tidak cocok dengan memberi.",
+      "Memindahkan barang dari pemberi ke penerima."
+     ],
+     [
+      "Tanpa usaha, lawan dari sore yang dihabiskan untuk mencari.",
+      "Kalau langka, uang justru menyampaikan pengorbanan.",
+      "Bisa dilacak tidak berhubungan dengan perhatian."
+     ]
+    ]
+   },
+   {
+    "id": "b-v2h-05",
+    "type": "rc",
+    "level": 3,
+    "skill": "function",
+    "passage": "b-p7",
+    "stem": "The author refers to the interior of Antarctica primarily in order to",
+    "choices": [
+     "explain why ice there records temperature more precisely than ice elsewhere",
+     "identify the region where carbon dioxide first began to rise",
+     "question whether air can be trapped at depths of fifty to a hundred meters",
+     "describe a place in which snow remains porous permanently",
+     "illustrate conditions under which the difference between two ages is especially large"
+    ],
+    "key": [
+     4
+    ],
+    "why": "“Where snow accumulates slowly, as in the interior of Antarctica” memberi contoh tempat es sudah ribuan tahun ketika udaranya baru terkunci. Selisih umurnya besar.",
+    "notes": [
+     "Ketepatan catatan suhu tidak dibandingkan.",
+     "Asal kenaikan karbon dioksida tidak dibahas.",
+     "Kedalaman itu dinyatakan, bukan dipertanyakan.",
+     "Pori-porinya akhirnya tertutup juga.",
+     "Salju yang menumpuk pelan memperlambat penutupan pori."
+    ]
+   },
+   {
+    "id": "b-v2h-06",
+    "type": "rm",
+    "level": 3,
+    "skill": "inference",
+    "passage": "b-p7",
+    "stem": "It can be inferred from the passage that an error in the estimated age of trapped air would directly affect which of the following?",
+    "choices": [
+     "Conclusions about whether carbon dioxide or temperature changed first",
+     "The concentration of carbon dioxide measured in the bubbles",
+     "The depth at which the pores in the snow are sealed"
+    ],
+    "key": [
+     0
+    ],
+    "why": "Umur udara menentukan kapan karbon dioksida naik dibanding suhu, jadi urutannya ikut terpengaruh. Kadar yang diukur dan kedalaman penutupan pori adalah fakta fisik yang tidak berubah karena salah menaksir umur.",
+    "notes": [
+     "“The size of that delay depended heavily on the estimated age of the air”.",
+     "Kadarnya diukur langsung dari gelembung.",
+     "Kedalaman ditentukan oleh berat salju, bukan oleh taksiran kita."
+    ]
+   },
+   {
+    "id": "b-v2h-07",
+    "type": "rc",
+    "level": 3,
+    "skill": "detail",
+    "passage": "b-p8",
+    "stem": "According to the passage, the system of epithets was taken as evidence that the poems",
+    "choices": [
+     "were composed by a single poet of unusual skill",
+     "were first written down long after they were composed",
+     "grew out of a long tradition of composing in performance",
+     "were revised so that each line would have the same length",
+     "described heroes in ways that audiences found careless"
+    ],
+    "key": [
+     2
+    ],
+    "why": "Sistemnya terlalu besar untuk satu penyair dan “pointed to generations of singers who composed as they performed”.",
+    "notes": [
+     "Bacaan bilang “too extensive to be the work of one poet”.",
+     "Kapan ditulisnya tidak dibahas.",
+     "Persis kalimat kelima.",
+     "Panjang baris disebut, tetapi bukan sebagai hasil penyuntingan.",
+     "Yang menganggap ceroboh adalah sebagian pembaca, bukan pendengar."
+    ]
+   },
+   {
+    "id": "b-v2h-08",
+    "type": "rs",
+    "level": 3,
+    "skill": "function",
+    "passage": "b-p8",
+    "stem": "Select the sentence in which the author rejects a conclusion that was drawn from the study of the poems’ meter.",
+    "key": [
+     5
+    ],
+    "why": "“It did not follow, though some concluded as much” menolak kesimpulan bahwa kata-katanya tidak bermakna. Kalimat ketiga menolak pertanyaan kedua kubu, bukan kesimpulan dari kajian metrum."
+   },
+   {
+    "id": "b-v2h-09",
+    "type": "rc",
+    "level": 3,
+    "skill": "inference",
+    "passage": "b-p8",
+    "stem": "The passage implies that the two camps of readers shared which of the following assumptions?",
+    "choices": [
+     "That epithets should be judged by how well they suit the scene in which they appear",
+     "That the poems were the work of many singers",
+     "That the length of a phrase governed the poet’s choice of it",
+     "That audiences paid little attention to repeated phrases",
+     "That careful poets avoid describing their characters"
+    ],
+    "key": [
+     0
+    ],
+    "why": "Yang satu membela epitet sebagai komentar halus atas adegan, yang lain menyebutnya ceroboh karena tidak cocok dengan adegan. Keduanya mengukurnya dengan adegan, dan itulah “the wrong question”.",
+    "notes": [
+     "Dasar penilaian kedua kubu.",
+     "Gagasan itu baru muncul sesudahnya.",
+     "Itu temuan kajian metrum, bukan anggapan kedua kubu.",
+     "Pendengar baru dibahas di akhir.",
+     "Terlalu luas dan tidak didukung."
+    ]
+   },
+   {
+    "id": "b-v2h-10",
+    "type": "se",
+    "level": 3,
+    "skill": "se",
+    "stem": "Even her allies conceded that the senator was [[1]]: a position she defended at breakfast might be abandoned by noon.",
+    "choices": [
+     "vindictive",
+     "mercurial",
+     "eloquent",
+     "vengeful",
+     "capricious",
+     "steadfast"
+    ],
+    "key": [
+     1,
+     4
+    ],
+    "why": "Pendirian yang berubah dari pagi ke siang berarti mudah berubah: *mercurial* dan *capricious*.",
+    "notes": [
+     "Pendendam punya pasangan (*vengeful*), tetapi tidak didukung.",
+     "Cepat berubah.",
+     "Fasih tidak dijelaskan oleh perubahan sikap.",
+     "Sama dengan *vindictive*, dan sama-sama tidak didukung.",
+     "Berubah-ubah sekehendak hati.",
+     "Teguh, kebalikannya."
+    ]
+   },
+   {
+    "id": "b-v2h-11",
+    "type": "se",
+    "level": 3,
+    "skill": "se",
+    "stem": "The treatise is [[1]] even by the standards of its field, and specialists who have spent years on its proofs admit that whole chapters still escape them.",
+    "choices": [
+     "derivative",
+     "polemical",
+     "recondite",
+     "unoriginal",
+     "celebrated",
+     "abstruse"
+    ],
+    "key": [
+     2,
+     5
+    ],
+    "why": "Ahlinya pun belum paham setelah bertahun-tahun: sangat sulit dimengerti, *recondite* dan *abstruse*.",
+    "notes": [
+     "Tidak orisinal, padahal masalahnya sulit dipahami.",
+     "Bernada menyerang tidak didukung.",
+     "Hanya dipahami segelintir orang.",
+     "Sama dengan *derivative*, dan sama-sama tidak didukung.",
+     "Terkenal tidak menjelaskan kenapa sulit.",
+     "Sulit dimengerti."
+    ]
+   },
+   {
+    "id": "b-v2h-12",
+    "type": "se",
+    "level": 3,
+    "skill": "se",
+    "stem": "The inquiry’s report was meant to [[1]] the ministry, but by listing so carefully everything that officials had not been told, it raised the question of why they had never asked.",
+    "choices": [
+     "exonerate",
+     "overhaul",
+     "embarrass",
+     "absolve",
+     "reorganize",
+     "flatter"
+    ],
+    "key": [
+     0,
+     3
+    ],
+    "why": "Daftar hal yang tidak diberitahukan dimaksudkan untuk membebaskan kementerian dari kesalahan: *exonerate* dan *absolve*. “But” menunjukkan hasilnya berbalik.",
+    "notes": [
+     "Membebaskan dari tuduhan.",
+     "Merombak tidak dilakukan dengan mendaftar apa yang tidak diberitahukan.",
+     "Mempermalukan adalah hasilnya, bukan niatnya.",
+     "Membebaskan dari kesalahan.",
+     "Sama dengan *overhaul*, dan sama-sama tidak didukung.",
+     "Menyanjung tidak sama dengan membebaskan dari kesalahan."
+    ]
+   },
+   {
+    "id": "b-v2h-13",
+    "type": "rc",
+    "level": 3,
+    "skill": "argument",
+    "passage": "b-p9",
+    "stem": "The columnist’s reasoning is most vulnerable to the criticism that it overlooks the possibility that",
+    "choices": [
+     "the city spent more on free buses than it had expected to",
+     "many of the new riders used to walk or cycle",
+     "ridership had already been rising before the fares were removed",
+     "some drivers would take the bus if it ran more often",
+     "car traffic in neighboring cities also stayed the same"
+    ],
+    "key": [
+     1
+    ],
+    "why": "Kolumnis hanya melihat dua kemungkinan: naik mobil atau di rumah. Orang yang dulu berjalan kaki atau bersepeda bisa menambah penumpang bus tanpa mengurangi mobil.",
+    "notes": [
+     "Biaya tidak menyentuh asal penumpangnya.",
+     "Kemungkinan ketiga yang ia lewatkan.",
+     "Ini menjelaskan jumlahnya, bukan siapa penumpangnya.",
+     "Bicara tentang yang belum naik, bukan penumpang baru.",
+     "Kota lain tidak menjelaskan siapa penumpang barunya."
+    ]
+   },
+   {
+    "id": "b-v2h-14",
+    "type": "rc",
+    "level": 3,
+    "skill": "vocab",
+    "passage": "b-p10",
+    "stem": "In the passage, the “restraint” of an employer refers to the employer’s",
+    "choices": [
+     "hiring fewer workers than it otherwise would",
+     "refusal to pay the legal minimum wage",
+     "effort to share its profits with its staff",
+     "decision to raise pay for every worker at once",
+     "reluctance to compete with larger firms"
+    ],
+    "key": [
+     0
+    ],
+    "why": "“This restraint” menunjuk ke kalimat sebelumnya: menahan upah “by leaving some positions unfilled”.",
+    "notes": [
+     "Membiarkan sebagian posisi kosong supaya upah tidak naik.",
+     "Upah minimum justru yang mengakhirinya.",
+     "Tidak dibahas.",
+     "Itu yang ingin dihindari pemberi kerja.",
+     "Pemberi kerja ini justru yang dominan."
+    ]
+   },
+   {
+    "id": "b-v2h-15",
+    "type": "rc",
+    "level": 3,
+    "skill": "inference",
+    "passage": "b-p10",
+    "stem": "The passage suggests that a higher minimum wage would be least likely to increase employment in a town where",
+    "choices": [
+     "one factory employs most of the workforce",
+     "several positions at the main employer have long been vacant",
+     "the two largest employers rarely raise their wages",
+     "workers seldom move away to look for other jobs",
+     "many small firms compete for the same workers"
+    ],
+    "key": [
+     4
+    ],
+    "why": "Pembalikan itu hanya terjadi kalau pemberi kerja cukup besar untuk memengaruhi upah. Di kota dengan banyak perusahaan kecil, prediksi buku teks yang berlaku.",
+    "notes": [
+     "Satu pemberi kerja dominan adalah kasus yang membalik logikanya.",
+     "Posisi kosong adalah tanda kasus itu.",
+     "Dua pemberi kerja besar juga cocok dengan kasus itu.",
+     "Pekerja yang tidak pindah memperkuat posisi pemberi kerja.",
+     "Tidak ada yang cukup besar untuk memengaruhi upah."
+    ]
+   }
+  ],
+  "q1": [
+   {
+    "id": "b-q1-01",
+    "type": "qc",
+    "level": 2,
+    "skill": "arithmetic",
+    "stem": "",
+    "a": "The greatest prime factor of 1,001",
+    "b": "11",
+    "key": [
+     0
+    ],
+    "why": "`1,001 = 7 * 11 * 13`. Faktor prima terbesarnya 13, jadi Quantity A lebih besar. Jebakannya: berhenti di 11 sebelum memfaktorkan `91 = 7 * 13`."
+   },
+   {
+    "id": "b-q1-02",
+    "type": "qc",
+    "level": 3,
+    "skill": "algebra",
+    "stem": "",
+    "given": "`x > 1` and `y > 1`",
+    "a": "`xy`",
+    "b": "`x + y`",
+    "key": [
+     3
+    ],
+    "why": "Kalau `x = y = 2`, keduanya 4. Kalau `x = y = 3`, 9 lawan 6. Kalau `x = y = 1.5`, 2.25 lawan 3. Hasilnya berubah-ubah. Jebakannya: hanya mencoba bilangan bulat."
+   },
+   {
+    "id": "b-q1-03",
+    "type": "qc",
+    "level": 2,
+    "skill": "geometry",
+    "stem": "",
+    "given": "In triangle `ABC`, the measure of angle `A` is 40 degrees and the measure of angle `B` is 70 degrees.",
+    "a": "The length of side `AB`",
+    "b": "The length of side `AC`",
+    "key": [
+     2
+    ],
+    "why": "Sudut `C` juga `180 - 40 - 70 = 70` derajat. Sisi `AB` berhadapan dengan sudut `C` dan sisi `AC` berhadapan dengan sudut `B`. Sudutnya sama, jadi sisinya sama panjang."
+   },
+   {
+    "id": "b-q1-04",
+    "type": "qc",
+    "level": 2,
+    "skill": "data",
+    "stem": "",
+    "given": "A fair coin is flipped 4 times.",
+    "a": "The probability that heads comes up exactly 2 times",
+    "b": "`1/2`",
+    "key": [
+     1
+    ],
+    "why": "Ada `2^4 = 16` hasil, dan 6 di antaranya berisi tepat 2 *heads*. Peluangnya `6/16 = 3/8`, kurang dari `1/2`. Jebakannya: mengira hasil yang paling mungkin pasti berpeluang setengah."
+   },
+   {
+    "id": "b-q1-05",
+    "type": "ma",
+    "level": 3,
+    "skill": "arithmetic",
+    "stem": "The positive integer `n` is both the square of an integer and the cube of an integer. Which of the following could be the value of `n`?",
+    "choices": [
+     "27",
+     "64",
+     "81",
+     "512",
+     "729",
+     "1,000"
+    ],
+    "key": [
+     1,
+     4
+    ],
+    "why": "Supaya sekaligus kuadrat dan pangkat tiga, setiap pangkat pada faktorisasi primanya harus kelipatan 6. `64 = 2^6` dan `729 = 3^6` memenuhi.",
+    "notes": [
+     "`3^3`: pangkat tiga, bukan kuadrat.",
+     "`8^2 = 4^3`.",
+     "`9^2`: kuadrat, bukan pangkat tiga.",
+     "`8^3 = 2^9`: 9 ganjil, jadi bukan kuadrat.",
+     "`27^2 = 9^3`.",
+     "`10^3`: pangkat tiga, bukan kuadrat."
+    ]
+   },
+   {
+    "id": "b-q1-06",
+    "type": "mc",
+    "level": 2,
+    "skill": "data",
+    "figure": "b-f1",
+    "stem": "In 2024, how many more million liters of water did households use for showers than for leaks?",
+    "choices": [
+     "50",
+     "75",
+     "100",
+     "125",
+     "150"
+    ],
+    "key": [
+     2
+    ],
+    "why": "Selisih bagiannya `30% - 10% = 20%`. Dari total 500, `20%` adalah 100.",
+    "notes": [
+     "Ini pemakaian untuk kebocoran saja.",
+     "Ini selisih *showers* dan *faucets*.",
+     "`20%` dari 500.",
+     "Ini pemakaian untuk toilet.",
+     "Ini pemakaian untuk *showers*, belum dikurangi kebocoran."
+    ]
+   },
+   {
+    "id": "b-q1-07",
+    "type": "mc",
+    "level": 3,
+    "skill": "data",
+    "figure": "b-f1",
+    "stem": "If leaks had been reduced by half in 2024 and all other uses had stayed the same, leaks would have accounted for approximately what percent of total household water use?",
+    "choices": [
+     "4.5%",
+     "5.0%",
+     "5.3%",
+     "5.6%",
+     "10.0%"
+    ],
+    "key": [
+     2
+    ],
+    "why": "Kebocoran turun dari 50 menjadi 25, dan total ikut turun dari 500 menjadi 475. `25/475` kira-kira `5.3%`.",
+    "notes": [
+     "Terlalu kecil: `25/475` lebih dari `1/20`.",
+     "`25/500`: lupa bahwa totalnya ikut turun.",
+     "25 dari 475.",
+     "`25/450`: totalnya dikurangi 50, padahal yang hilang hanya 25.",
+     "Ini bagian kebocoran sebelum dikurangi."
+    ]
+   },
+   {
+    "id": "b-q1-08",
+    "type": "ma",
+    "level": 2,
+    "skill": "data",
+    "figure": "b-f1",
+    "stem": "In which of the following years was total household water use more than 5 percent greater than it had been the year before?",
+    "choices": [
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "key": [
+     1,
+     2
+    ],
+    "why": "Bagi kenaikannya dengan angka tahun sebelumnya: `20/400 = 5%`, `30/420` sekitar `7.1%`, `30/450` sekitar `6.7%`, dan `20/480` sekitar `4.2%`. Yang lebih dari `5%` hanya 2022 dan 2023.",
+    "notes": [
+     "Tepat `5%`, bukan lebih.",
+     "30 dari 420.",
+     "30 dari 450.",
+     "20 dari 480, kurang dari `5%`."
+    ]
+   },
+   {
+    "id": "b-q1-09",
+    "type": "mc",
+    "level": 2,
+    "skill": "algebra",
+    "stem": "If `x + y = 7` and `x^2 - y^2 = 21`, what is the value of `x`?",
+    "choices": [
+     "2",
+     "3",
+     "4",
+     "5",
+     "10"
+    ],
+    "key": [
+     3
+    ],
+    "why": "`x^2 - y^2 = (x + y)(x - y)`, jadi `x - y = 21/7 = 3`. Jumlahkan dengan `x + y = 7`: `2x = 10`, dan `x = 5`.",
+    "notes": [
+     "Ini nilai `y`.",
+     "Ini nilai `x - y`.",
+     "Kalau `x = 4`, `y = 3`, dan `16 - 9` bukan 21.",
+     "`25 - 4 = 21`.",
+     "Ini `2x`, belum dibagi 2."
+    ]
+   },
+   {
+    "id": "b-q1-10",
+    "type": "mc",
+    "level": 2,
+    "skill": "arithmetic",
+    "stem": "A car leaves a town at a constant speed of 60 kilometers per hour. A second car leaves the same town 30 minutes later and follows the same road at a constant speed of 80 kilometers per hour. How many hours after the second car leaves does it overtake the first car?",
+    "choices": [
+     "1",
+     "1.5",
+     "2",
+     "2.5",
+     "3"
+    ],
+    "key": [
+     1
+    ],
+    "why": "Dalam 30 menit mobil pertama sudah 30 km di depan. Mobil kedua mengejar 20 km setiap jam, jadi perlu `30/20 = 1.5` jam.",
+    "notes": [
+     "Setelah 1 jam mobil kedua di 80 km, mobil pertama di 90 km.",
+     "Keduanya di 120 km.",
+     "Ini waktu dihitung dari berangkatnya mobil pertama.",
+     "Mobil kedua sudah lewat.",
+     "Mobil kedua sudah lewat."
+    ]
+   },
+   {
+    "id": "b-q1-11",
+    "type": "mc",
+    "level": 3,
+    "skill": "geometry",
+    "stem": "The inside of a closed rectangular box measures 3 feet by 4 feet by 12 feet. What is the length, in feet, of the longest straight, thin rod that fits inside the box?",
+    "choices": [
+     "12",
+     "12.5",
+     "13",
+     "15",
+     "19"
+    ],
+    "key": [
+     2
+    ],
+    "why": "Batang terpanjang mengikuti diagonal ruang: `sqrt(3^2 + 4^2 + 12^2) = sqrt(169) = 13`.",
+    "notes": [
+     "Hanya rusuk terpanjang, belum miring.",
+     "Lebih pendek dari diagonal ruang.",
+     "`sqrt(9 + 16 + 144)`.",
+     "`3 + 12`: melewati rusuk, bukan garis lurus.",
+     "`3 + 4 + 12`: jumlah rusuk."
+    ]
+   },
+   {
+    "id": "b-q1-12",
+    "type": "ne",
+    "level": 3,
+    "skill": "data",
+    "stem": "A committee of 3 people is to be chosen from 5 women and 4 men. How many different committees include at least one woman and at least one man?",
+    "answer": {
+     "value": 70
+    },
+    "why": "Semua panitia: 9 orang dipilih 3, yaitu 84. Kurangi yang semuanya perempuan (5 dipilih 3, yaitu 10) dan yang semuanya laki-laki (4 dipilih 3, yaitu 4). `84 - 10 - 4 = 70`."
+   }
+  ],
+  "q2m": [
+   {
+    "id": "b-q2m-01",
+    "type": "qc",
+    "level": 2,
+    "skill": "arithmetic",
+    "stem": "",
+    "a": "`3/7`",
+    "b": "`4/9`",
+    "key": [
+     1
+    ],
+    "why": "Samakan penyebutnya: `27/63` lawan `28/63`. Quantity B sedikit lebih besar."
+   },
+   {
+    "id": "b-q2m-02",
+    "type": "qc",
+    "level": 2,
+    "skill": "algebra",
+    "stem": "",
+    "given": "`x < 0`",
+    "a": "`x^2 - x`",
+    "b": "0",
+    "key": [
+     0
+    ],
+    "why": "`x^2` positif, dan `-x` juga positif karena `x` negatif. Jumlah dua bilangan positif selalu lebih dari 0."
+   },
+   {
+    "id": "b-q2m-03",
+    "type": "qc",
+    "level": 2,
+    "skill": "geometry",
+    "stem": "",
+    "given": "The degree measures of the three angles of a triangle are in the ratio 2 to 3 to 4.",
+    "a": "The degree measure of the greatest angle",
+    "b": "80",
+    "key": [
+     2
+    ],
+    "why": "Jumlahnya 9 bagian untuk 180 derajat, jadi satu bagian 20 derajat. Sudut terbesar `4 * 20 = 80`. Keduanya sama."
+   },
+   {
+    "id": "b-q2m-04",
+    "type": "qc",
+    "level": 2,
+    "skill": "data",
+    "stem": "",
+    "given": "A list consists of the numbers 3, 7, 7, 9, and 14.",
+    "a": "The median of the list",
+    "b": "The average (arithmetic mean) of the list",
+    "key": [
+     1
+    ],
+    "why": "Median adalah angka di tengah: 7. Rata-ratanya `40/5 = 8`. Quantity B lebih besar."
+   },
+   {
+    "id": "b-q2m-05",
+    "type": "qc",
+    "level": 2,
+    "skill": "arithmetic",
+    "stem": "",
+    "given": "`n` is a positive integer.",
+    "a": "The remainder when `n` is divided by 5",
+    "b": "The remainder when `n` is divided by 7",
+    "key": [
+     3
+    ],
+    "why": "Untuk `n = 1`, sisanya 1 dan 1. Untuk `n = 5`, sisanya 0 dan 5. Untuk `n = 8`, sisanya 3 dan 1. Hubungannya berubah-ubah."
+   },
+   {
+    "id": "b-q2m-06",
+    "type": "mc",
+    "level": 2,
+    "skill": "arithmetic",
+    "stem": "A train travels 180 kilometers in 2.5 hours. At the same rate, how many kilometers does it travel in 4 hours?",
+    "choices": [
+     "270",
+     "288",
+     "300",
+     "320",
+     "450"
+    ],
+    "key": [
+     1
+    ],
+    "why": "Kecepatannya `180/2.5 = 72` km per jam. Dalam 4 jam: `72 * 4 = 288`.",
+    "notes": [
+     "Hanya menambah setengah dari 180.",
+     "`72 * 4`.",
+     "Memakai 75 km per jam.",
+     "Memakai 80 km per jam.",
+     "`180 * 2.5`: seharusnya dibagi."
+    ]
+   },
+   {
+    "id": "b-q2m-07",
+    "type": "mc",
+    "level": 2,
+    "skill": "algebra",
+    "stem": "If `f(x) = 3x^2 - 2x`, what is the value of `f(-2)`?",
+    "choices": [
+     "`-16`",
+     "`-8`",
+     "8",
+     "16",
+     "40"
+    ],
+    "key": [
+     3
+    ],
+    "why": "`3 * (-2)^2 = 12` dan `-2 * (-2) = 4`. Jumlahnya 16.",
+    "notes": [
+     "Kedua sukunya salah tanda.",
+     "`-12 + 4`: `(-2)^2` positif, bukan negatif.",
+     "`12 - 4`: `-2 * (-2)` positif.",
+     "`12 + 4`.",
+     "`(3 * -2)^2 + 4`: angka 3 ikut dikuadratkan."
+    ]
+   },
+   {
+    "id": "b-q2m-08",
+    "type": "mc",
+    "level": 2,
+    "skill": "geometry",
+    "stem": "The perimeter of a rectangle is 34, and its length is 5 more than its width. What is the area of the rectangle?",
+    "choices": [
+     "55",
+     "60",
+     "66",
+     "72",
+     "78"
+    ],
+    "key": [
+     2
+    ],
+    "why": "Panjang ditambah lebar adalah 17. Dengan selisih 5, lebarnya 6 dan panjangnya 11, jadi luasnya 66.",
+    "notes": [
+     "`5 * 11`: kelilingnya 32.",
+     "`5 * 12`: kelilingnya 34, tetapi selisihnya 7.",
+     "`6 * 11`.",
+     "`8 * 9`: kelilingnya 34, tetapi selisihnya 1.",
+     "`6 * 13`: kelilingnya 38."
+    ]
+   },
+   {
+    "id": "b-q2m-09",
+    "type": "mc",
+    "level": 2,
+    "skill": "data",
+    "stem": "A drawer contains 5 black socks, 3 white socks, and 4 gray socks. If one sock is selected at random, what is the probability that it is not black?",
+    "choices": [
+     "`1/4`",
+     "`1/3`",
+     "`5/12`",
+     "`7/12`",
+     "`3/4`"
+    ],
+    "key": [
+     3
+    ],
+    "why": "Ada 12 kaus kaki, dan `3 + 4 = 7` di antaranya tidak hitam.",
+    "notes": [
+     "Ini peluang putih.",
+     "Ini peluang abu-abu.",
+     "Ini peluang hitam.",
+     "7 dari 12.",
+     "Ini peluang tidak putih."
+    ]
+   },
+   {
+    "id": "b-q2m-10",
+    "type": "mc",
+    "level": 2,
+    "skill": "arithmetic",
+    "stem": "The least common multiple of 12 and 18 is how much greater than their greatest common divisor?",
+    "choices": [
+     "6",
+     "18",
+     "30",
+     "36",
+     "210"
+    ],
+    "key": [
+     2
+    ],
+    "why": "Kelipatan persekutuan terkecilnya 36 dan pembagi persekutuan terbesarnya 6. Selisihnya 30.",
+    "notes": [
+     "Ini pembagi persekutuan terbesarnya.",
+     "Ini salah satu angkanya.",
+     "`36 - 6`.",
+     "Ini kelipatan persekutuan terkecilnya.",
+     "`216 - 6`: memakai `12 * 18`, bukan kelipatan terkecil."
+    ]
+   },
+   {
+    "id": "b-q2m-11",
+    "type": "ma",
+    "level": 2,
+    "skill": "arithmetic",
+    "stem": "Which of the following are equal to `6^4`?",
+    "choices": [
+     "`36^2`",
+     "`6^2 + 6^2`",
+     "`2^4 * 3^4`",
+     "`12^4 / 2`",
+     "`12^2 * 3^2`",
+     "`3 * 2^8`"
+    ],
+    "key": [
+     0,
+     2,
+     4
+    ],
+    "why": "`6^4 = 1,296`. `36^2 = (6^2)^2`, `2^4 * 3^4 = (2 * 3)^4`, dan `12^2 * 3^2 = 36^2` semuanya bernilai sama.",
+    "notes": [
+     "`(6^2)^2`.",
+     "72: pangkat tidak bisa dijumlahkan begitu.",
+     "`(2 * 3)^4`.",
+     "`20,736/2 = 10,368`.",
+     "`(12 * 3)^2 = 36^2`.",
+     "768."
+    ]
+   },
+   {
+    "id": "b-q2m-12",
+    "type": "mc",
+    "level": 2,
+    "skill": "algebra",
+    "stem": "The sum of three consecutive odd integers is 87. What is the least of the three integers?",
+    "choices": [
+     "27",
+     "28",
+     "29",
+     "31",
+     "33"
+    ],
+    "key": [
+     0
+    ],
+    "why": "Yang di tengah adalah rata-ratanya, `87/3 = 29`. Bilangan ganjil sebelumnya 27.",
+    "notes": [
+     "`27 + 29 + 31 = 87`.",
+     "Genap, jadi tidak mungkin.",
+     "Ini yang di tengah.",
+     "Ini yang terbesar.",
+     "Terlalu besar untuk ketiganya."
+    ]
+   },
+   {
+    "id": "b-q2m-13",
+    "type": "mc",
+    "level": 2,
+    "skill": "geometry",
+    "stem": "In the `xy`-plane, a line with slope `-2/3` passes through the point `(3, 5)`. What is the `y`-intercept of the line?",
+    "choices": [
+     "`5/3`",
+     "3",
+     "`11/3`",
+     "5",
+     "7"
+    ],
+    "key": [
+     4
+    ],
+    "why": "Dari `x = 3` ke `x = 0`, `x` turun 3, jadi `y` naik `3 * 2/3 = 2`. Titik potongnya `5 + 2 = 7`.",
+    "notes": [
+     "`5/3` adalah kemiringan garis dari titik asal ke `(3, 5)`.",
+     "`5 - 2`: tanda kemiringannya terbalik.",
+     "`3 + 2/3`: mencampur koordinat dengan kemiringan.",
+     "Ini nilai `y` di `x = 3`, bukan di `x = 0`.",
+     "`5 + 2`."
+    ]
+   },
+   {
+    "id": "b-q2m-14",
+    "type": "ne",
+    "level": 2,
+    "skill": "data",
+    "stem": "The average (arithmetic mean) of 5 numbers is 14. The average of 3 of the numbers is 10. What is the average of the other 2 numbers?",
+    "answer": {
+     "value": 20
+    },
+    "why": "Jumlah kelimanya `5 * 14 = 70`, dan jumlah tiga angka itu 30. Sisanya 40 untuk 2 angka, jadi rata-ratanya 20."
+   },
+   {
+    "id": "b-q2m-15",
+    "type": "ma",
+    "level": 2,
+    "skill": "algebra",
+    "stem": "Which of the following integers satisfy the inequality `|x - 3| <= 4`?",
+    "choices": [
+     "`-4`",
+     "`-1`",
+     "0",
+     "7",
+     "8"
+    ],
+    "key": [
+     1,
+     2,
+     3
+    ],
+    "why": "Jaraknya dari 3 paling jauh 4, jadi `x` dari `-1` sampai 7, termasuk kedua ujungnya.",
+    "notes": [
+     "Jaraknya dari 3 adalah 7.",
+     "Jaraknya tepat 4.",
+     "Jaraknya 3.",
+     "Jaraknya tepat 4.",
+     "Jaraknya 5."
+    ]
+   }
+  ],
+  "q2h": [
+   {
+    "id": "b-q2h-01",
+    "type": "qc",
+    "level": 3,
+    "skill": "arithmetic",
+    "stem": "",
+    "a": "The units digit of `7^50`",
+    "b": "7",
+    "key": [
+     0
+    ],
+    "why": "Angka satuan pangkat 7 berulang setiap empat: 7, 9, 3, 1. Karena 50 bersisa 2 jika dibagi 4, angka satuannya 9. Quantity A lebih besar."
+   },
+   {
+    "id": "b-q2h-02",
+    "type": "qc",
+    "level": 3,
+    "skill": "algebra",
+    "stem": "",
+    "given": "`x^2 + y^2 = 8` and `xy = 4`",
+    "a": "`x`",
+    "b": "`y`",
+    "key": [
+     2
+    ],
+    "why": "`(x - y)^2 = x^2 + y^2 - 2xy = 8 - 8 = 0`, jadi `x = y`. Keduanya sama, meskipun nilainya bisa 2 atau `-2`."
+   },
+   {
+    "id": "b-q2h-03",
+    "type": "qc",
+    "level": 3,
+    "skill": "geometry",
+    "stem": "",
+    "given": "Circle `C` is inscribed in square `S`, and square `T` is inscribed in circle `C`.",
+    "a": "The area of `T` divided by the area of `S`",
+    "b": "`3/5`",
+    "key": [
+     1
+    ],
+    "why": "Misalkan jari-jarinya 1. Sisi `S` adalah 2, luasnya 4. Diagonal `T` adalah 2, luasnya `2^2/2 = 2`. Perbandingannya `1/2`, kurang dari `3/5`."
+   },
+   {
+    "id": "b-q2h-04",
+    "type": "qc",
+    "level": 3,
+    "skill": "data",
+    "stem": "",
+    "given": "The weights of the apples in a large shipment are normally distributed with a mean of 160 grams and a standard deviation of 10 grams. One apple is selected at random.",
+    "a": "The probability that the apple weighs between 150 and 160 grams",
+    "b": "The probability that the apple weighs between 165 and 175 grams",
+    "key": [
+     0
+    ],
+    "why": "Kedua rentang sama lebar, 10 gram. Rentang pertama menempel pada rata-rata, tempat kurvanya paling tinggi, sedangkan rentang kedua lebih jauh. Jadi peluang pertama lebih besar (sekitar `34%` lawan `24%`)."
+   },
+   {
+    "id": "b-q2h-05",
+    "type": "qc",
+    "level": 3,
+    "skill": "arithmetic",
+    "stem": "",
+    "given": "`m` and `n` are different positive integers, and their greatest common divisor is 6.",
+    "a": "The least common multiple of `m` and `n`",
+    "b": "36",
+    "key": [
+     3
+    ],
+    "why": "Untuk 6 dan 12, kelipatan persekutuan terkecilnya 12. Untuk 12 dan 18, tepat 36. Untuk 18 dan 24, 72. Hubungannya tidak bisa ditentukan."
+   },
+   {
+    "id": "b-q2h-06",
+    "type": "mc",
+    "level": 3,
+    "skill": "arithmetic",
+    "stem": "What is the sum of the digits of the integer equal to `10^25 - 7`?",
+    "choices": [
+     "216",
+     "219",
+     "222",
+     "225",
+     "228"
+    ],
+    "key": [
+     1
+    ],
+    "why": "`10^25 - 1` terdiri dari 25 angka 9. Kurangi 6 lagi, dan angka terakhirnya menjadi 3. Jumlahnya `24 * 9 + 3 = 219`.",
+    "notes": [
+     "`24 * 9`: angka terakhirnya belum dihitung.",
+     "24 angka 9 dan satu angka 3.",
+     "`25 * 9 - 3`: mengurangi 3, padahal angka terakhir turun 6.",
+     "Ini jumlah angka pada `10^25 - 1`.",
+     "`25 * 9 + 3`: angka 9-nya hanya 24."
+    ]
+   },
+   {
+    "id": "b-q2h-07",
+    "type": "mc",
+    "level": 3,
+    "skill": "algebra",
+    "stem": "The first term of a sequence is 2, and each term after the first is equal to `1/(1 - t)`, where `t` is the term before it. What is the 50th term of the sequence?",
+    "choices": [
+     "`-2`",
+     "`-1`",
+     "`1/2`",
+     "1",
+     "2"
+    ],
+    "key": [
+     1
+    ],
+    "why": "Hitung beberapa suku: 2, `-1`, `1/2`, 2, dan seterusnya. Polanya berulang setiap tiga suku. Karena 50 bersisa 2 jika dibagi 3, suku ke-50 sama dengan suku ke-2, yaitu `-1`.",
+    "notes": [
+     "Tidak pernah muncul dalam barisan ini.",
+     "Sama dengan suku ke-2.",
+     "Ini suku ke-3 dan ke-51.",
+     "Tidak pernah muncul dalam barisan ini.",
+     "Ini suku ke-1 dan ke-49."
+    ]
+   },
+   {
+    "id": "b-q2h-08",
+    "type": "mc",
+    "level": 3,
+    "skill": "geometry",
+    "stem": "A cube with edges of length 6 is inscribed in a sphere, so that all 8 vertices of the cube lie on the sphere. What is the surface area of the sphere? (The surface area of a sphere with radius `r` is `4 pi r^2`.)",
+    "choices": [
+     "`36 pi`",
+     "`72 pi`",
+     "`108 pi`",
+     "`216 pi`",
+     "`432 pi`"
+    ],
+    "key": [
+     2
+    ],
+    "why": "Garis tengah bola sama dengan diagonal ruang kubus, `6 sqrt(3)`, jadi `r = 3 sqrt(3)` dan `r^2 = 27`. Luasnya `4 pi * 27 = 108 pi`.",
+    "notes": [
+     "Memakai `r = 3`: itu bola di dalam kubus.",
+     "Memakai setengah diagonal sisi, `3 sqrt(2)`.",
+     "`4 pi * 27`.",
+     "216 adalah volume kubusnya.",
+     "Memakai `6 sqrt(3)` sebagai jari-jari, padahal itu garis tengah."
+    ]
+   },
+   {
+    "id": "b-q2h-09",
+    "type": "mc",
+    "level": 3,
+    "skill": "data",
+    "stem": "Five friends, including Ana and Ben, stand in a row for a photograph. In how many different orders can they stand if there must be at least one person between Ana and Ben?",
+    "choices": [
+     "24",
+     "48",
+     "60",
+     "72",
+     "96"
+    ],
+    "key": [
+     3
+    ],
+    "why": "Semua urutan ada `5! = 120`. Kalau Ana dan Ben berdampingan, anggap mereka satu orang: `4! * 2 = 48`. Sisanya `120 - 48 = 72`.",
+    "notes": [
+     "`4!`: menghitung mereka sebagai satu orang, tanpa ditukar.",
+     "Ini jumlah urutan yang justru dilarang.",
+     "Setengah dari 120, tanpa alasan yang berlaku di sini.",
+     "`120 - 48`.",
+     "`120 - 24`: lupa bahwa Ana dan Ben bisa bertukar tempat."
+    ]
+   },
+   {
+    "id": "b-q2h-10",
+    "type": "mc",
+    "level": 3,
+    "skill": "algebra",
+    "stem": "For how many integers `n` is `(n + 15)/(n - 3)` an integer?",
+    "choices": [
+     "4",
+     "6",
+     "8",
+     "10",
+     "12"
+    ],
+    "key": [
+     4
+    ],
+    "why": "Tulis sebagai `1 + 18/(n - 3)`. Jadi `n - 3` harus pembagi 18, positif atau negatif: 1, 2, 3, 6, 9, 18 dan lawannya. Ada 12.",
+    "notes": [
+     "Baru menghitung `1`, `-1`, `18`, dan `-18`.",
+     "Baru menghitung pembagi yang positif.",
+     "Ada empat pembagi yang terlewat.",
+     "Ada dua pembagi yang terlewat.",
+     "Enam pembagi positif dan enam negatif."
+    ]
+   },
+   {
+    "id": "b-q2h-11",
+    "type": "ma",
+    "level": 3,
+    "skill": "algebra",
+    "stem": "If `x < y < 0`, which of the following must be true?",
+    "choices": [
+     "`x^2 > y^2`",
+     "`x + y > x`",
+     "`1/x > 1/y`",
+     "`x - y > 0`",
+     "`x^3 > y^3`",
+     "`x/y > 1`"
+    ],
+    "key": [
+     0,
+     2,
+     5
+    ],
+    "why": "Coba `x = -3` dan `y = -2`, lalu periksa alasannya: `x` lebih jauh dari 0. Kuadratnya lebih besar, kebalikannya lebih dekat ke 0 (jadi lebih besar), dan `x/y` lebih dari 1.",
+    "notes": [
+     "`x` lebih jauh dari 0, jadi kuadratnya lebih besar.",
+     "Menambah bilangan negatif membuatnya lebih kecil.",
+     "`-1/3 > -1/2`.",
+     "`x` lebih kecil dari `y`, jadi selisihnya negatif.",
+     "Pangkat tiga menjaga urutan: `-27 < -8`.",
+     "Keduanya negatif dan `x` lebih jauh dari 0."
+    ]
+   },
+   {
+    "id": "b-q2h-12",
+    "type": "mc",
+    "level": 3,
+    "skill": "geometry",
+    "stem": "In the `xy`-plane, a circle has its center at `(2, -1)` and passes through the point `(5, 3)`. Which of the following points also lies on the circle?",
+    "choices": [
+     "`(-2, 2)`",
+     "`(-1, 4)`",
+     "`(2, 5)`",
+     "`(6, 3)`",
+     "`(7, 0)`"
+    ],
+    "key": [
+     0
+    ],
+    "why": "Kuadrat jari-jarinya `3^2 + 4^2 = 25`. Titik `(-2, 2)` berjarak `(-4)^2 + 3^2 = 25` dari pusat, jadi ada di lingkaran.",
+    "notes": [
+     "`16 + 9 = 25`.",
+     "`9 + 25 = 34`.",
+     "`0 + 36 = 36`.",
+     "`16 + 16 = 32`.",
+     "`25 + 1 = 26`."
+    ]
+   },
+   {
+    "id": "b-q2h-13",
+    "type": "mc",
+    "level": 3,
+    "skill": "data",
+    "stem": "In a certain club, the average (arithmetic mean) age of the members who are younger than 30 is 24, and the average age of the other members is 45. If the average age of all the members is 36, what fraction of the members are 30 or older?",
+    "choices": [
+     "`1/3`",
+     "`3/7`",
+     "`1/2`",
+     "`4/7`",
+     "`2/3`"
+    ],
+    "key": [
+     3
+    ],
+    "why": "Rata-rata gabungan 36 berjarak 12 dari 24 dan 9 dari 45. Bagian kelompok yang lebih tua adalah `12/(12 + 9) = 12/21 = 4/7`.",
+    "notes": [
+     "Rata-ratanya akan menjadi 31.",
+     "Ini bagian anggota yang lebih muda dari 30.",
+     "Rata-ratanya akan menjadi 34.5.",
+     "`24 * 3/7 + 45 * 4/7 = 36`.",
+     "Rata-ratanya akan menjadi 38."
+    ]
+   },
+   {
+    "id": "b-q2h-14",
+    "type": "ne",
+    "level": 3,
+    "skill": "arithmetic",
+    "stem": "How many positive integers less than 1,000 are multiples of neither 4 nor 6?",
+    "answer": {
+     "value": 667
+    },
+    "why": "Dari 999 bilangan, 249 kelipatan 4 dan 166 kelipatan 6. Kelipatan 12 ikut di keduanya, yaitu 83. Yang terhitung `249 + 166 - 83 = 332`, jadi sisanya `999 - 332 = 667`."
+   },
+   {
+    "id": "b-q2h-15",
+    "type": "ma",
+    "level": 3,
+    "skill": "data",
+    "stem": "A list consists of the numbers 4, 9, 11, 15, and `n`, where `n` is a positive integer. If the median of the list is equal to the average (arithmetic mean) of the list, which of the following could be the value of `n`?",
+    "choices": [
+     "1",
+     "6",
+     "10",
+     "11",
+     "16",
+     "21"
+    ],
+    "key": [
+     1,
+     4
+    ],
+    "why": "Rata-ratanya `(39 + n)/5`. Kalau `n` paling besar 9, mediannya 9, jadi `n = 45 - 39 = 6`. Kalau `n` paling kecil 11, mediannya 11, jadi `n = 55 - 39 = 16`. Untuk `n = 10`, mediannya 10 tetapi rata-ratanya 9.8.",
+    "notes": [
+     "Median 9, rata-rata 8.",
+     "Median 9, rata-rata 9.",
+     "Median 10, rata-rata 9.8.",
+     "Median 11, rata-rata 10.",
+     "Median 11, rata-rata 11.",
+     "Median 11, rata-rata 12."
+    ]
+   }
+  ]
+ }
+}

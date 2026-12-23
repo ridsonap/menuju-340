@@ -36,6 +36,9 @@ function numeric(choice) {
   const js = choice.replace(/[`$%,]/g, '').replace(/(\d|\))\s*(?=pi|sqrt|\()/g, '$1*').replace(/sqrt/g, 'Math.sqrt').replace(/pi/g, 'Math.PI').replace(/\^/g, '**');
   return Function(`return (${js})`)();
 }
+/** Share of a normal distribution between two z values, by adding up thin slices. */
+const normal = (from, to) => sum(range(0, 9999).map(i => { const z = from + (i + 0.5) * (to - from) / 10000; return Math.exp(-z * z / 2); })) * (to - from) / 10000 / Math.sqrt(2 * Math.PI);
+const slices = (q, bank) => Object.fromEntries(bank.figures[q.figure].panels.find(p => p.slices).slices.map(s => [s.name, s.value / 100]));
 const table = (q, bank) => Object.fromEntries((bank.figures[q.figure].panels ?? [bank.figures[q.figure]]).flatMap(f => (f.series ?? []).map(s => [s.name, s.values])));
 
 /* ---- answers, by question id ----
@@ -86,6 +89,54 @@ const ANSWERS = {
   'a-q2m-13': () => 2 ** 2 * 0.5 * 100,
   'a-q2m-14': () => range(0, 15).find(both => 18 + 15 - both + 4 === 30),
   'a-q2m-15': () => ({ every: x => x * x - x - 12 === 0 }),
+
+  'b-q1-01': () => compare([[Math.max(...divisors(1001).filter(isPrime)), 11]]),
+  'b-q1-02': () => { const some = [1.01, 1.5, 2, 3, 40]; return compare(some.flatMap(x => some.map(y => [x * y, x + y]))); },
+  'b-q1-03': () => { const s = deg => Math.sin(deg * Math.PI / 180); return compare([1, 5].map(k => [k * s(180 - 40 - 70), k * s(70)])); },
+  'b-q1-04': () => compare([[range(0, 15).filter(n => n.toString(2).replace(/0/g, '').length === 2).length / 16, 1 / 2]]),
+  'b-q1-05': () => ({ every: n => range(1, 100).some(i => i * i === n) && range(1, 100).some(i => i ** 3 === n) }),
+  'b-q1-06': (q, b) => (slices(q, b).Showers - slices(q, b).Leaks) * table(q, b).Total[4],
+  'b-q1-07': (q, b) => { const all = table(q, b).Total[4], leaks = all * slices(q, b).Leaks / 2; return { closest: leaks / (all - leaks) * 100 }; },
+  'b-q1-08': (q, b) => { const { Total } = table(q, b); return { every: year => Total[year - 2020] / Total[year - 2021] > 1.05 + 1e-12 }; },
+  'b-q1-09': () => range(-50, 50).find(x => x * x - (7 - x) ** 2 === 21),
+  'b-q1-10': () => range(1, 1000).map(i => i / 100).find(h => near(80 * h, 60 * (h + 0.5))),
+  'b-q1-11': () => Math.hypot(3, 4, 12),
+  'b-q1-12': () => subsets([...'WWWWWMMMM'], 3).filter(c => new Set(c).size === 2).length,
+
+  'b-q2m-01': () => compare([[3 / 7, 4 / 9]]),
+  'b-q2m-02': () => compare([-0.01, -0.5, -1, -7, -100].map(x => [x * x - x, 0])),
+  'b-q2m-03': () => compare(range(1, 179).filter(a => near(a + 1.5 * a + 2 * a, 180)).map(a => [2 * a, 80])),
+  'b-q2m-04': () => compare([[[3, 7, 7, 9, 14][2], mean([3, 7, 7, 9, 14])]]),
+  'b-q2m-05': () => compare(range(1, 70).map(n => [n % 5, n % 7])),
+  'b-q2m-06': () => 180 / 2.5 * 4,
+  'b-q2m-07': () => (x => 3 * x * x - 2 * x)(-2),
+  'b-q2m-08': () => { const w = range(1, 34).find(x => 2 * (x + x + 5) === 34); return w * (w + 5); },
+  'b-q2m-09': () => 1 - 5 / (5 + 3 + 4),
+  'b-q2m-10': () => range(1, 216).find(n => n % 12 === 0 && n % 18 === 0) - gcd(12, 18),
+  'b-q2m-11': () => ({ every: v => v === 6 ** 4 }),
+  'b-q2m-12': () => range(1, 87).find(n => n % 2 === 1 && n + n + 2 + n + 4 === 87),
+  'b-q2m-13': () => 5 + (0 - 3) * (-2 / 3),
+  'b-q2m-14': () => (5 * 14 - 3 * 10) / 2,
+  'b-q2m-15': () => ({ every: x => Math.abs(x - 3) <= 4 }),
+
+  'b-q2h-01': () => compare([[Number(7n ** 50n % 10n), 7]]),
+  'b-q2h-02': () => compare(range(-300, 300).filter(Boolean).map(i => i / 100).filter(x => near(x * x + (4 / x) ** 2, 8)).map(x => [x, 4 / x])),
+  'b-q2h-03': () => compare([1, 4].map(r => [(r * Math.SQRT2) ** 2 / (2 * r) ** 2, 3 / 5])),
+  'b-q2h-04': () => compare([[normal(-1, 0), normal(0.5, 1.5)]]),
+  'b-q2h-05': () => compare(range(1, 60).flatMap(m => range(1, 60).filter(n => n !== m && gcd(m, n) === 6).map(n => [m * n / 6, 36]))),
+  'b-q2h-06': () => sum([...String(10n ** 25n - 7n)].map(Number)),
+  'b-q2h-07': () => range(2, 50).reduce(t => 1 / (1 - t), 2),
+  'b-q2h-08': () => 4 * Math.PI * (Math.hypot(6, 6, 6) / 2) ** 2,
+  'b-q2h-09': () => { const orders = list => (list.length ? list.flatMap((x, i) => orders(list.toSpliced(i, 1)).map(rest => x + rest)) : ['']); return orders([...'ABcde']).filter(o => Math.abs(o.indexOf('A') - o.indexOf('B')) > 1).length; },
+  'b-q2h-10': () => range(-1000, 1000).filter(n => n !== 3 && Number.isInteger((n + 15) / (n - 3))).length,
+  'b-q2h-11': () => ({ index: c => {
+    const js = Function('x', 'y', `return ${c.replace(/`/g, '').replace(/xy/g, 'x*y').replace(/\^/g, '**').replace(/\b([xy])\*\*/g, '($1)**')}`);
+    return [[-3, -2], [-0.5, -0.2], [-2, -0.5], [-90, -1]].every(([x, y]) => js(x, y));
+  } }),
+  'b-q2h-12': () => ({ index: c => { const [x, y] = c.match(/-?\d+/g).map(Number); return (x - 2) ** 2 + (y + 1) ** 2 === (5 - 2) ** 2 + (3 + 1) ** 2; } }),
+  'b-q2h-13': () => { for (const total of range(2, 100)) for (const old of range(1, total - 1)) if (near((24 * (total - old) + 45 * old) / total, 36)) return old / total; },
+  'b-q2h-14': () => range(1, 999).filter(n => n % 4 && n % 6).length,
+  'b-q2h-15': () => ({ every: n => { const list = [4, 9, 11, 15, n].sort((a, b) => a - b); return near(list[2], mean(list)); } }),
 };
 
 /** The response a perfect test taker would give, from the recomputed value. */
@@ -105,7 +156,7 @@ function respond(q, found) {
   return pick(v => Math.abs(v - found.closest) === best);
 }
 
-const banks = [read('pack-a')].map(p => ({ ...p, questions: Object.values(p.sections).flat() }));
+const banks = [read('pack-a'), read('pack-b')].map(p => ({ ...p, questions: Object.values(p.sections).flat() }));
 
 test('the key of every quantitative question agrees with a second calculation', () => {
   const wrong = [];

@@ -5,7 +5,7 @@ import { SECTIONS } from '../js/lib/score.js';
 import { checkOrder, checkQuestion, lopsided } from './bank-rules.mjs';
 
 const read = name => JSON.parse(readFileSync(new URL(`../bank/${name}.json`, import.meta.url), 'utf8'));
-const packs = ['a'].map(id => read(`pack-${id}`));
+const packs = ['a', 'b'].map(id => read(`pack-${id}`));
 const banks = packs.map(p => ({ ...p, questions: Object.values(p.sections).flat() }));
 const all = banks.flatMap(b => b.questions);
 
