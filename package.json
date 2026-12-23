@@ -1,6 +1,7 @@
 {
   "name": "menuju-340",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "test": "node --test tests/*.test.mjs",

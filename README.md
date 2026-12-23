@@ -47,6 +47,10 @@ Soal Verbal bisa dikerjakan ulang oleh model AI lain yang tidak diberi kuncinya.
 SOLVER=perintahmu node tools/blind-check.mjs bank/pack-a.json bank/pack-b.json bank/drills-verbal.json
 ```
 
+## Lisensi
+
+Kode dan bank soal di repo ini memakai [lisensi MIT](LICENSE). Pustaka di `vendor/` dan huruf di `fonts/` tetap memakai lisensinya masing-masing.
+
 ## Merek dan karya orang lain
 
 GRE® is a registered trademark of ETS. This product is not endorsed or approved by ETS.
