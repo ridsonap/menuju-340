@@ -44,7 +44,7 @@ function Pie({ title, slices, alt }) {
     <figcaption>${title}</figcaption>
     <svg class="pie" viewBox="0 0 300 200" role="img" aria-label=${alt}>
       ${parts.map(p => html`<path key=${p.name} d=${p.path} />`)}
-      ${parts.map(p => html`<text key=${p.name} x=${p.tx} y=${p.ty} text-anchor=${p.anchor} dominant-baseline="middle"><tspan>${p.name}</tspan><tspan x=${p.tx} dy="12" class="value">${p.value}%</tspan></text>`)}
+      ${parts.map(p => html`<text key=${p.name} x=${p.tx} y=${p.ty - 6} text-anchor=${p.anchor} dominant-baseline="middle"><tspan>${p.name}</tspan><tspan x=${p.tx} dy="12" class="value">${p.value}%</tspan></text>`)}
     </svg>
   </figure>`;
 }

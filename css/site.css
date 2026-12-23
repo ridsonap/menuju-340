@@ -118,13 +118,17 @@ section > p + .actions { margin-top: 1rem; }
 .measure { display: grid; gap: .75rem; align-content: start; min-width: 0; }
 .measure h2 { margin: 0; font-size: 1.6rem; }
 .measure h3 { margin-top: .75rem; }
-.kinds th, .kinds td { padding: .6rem .75rem .6rem 0; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.kinds th, .kinds td { padding: .6rem .75rem .6rem 0; border-bottom: 1px solid var(--line); }
+.kinds td { white-space: nowrap; }
 .kinds thead th { color: var(--ink-2); font-size: .9rem; }
 .kinds small { color: var(--ink-2); }
 @media (max-width: 40rem) {
   .kinds .meter { display: none; }
-  .kinds tbody th { white-space: normal; }
   .kinds small { display: block; }
+}
+@media (max-width: 22rem) {
+  .kinds { font-size: .9rem; }
+  .kinds th, .kinds td { padding-right: .4rem; }
 }
 .meter { display: inline-block; width: 4rem; height: 8px; margin-right: .5rem; border-radius: 2px; background: var(--well); overflow: hidden; }
 .meter i { display: block; height: 100%; border-radius: 0 2px 2px 0; background: var(--edge); }
@@ -202,7 +206,7 @@ dd small { display: block; }
 .criterion legend { float: left; width: 100%; padding-bottom: .4rem; font-weight: 700; }
 .criterion ul { clear: both; display: grid; gap: .3rem; color: var(--ink-2); font-size: .95rem; }
 .criterion li b { color: var(--ink); }
-.points { display: flex; gap: .4rem; margin-top: .75rem; }
+.points { display: flex; gap: min(.4rem, 1.2vw); margin-top: .75rem; }
 .points label { position: relative; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 2px solid var(--edge); border-radius: 50%; font-weight: 600; }
 .points input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; }
 .points label:hover { border-color: var(--ink); }

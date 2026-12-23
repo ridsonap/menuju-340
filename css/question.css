@@ -66,8 +66,9 @@
 .passage .after { margin-top: 1rem; font: .95rem/1.5 var(--ui); }
 
 .compare { display: grid; gap: 1.25rem; }
-.quantities { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; font-size: 1.2rem; }
-.quantities > div { padding: 1rem; border-radius: 6px; background: var(--sheet); text-align: center; overflow-x: auto; }
+/* Side by side, and one above the other where a formula, which cannot break, needs the full width. */
+.quantities { display: flex; flex-wrap: wrap; gap: 1rem; font-size: 1.2rem; }
+.quantities > div { flex: 1 1 calc(50% - .5rem); min-width: min-content; padding: 1rem; border-radius: 6px; background: var(--sheet); text-align: center; }
 .quantities h2 { margin-bottom: .75rem; font-family: var(--ui); }
 
 .entry { display: grid; gap: .75rem; }
