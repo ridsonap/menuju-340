@@ -72,6 +72,20 @@ test('a missed question comes back the next day and leaves the book after two ri
   assert.deepEqual(problems, []);
 });
 
+test('a restored record with a cause this version does not know still opens the mistake book', async () => {
+  const questions = await beginDrill('qc');
+  await drillThrough(questions, i => i > 0);
+  await page.evaluate(id => {
+    const data = JSON.parse(localStorage.getItem('menuju-340:data'));
+    data.mistakes[id].cause = 'dari-versi-lain';
+    localStorage.setItem('menuju-340:data', JSON.stringify(data));
+  }, questions[0].id);
+  await visit('kesalahan', true);
+  await page.getByText('1 soal belum tuntas').waitFor();
+  assert.equal(await page.locator('.misses li').count(), 1);
+  assert.deepEqual(problems, []);
+});
+
 test('word cards: remembered words wait, forgotten ones return at once, and the day ends', async () => {
   await context.clock.install({ time: MORNING });
   await visit('kosakata');

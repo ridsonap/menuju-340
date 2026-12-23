@@ -1,33 +1,15 @@
 // Shared by the browser tests, which drive the site in the installed Google Chrome.
 //   npm run test:browser                                      this folder, on a private port
 //   SITE=https://example.org/menuju-340/ npm run test:browser a published copy
-import { readFile } from 'node:fs/promises';
-import { createServer } from 'node:http';
-import { extname, join, normalize } from 'node:path';
 import { after, afterEach, before, beforeEach } from 'node:test';
-import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright-core';
-
-const ROOT = fileURLToPath(new URL('../../', import.meta.url));
-const TYPE = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.txt': 'text/plain' };
+import { serve } from '../../tools/serve.mjs';
 
 export let site = process.env.SITE, context, page, problems;
 let server, browser;
 
 before(async () => {
-  if (!site) {
-    server = createServer(async (req, res) => {
-      const path = normalize(new URL(req.url, 'http://x').pathname);
-      try {
-        const body = await readFile(join(ROOT, path === '/' ? 'index.html' : path));
-        res.writeHead(200, { 'Content-Type': TYPE[extname(path)] ?? 'text/html' }).end(body);
-      } catch {
-        res.writeHead(404).end();
-      }
-    });
-    await new Promise(done => server.listen(0, '127.0.0.1', done));
-    site = `http://127.0.0.1:${server.address().port}/`;
-  }
+  if (!site) ({ server, url: site } = await serve());
   browser = await chromium.launch({ channel: 'chrome' });
 });
 after(async () => { await browser?.close(); server?.close(); });

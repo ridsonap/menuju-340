@@ -29,7 +29,7 @@ function Causes({ entries }) {
 function List({ index, book, open, today }) {
   return html`<ul class="misses">${open.map(id => {
     const q = index.get(id)?.q, e = book[id];
-    return q && html`<li key=${id}><a href=${`#/kesalahan/${id}`}>${excerpt(q)}</a><p class="muted">${KINDS[kindOf(q)].name}, salah ${e.wrong} kali${e.streak ? ', sekali benar' : ''}, diulang ${when(e.due, today)}${e.cause ? `. ${CAUSES[e.cause][1]}` : ''}</p></li>`;
+    return q && html`<li key=${id}><a href=${`#/kesalahan/${id}`}>${excerpt(q)}</a><p class="muted">${KINDS[kindOf(q)].name}, salah ${e.wrong} kali${e.streak ? ', sekali benar' : ''}, diulang ${when(e.due, today)}${CAUSES[e.cause] ? `. ${CAUSES[e.cause][1]}` : ''}</p></li>`;
   })}</ul>`;
 }
 
