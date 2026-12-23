@@ -105,3 +105,10 @@ export function lopsided(questions) {
     return total >= 10 && top / total > 1.5 / n + 0.05 ? [`${name}: position ${picks.indexOf(top) + 1} has ${top} of ${total}`] : [];
   });
 }
+
+/** True when the right answers of reading questions stand out by their length: chance is 1 in 5 longest, and 2 shorter choices on average. */
+export function wordy(questions) {
+  const ranks = questions.filter(q => q.type === 'rc').map(q => q.choices.filter(c => c.length < q.choices[q.key[0]].length).length);
+  const share = ranks.filter(r => r === 4).length / ranks.length, average = ranks.reduce((a, b) => a + b, 0) / ranks.length;
+  return share > 0.35 || average > 2.9;
+}

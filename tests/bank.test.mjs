@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { SECTIONS } from '../js/lib/score.js';
-import { checkOrder, checkQuestion, lopsided } from './bank-rules.mjs';
+import { checkOrder, checkQuestion, lopsided, wordy } from './bank-rules.mjs';
 
 const read = name => JSON.parse(readFileSync(new URL(`../bank/${name}.json`, import.meta.url), 'utf8'));
 const packs = ['a', 'b'].map(id => read(`pack-${id}`));
@@ -46,4 +46,8 @@ test('every section of a mock test has the official length and the usual order',
 
 test('no answer position is a good guess', () => {
   assert.deepEqual(lopsided(all), []);
+});
+
+test('the longest reading choice is no good guess either', () => {
+  for (const bank of banks) assert.equal(wordy(bank.questions), false, bank.id);
 });

@@ -217,8 +217,8 @@
     "stem": "The primary purpose of the passage is to",
     "choices": [
      "question whether birds are able to sleep while flying",
-     "present evidence that a behavior serves a purpose beyond the one usually given for it",
-     "compare the sleeping habits of several species of waterfowl",
+     "present evidence that a behavior has more than one purpose",
+     "compare the sleeping habits of several species of ducks and other waterfowl",
      "describe how predators choose targets within a group",
      "argue that sleeping in groups costs more than it appears to"
     ],
@@ -242,9 +242,9 @@
     "passage": "b-p1",
     "stem": "It can be inferred from the passage that a duck moved from the end of a row to the middle would probably",
     "choices": [
-     "keep open the eye facing its nearest neighbor",
+     "keep open the eye that faces its nearest neighbor in the row",
      "rest for a shorter time overall",
-     "stay fully awake until it returned to the end",
+     "stay fully awake until it was able to return to the end of the row",
      "sleep with one eye open as often as before",
      "sleep with both halves of its brain at once more often"
     ],
@@ -608,8 +608,8 @@
      "flesh left behind by scavengers",
      "sunlight that reaches the upper ocean",
      "energy from a compound released when bacteria break down fats",
-     "hot water carried by currents from nearby vents",
-     "smaller animals that arrive with the carcass"
+     "hot, mineral-rich water that currents carry to the carcass from nearby vents",
+     "smaller animals that arrive with the carcass or settle on it soon after it sinks"
     ],
     "key": [
      2
@@ -633,7 +633,7 @@
     "choices": [
      "A whale carcass whose flesh was removed within a few weeks",
      "A species of vent mussel living on several carcasses that lie between two distant vents",
-     "A group of vents where no animal is related to any found at carcasses",
+     "A group of vents where none of the animals are related to any of those found at whale carcasses",
      "A carcass whose bones contained almost no fat",
      "A vent that cooled and lost all of its animals within a few decades"
     ],
@@ -657,7 +657,7 @@
     "passage": "b-p4",
     "stem": "Which of the following best states the main idea of the passage?",
     "choices": [
-     "Shared resources can last without private ownership or state control where users make and monitor their own rules.",
+     "Shared resources can last where their users make and monitor their own rules.",
      "Shared resources are usually ruined because no user bears the full cost of the damage.",
      "Severe penalties are the most reliable way to protect a shared resource.",
      "Communities that share resources are more generous than those that do not.",
@@ -668,7 +668,7 @@
     ],
     "why": "Anggapan lama (pasti rusak kecuali dimiliki atau diatur negara) dibantah dengan masyarakat yang berhasil lewat aturan buatan sendiri dan pengawasan murah.",
     "notes": [
-     "Memuat bantahannya sekaligus sebabnya.",
+     "Memuat bantahan atas anggapan lama sekaligus sebabnya.",
      "Itu anggapan lama yang justru dipersoalkan.",
      "Bacaan bilang hukumannya ringan.",
      "“Not goodwill but rules”.",
@@ -685,7 +685,7 @@
     "choices": [
      "explain why some of the communities eventually failed",
      "contrast the communities with one another",
-     "criticize the users for tolerating dishonesty",
+     "criticize the users for tolerating dishonesty that harmed their neighbors",
      "prepare for a claim about what the penalties were meant to accomplish",
      "suggest that the rules were rarely broken"
     ],
@@ -846,7 +846,7 @@
      "why unrelated fungi can look alike",
      "how lichens spread from one place to another",
      "why combining only a fungus and an alga rarely produces a natural-looking lichen",
-     "why bacteria are less common in lichens than algae"
+     "why lichens that contain bacteria are so much less common than lichens that contain algae"
     ],
     "key": [
      3
@@ -1057,7 +1057,7 @@
     "choices": [
      "explain why ice there records temperature more precisely than ice elsewhere",
      "identify the region where carbon dioxide first began to rise",
-     "question whether air can be trapped at depths of fifty to a hundred meters",
+     "question whether air can really be trapped in ice at depths of fifty to a hundred meters",
      "describe a place in which snow remains porous permanently",
      "illustrate conditions under which the difference between two ages is especially large"
     ],

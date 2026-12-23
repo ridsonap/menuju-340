@@ -202,8 +202,8 @@
     "stem": "The passage is primarily concerned with",
     "choices": [
      "defending a term that some ecologists consider outdated",
-     "describing how bees learn to reach nectar without touching pollen",
-     "comparing the vigor of seeds produced by different plant species",
+     "describing how bees learn to reach the nectar of a flower without touching its pollen",
+     "comparing the vigor of the seeds produced by several different species of flowering plant",
      "explaining why an assumption about an ecological interaction is too simple",
      "proposing a way to protect plants from harmful visitors"
     ],
@@ -587,9 +587,9 @@
     "passage": "a-p7",
     "stem": "According to the passage, the Roman walls have lasted because",
     "choices": [
-     "they were made of a denser material than modern concrete",
+     "they were made of a denser and less porous material than modern concrete",
      "the lime in them kept water from seeping in",
-     "they were repaired repeatedly over the centuries",
+     "they were repaired repeatedly by the towns that depended on the harbors",
      "contact with seawater created crystals that strengthen them",
      "the volcanic ash in them did not react with water"
     ],
@@ -678,10 +678,10 @@
     "stem": "The observers who celebrated the change valued which of the following?",
     "choices": [
      "The freedom of individual readers to make up their own minds",
-     "The chance for people who could not read to hear books",
+     "The chance for people who could not read to hear novels and newspapers",
      "The low price of newspapers compared with novels",
      "The opportunity to discuss a text with others",
-     "The better manners of audiences at public readings"
+     "The better manners of audiences at public readings of novels and newspapers"
     ],
     "key": [
      0
@@ -814,7 +814,7 @@
     "stem": "The passage suggests that, compared with trees that have a dense canopy, trees with open crowns",
     "choices": [
      "provide deeper shade in the early afternoon",
-     "store less heat in their own leaves and branches",
+     "store less heat in their own leaves and branches during the day",
      "need less water in summer",
      "grow better in narrow streets",
      "let more of the heat stored during the day escape at night"
@@ -1025,7 +1025,7 @@
     "stem": "The author mentions the wobble that a planet induces in its star primarily in order to",
     "choices": [
      "show that early searches measured the masses of planets inaccurately",
-     "account for an early pattern of findings without assuming that hot Jupiters are common",
+     "account for early findings without assuming that hot Jupiters are common",
      "argue that giant planets form closer to their stars than was once thought",
      "explain why the method has never revealed a planet smaller than Neptune",
      "illustrate the precision that modern instruments have made possible"
@@ -1074,10 +1074,10 @@
     "stem": "The primary purpose of the passage is to",
     "choices": [
      "recommend that conservators leave later changes to a painting untouched",
-     "explain how painters of the past prevented their varnishes from darkening",
+     "explain how painters of the past prevented their varnishes and colors from changing with time",
      "reconcile two schools of conservation that disagree about reversibility",
      "criticize conservators for ignoring evidence about artists’ intentions",
-     "argue that exchanging one ideal of conservation for another has not freed conservators from a difficult judgment"
+     "argue that a newer principle leaves conservators with the same difficult judgment"
     ],
     "key": [
      4
@@ -1100,8 +1100,8 @@
     "stem": "The author refers to painters who expected their varnishes to darken in order to",
     "choices": [
      "suggest that undoing visible change can contradict what an artist wanted",
-     "show that damage to old paintings is usually the artist’s own fault",
-     "prove that the original state of a painting can be recovered after all",
+     "show that damage to old paintings is usually the fault of the artists who made them",
+     "prove that the original state of a painting can be recovered after all by careful study",
      "support the claim that reversible methods produce better results",
      "question whether painters understood the materials they used"
     ],
@@ -1247,11 +1247,11 @@
     "passage": "a-p6",
     "stem": "In the passage, the finding that gifts shrink when taking is allowed serves to",
     "choices": [
-     "demonstrate that the original experiments were carried out incorrectly",
+     "demonstrate that the original experiments were carried out incorrectly by the researchers",
      "confirm that people behave as economic theory predicts",
      "support another explanation of the behavior seen in the original experiments",
      "show that participants misunderstood the options open to them",
-     "establish that people are more generous to strangers than to acquaintances"
+     "establish that people are more generous to strangers than they are to acquaintances"
     ],
     "key": [
      2
