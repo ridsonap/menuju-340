@@ -46,7 +46,8 @@ const faults = touch => page.evaluate(isTouch => {
   }
   for (const math of document.querySelectorAll('math')) if (math.checkVisibility()) sticksOut([math.getBoundingClientRect()], math.parentElement);
   for (const svg of document.querySelectorAll('svg')) {
-    const labels = [...svg.querySelectorAll('text')].map(t => [t, t.getBoundingClientRect()]);
+    const labels = [...svg.querySelectorAll('text')].map(t => [t, t.getBoundingClientRect()]), frame = svg.closest('figure')?.getBoundingClientRect();
+    if (frame) labels.forEach(([t, a]) => { if (a.left < frame.left - 1 || a.right > frame.right + 1) found.push(`${named(t)} sticks out of its figure`); });
     labels.forEach(([t, a], i) => labels.slice(i + 1).forEach(([u, b]) => { if (a.left < b.right + 6 && b.left < a.right + 6 && a.top < b.bottom && b.top < a.bottom) found.push(`${named(t)} and ${named(u)} touch in a figure`); }));
   }
   for (const label of document.querySelectorAll('.pie text')) {
@@ -119,7 +120,7 @@ for (const width of [320, 360]) {
       await page.locator('.why').waitFor();
       found.push(...(await faults(true)).map(f => `${id}: ${f}`));
     }
-    assert.equal(ids.length, 288);
+    assert.equal(ids.length, 328);
     assert.deepEqual(found, []);
     assert.deepEqual(problems, []);
   });

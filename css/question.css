@@ -102,6 +102,21 @@ figcaption { font-weight: 650; }
 .pie path { fill: var(--well); stroke: var(--ink); stroke-width: 1; }
 .pie text { fill: var(--ink); font: 500 9.5px var(--ui); }
 .pie .value { font-weight: 700; }
+/* The numbers and names of these charts stand in the margins. */
+.plot { display: block; width: calc(100% - 3rem); margin: .4rem .75rem 0 2.25rem; overflow: visible; }
+.plot.named { width: calc(100% - 5.75rem); }
+.plot.flat { width: calc(100% - 1.5rem); margin-left: .75rem; }
+.plot line, .plot rect { stroke: var(--ink); stroke-width: 1.5; fill: none; }
+.plot .grid { stroke: var(--edge); stroke-width: .5; }
+.plot .path { stroke: var(--fill); stroke-width: 2; }
+.plot rect { fill: var(--well); }
+.plot circle { fill: var(--s1); }
+.plot .series circle { fill: var(--fill); }
+.plot text { fill: var(--ink); font-size: .9rem; font-weight: 600; paint-order: stroke; stroke: var(--paper); stroke-width: 4px; }
+/* Proportional digits: six years have to fit side by side on a 320 px screen. */
+.plot .tick { fill: var(--ink-2); font-size: .8rem; font-weight: 400; font-variant-numeric: proportional-nums; }
+.axis { font-size: .9rem; color: var(--ink-2); text-align: center; }
+.axis.up { text-align: left; }
 .drawing svg { display: block; width: 100%; max-width: 22rem; }
 .drawing svg :is(path, line, circle, rect, polygon, polyline, ellipse) { fill: none; stroke: var(--ink); stroke-width: 1.5; }
 .drawing svg .dash { stroke-dasharray: 4 4; }

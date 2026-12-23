@@ -58,9 +58,21 @@ test('the longest reading choice is no good guess either', () => {
 test('the drills cover every kind of question, mostly at the hard level', () => {
   const count = {};
   for (const q of drills.flatMap(d => d.questions)) count[kindOf(q)] = (count[kindOf(q)] ?? 0) + 1;
-  assert.deepEqual(count, { tc: 24, se: 24, rc: 32, qc: 14, ps: 16, ne: 6, di: 4 });
+  assert.deepEqual(count, { tc: 24, se: 24, rc: 32, qc: 26, ps: 34, ne: 10, di: 10 });
   assert.deepEqual(Object.keys(count).sort(), Object.keys(KINDS).sort());
   assert.ok(drills.every(d => d.questions.filter(q => q.level === 3).length > d.questions.length / 2));
+});
+
+test('the text for screen readers names every value of a chart', () => {
+  const values = f => [f.series?.map(s => s.values), f.slices?.map(s => s.value), f.boxes?.map(b => b.values), f.points, f.trend].flat(Infinity).filter(x => x != null);
+  for (const bank of banks) {
+    for (const [id, figure] of Object.entries(bank.figures)) {
+      for (const part of figure.panels ?? [figure]) {
+        const said = (part.alt ?? '').match(/\d+(\.\d+)?/g)?.map(Number) ?? [];
+        assert.deepEqual(values(part).filter(v => !said.includes(v)), [], `${id} ${part.title ?? ''}`);
+      }
+    }
+  }
 });
 
 test('no question is asked twice', () => {

@@ -11,7 +11,7 @@ Namanya dari skor tertinggi: 170 Verbal ditambah 170 Quant.
 | Halaman | Yang bisa dikerjakan |
 |---|---|
 | Tes | Dua tes lengkap, masing-masing satu esai dan 54 soal, dengan jumlah soal dan waktu seperti tes asli. Section 2 sedang atau sulit, tergantung hasil Section 1. |
-| Latihan | 120 soal yang dipilih menurut jenisnya. Pembahasan muncul begitu jawaban diperiksa. |
+| Latihan | 160 soal, 80 Verbal dan 80 Quant, yang dipilih menurut jenisnya. Pembahasan muncul begitu jawaban diperiksa. |
 | Kesalahan | Soal yang salah kembali sampai dijawab benar dua kali. |
 | Kosakata | 320 kata dalam 32 kelompok makna, diulang setelah 1, 3, 7, 16, 35, lalu 90 hari. |
 | Esai | 10 topik, 30 menit, lalu dinilai sendiri dengan lima kriteria. |

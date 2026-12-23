@@ -20,6 +20,10 @@ const variance = list => mean(list.map(x => (x - mean(list)) ** 2));
 const digits = n => new Set(String(n)).size;
 const factorial = n => (n < 2 ? 1 : n * factorial(n - 1));
 const choose = (n, k) => (k < 0 || k > n ? 0 : factorial(n) / factorial(k) / factorial(n - k));
+const median = list => { const s = [...list].sort((a, b) => a - b), half = s.length / 2; return Number.isInteger(half) ? (s[half - 1] + s[half]) / 2 : s[Math.floor(half)]; };
+/** Third quartile minus first, each the median of its half of the list, as in the ETS Math Review. */
+const quartileRange = list => { const s = [...list].sort((a, b) => a - b), half = Math.floor(s.length / 2); return median(s.slice(-half)) - median(s.slice(0, half)); };
+const orders = list => (list.length ? list.flatMap((x, i) => orders(list.toSpliced(i, 1)).map(rest => x + rest)) : ['']);
 function subsets(list, k) {
   if (!k) return [[]];
   return list.flatMap((x, i) => subsets(list.slice(i + 1), k - 1).map(rest => [x, ...rest]));
@@ -38,6 +42,18 @@ function numeric(choice) {
 }
 /** Share of a normal distribution between two z values, by adding up thin slices. */
 const normal = (from, to) => sum(range(0, 9999).map(i => { const z = from + (i + 0.5) * (to - from) / 10000; return Math.exp(-z * z / 2); })) * (to - from) / 10000 / Math.sqrt(2 * Math.PI);
+/** The z value with this share of a normal distribution below it. */
+function normalScore(share) {
+  let [low, high] = [-8, 8];
+  for (let i = 0; i < 40; i++) { const z = (low + high) / 2; if (normal(-8, z) < share) low = z; else high = z; }
+  return low;
+}
+/** The rule that decides a statement; a statement without a rule is an error, not a "no". */
+function rule(statement, rules) {
+  const found = rules.find(([pattern]) => pattern.test(statement));
+  assert.ok(found, `no rule for: ${statement}`);
+  return found[1];
+}
 const slices = (q, bank) => Object.fromEntries(bank.figures[q.figure].panels.find(p => p.slices).slices.map(s => [s.name, s.value / 100]));
 const table = (q, bank) => Object.fromEntries((bank.figures[q.figure].panels ?? [bank.figures[q.figure]]).flatMap(f => (f.series ?? []).map(s => [s.name, s.values])));
 
@@ -127,7 +143,7 @@ const ANSWERS = {
   'b-q2h-06': () => sum([...String(10n ** 25n - 7n)].map(Number)),
   'b-q2h-07': () => range(2, 50).reduce(t => 1 / (1 - t), 2),
   'b-q2h-08': () => 4 * Math.PI * (Math.hypot(6, 6, 6) / 2) ** 2,
-  'b-q2h-09': () => { const orders = list => (list.length ? list.flatMap((x, i) => orders(list.toSpliced(i, 1)).map(rest => x + rest)) : ['']); return orders([...'ABcde']).filter(o => Math.abs(o.indexOf('A') - o.indexOf('B')) > 1).length; },
+  'b-q2h-09': () => orders([...'ABcde']).filter(o => Math.abs(o.indexOf('A') - o.indexOf('B')) > 1).length,
   'b-q2h-10': () => range(-1000, 1000).filter(n => n !== 3 && Number.isInteger((n + 15) / (n - 3))).length,
   'b-q2h-11': () => ({ index: c => {
     const js = Function('x', 'y', `return ${c.replace(/`/g, '').replace(/xy/g, 'x*y').replace(/\^/g, '**').replace(/\b([xy])\*\*/g, '($1)**')}`);
@@ -184,6 +200,85 @@ const ANSWERS = {
   'dq-di-02': (q, b) => { const far = b.figures[q.figure].rows.map(r => [r[0], r[2] + r[3]]); return [far.find(r => r[0] === 'Bus')[1], sum(far.map(r => r[1]))]; },
   'dq-di-03': (q, b) => ({ index: name => { const [, ...n] = b.figures[q.figure].rows.find(r => r[0] === name), each = n.flatMap((k, i) => Array(k).fill(i)), half = each.length / 2; return each[half - 1] === 1 && each[half] === 1; } }),
   'dq-di-04': (q, b) => { const row = name => b.figures[q.figure].rows.find(r => r[0] === name).slice(1); return row('Car')[0] / 2 / sum(row('Bicycle')) * 100; },
+
+  'dq-qc-15': () => { let rest = 3, digit; for (const _ of range(1, 50)) { digit = Math.floor(rest * 10 / 7); rest = rest * 10 % 7; } return compare([[digit, 3]]); },
+  'dq-qc-16': () => compare(range(-500, 500).map(first => range(0, 14).map(i => first + 4 * i)).filter(list => sum(list) === 450).map(list => [list[7], 30])),
+  'dq-qc-17': () => compare(range(1, 179).map(deg => [7 * 12 * Math.sin(deg * Math.PI / 180), 84])),
+  'dq-qc-18': () => { const [low, high] = [normalScore(0.3), normalScore(0.8)], spread = (52 - 40) / (high - low); return compare([[40 - low * spread, 46]]); },
+  'dq-qc-19': () => compare(range(0, 100).map(i => i / 100).filter(f => near(1 - (1 - 0.4) * (1 - f), 0.7)).map(f => [f, 0.5])),
+  'dq-qc-20': () => compare(range(-50, 50).flatMap(x => range(-50, 50).filter(y => x + 2 * y === 9 && 3 * x - y === 6).map(y => [x, y]))),
+  'dq-qc-21': () => compare(range(-100, 400).map(i => i / 10).filter(k => range(-100, 160).every(i => (i / 10) ** 2 - 6 * i / 10 + k > 1e-9)).map(k => [k, 9])),
+  'dq-qc-22': () => compare([[Number(4n ** 15n), Number(3n ** 20n)]]),
+  'dq-qc-23': () => compare(range(-12, 12).flatMap(i => range(-12, 12).map(j => [i / 2, j / 2])).filter(([x, y]) => Math.abs(x) > Math.abs(y) && x + y > 0)),
+  'dq-qc-24': () => {
+    const some = top => [[0, 0, 0, 0.5, 1, 1, 1], [0, 0.5, 0.5, 0.5, 0.5, 0.5, 1], [0, 0.2, 0.3, 0.4, 0.9, 1]].map(list => list.map(x => x * top));
+    return compare(some(40).flatMap(x => some(30).map(y => [quartileRange(x), quartileRange(y)])));
+  },
+  'dq-qc-25': () => compare(range(1, 64).flatMap(x => range(1, 64).filter(y => x ** y === 64).map(y => [x, y]))),
+  'dq-qc-26': () => compare(range(0, 500).map(i => i / 100).filter(d => near(Math.hypot(8 / 2, d), 5)).map(d => [d, 4])),
+  'dq-mc-11': () => { let balance = 8000; const [first, , third] = range(1, 3).map(() => { const interest = balance * 0.05; balance += interest; return interest; }); return third - first; },
+  'dq-mc-12': () => ({ every: k => 3 * k === 4 * 6 && 7 * 6 !== 10 * 3 }),
+  'dq-mc-13': () => { const at = deg => [-Math.cos(deg * Math.PI / 180), Math.sin(deg * Math.PI / 180)], [a, b] = [at(35), at(-48)]; return Math.acos(a[0] * b[0] + a[1] * b[1]) * 180 / Math.PI; },
+  'dq-mc-14': () => { const h = 8 * Math.sin(Math.PI / 3), shape = [[0, 0], [0, h], [6, h], [6 + 8 * Math.cos(Math.PI / 3), 0]]; return Math.abs(sum(shape.map(([x, y], i) => { const [u, v] = shape[(i + 1) % 4]; return x * v - u * y; }))) / 2; },
+  'dq-mc-15': () => { const r = range(1, 100).find(x => near(72 / 360 * 2 * Math.PI * x, 6 * Math.PI)); return 72 / 360 * Math.PI * r * r; },
+  'dq-mc-16': () => range(-50, 50).find(g => 2 * g - 3 === 6 * 2 + 5),
+  'dq-mc-17': () => new Set(orders([...'LETTER']).filter(o => o.includes('TT'))).size,
+  'dq-mc-18': () => range(0, 50).map(i => i / 100).find(p => near(0.4 * 1 + (0.5 - p) * 2 + p * 3, 1.7)),
+  'dq-mc-19': () => range(60, 400).map(i => i / 20).find(t => near(6 * 3 + 4 * (t - 3), 6 * 8)),
+  'dq-mc-20': () => ({ index: c => { const [x, y] = c.match(/-?\d+/g).map(Number); return [() => 5, t => t + 3, t => 7 - t, t => 7 * (t - 2) ** 2 + 5].every(f => y === f(x - 3) + 1); } }),
+  'dq-mc-21': () => ({ index: c => { const [n, d] = c.match(/\d+/g).map(Number); return range(1, 60).reduce(rest => rest * 10 % d, n % d) === 0; } }),
+  'dq-mc-22': () => { let [p, n] = [range(1, 30).reduce((all, x) => all * BigInt(x), 1n), 0]; while (p % 3n === 0n) { p /= 3n; n++; } return n; },
+  'dq-mc-23': () => { const all = 10, mp = 25 - all, mc = 20 - all, pc = 15 - all; return 100 - (60 - mp - mc - all) - (45 - mp - pc - all) - (40 - mc - pc - all) - mp - mc - pc - all; },
+  'dq-ma-07': () => {
+    const lists = [[0, 1, 2, 3, 9], [1, 1, 1, 1, 2, 20], range(1, 10)].map(l => l.map(x => 50 + 8 * (x - mean(l)) / Math.sqrt(variance(l))));
+    const spread = l => Math.max(...l) - Math.min(...l);
+    return { index: c => {
+      const n = Number(/(\d+)\.$/.exec(c)?.[1]), holds = rule(c, [
+        [/^The average/, (_, now) => near(mean(now), n)],
+        [/^The standard deviation/, (_, now) => near(Math.sqrt(variance(now)), n)],
+        [/^The median/, (_, now) => near(median(now), n)],
+        [/^The range of the new list is twice the range of the original list/, (old, now) => near(spread(now), 2 * spread(old))],
+      ]);
+      return lists.every(l => holds(l, l.map(x => 2 * x + 10)));
+    } };
+  },
+  'dq-ma-08': () => ({ every: r => range(1, 2000).some(n => n % 8 === 5 && n % 12 === r) }),
+  'dq-ma-09': () => ({ every: a => { const third = 180 - 50 - a; return third > 0 && new Set([50, a, third]).size < 3; } }),
+  'dq-ma-10': () => ({ index: c => {
+    const js = Function('a', 'b', 'c', `return ${c.replace(/`/g, '').replace(/\^2/g, '**2').replace(/([abc](?:\*\*2)?)\s*(?=[abc])/g, '$1*')}`), some = [-3, -1, -0.5, 0.5, 1, 3];
+    return some.flatMap(a => some.flatMap(b => some.map(d => [a, b, d]))).filter(([a, b, d]) => a * a * b < 0 && a * b * d > 0).every(x => js(...x));
+  } }),
+  'dq-ma-11': () => ({ index: c => { const [x, y] = c.match(/-?\d+/g).map(Number); return y > 2 * x - 3 && x + y < 4; } }),
+  'dq-ne-07': () => (7 * 100 * 1.4 + 3 * 100 * 0.8 - 1000) / 1000 * 100,
+  'dq-ne-08': () => range(0, 3000).map(i => i / 100).find(d => near(25 * 20 * d - 10 * 10 * Math.min(d, 10), 25 * 20 * 6)),
+  'dq-ne-09': () => { const same = subsets([...'RRRRRBBBBGGG'], 2).filter(([a, b]) => a === b); return [same.filter(([a]) => a === 'R').length, same.length]; },
+  // The marks and names are read from the drawing itself; 1/6 and 3/4 are 2 and 9 twelfths.
+  'dq-ne-10': (q, b) => {
+    const { body } = b.figures[q.figure], marks = [...body.matchAll(/M(\d+) 28v16/g)].map(m => Number(m[1]));
+    const [from, to, p] = ['1/6', '3/4', 'P'].map(name => marks.indexOf(Number(new RegExp(`<text x='(\\d+)'[^>]*>${name}<`).exec(body)[1])));
+    assert.ok(Math.min(from, to, p) >= 0 && new Set(marks.slice(1).map((x, i) => x - marks[i])).size === 1, 'the names stand at evenly spaced marks');
+    return [2 + (p - from) * (9 - 2) / (to - from), 12];
+  },
+  'dq-di-05': (q, b) => { const { Coal, Wind } = table(q, b), years = b.figures[q.figure].categories.map(Number); return { every: y => Coal[years.indexOf(y)] >= 2 * Wind[years.indexOf(y)] }; },
+  'dq-di-06': (q, b) => { const { Coal, Wind } = table(q, b), at = b.figures[q.figure].categories.indexOf('2023'), both = Coal[at] + Wind[at]; return both / 0.4 - both; },
+  'dq-di-07': (q, b) => { const [first, second] = b.figures[q.figure].boxes.map(({ values }) => values[3] - values[1]); return first - second; },
+  'dq-di-08': (q, b) => {
+    // Lists of 7 and 11 waiting times that all have the five numbers of a boxplot, some leaning low and some high.
+    const [first, second] = b.figures[q.figure].boxes.map(({ values: [a, l, m, h, z] }) => [[a, l, l, m, m, h, z], [a, l, m, m, h, h, z], [a, a, l, l, l, m, m, m, h, h, z], [a, l, l, m, m, m, h, h, h, z, z]]);
+    for (const [i, lists] of [first, second].entries()) for (const l of lists) { const { values } = b.figures[q.figure].boxes[i]; assert.deepEqual([Math.min(...l), median(l), Math.max(...l), quartileRange(l)], [values[0], values[2], values[4], values[3] - values[1]]); }
+    return { index: c => {
+      const holds = rule(c, [
+        [/^At least half of the patients at clinic A waited 25 minutes or longer/, x => x.filter(t => t >= 25).length >= x.length / 2],
+        [/^The average \(arithmetic mean\) waiting time was the same at both clinics/, (x, y) => near(mean(x), mean(y))],
+        [/^More patients were surveyed at clinic A than at clinic B/, (x, y) => x.length > y.length],
+        [/^At least one patient at clinic A waited longer than every patient at clinic B/, (x, y) => x.some(t => y.every(u => t > u))],
+        [/^The average \(arithmetic mean\) waiting time at clinic A was greater than 25 minutes/, x => mean(x) > 25],
+      ]);
+      return first.every(x => second.every(y => holds(x, y)));
+    } };
+  },
+  'dq-di-09': (q, b) => { const [[x1, y1], [x2, y2]] = b.figures[q.figure].trend; return (y1 - y2) / (x2 - x1) * 1000; },
+  'dq-di-10': (q, b) => { const { points, trend: [[x1, y1], [x2, y2]] } = b.figures[q.figure], says = y1 + (3 - x1) * (y2 - y1) / (x2 - x1); return (says - points.find(([age]) => age === 3)[1]) / says * 100; },
 };
 
 /** The response a perfect test taker would give, from the recomputed value. */
@@ -204,6 +299,11 @@ function respond(q, found) {
 }
 
 const banks = [read('pack-a'), read('pack-b'), read('drills-quant')].map(p => ({ ...p, questions: p.questions ?? Object.values(p.sections).flat() }));
+
+test('no calculation is left without its question', () => {
+  const ids = new Set(banks.flatMap(b => b.questions.map(q => q.id)));
+  assert.deepEqual(Object.keys(ANSWERS).filter(id => !ids.has(id)), []);
+});
 
 test('the key of every quantitative question agrees with a second calculation', () => {
   const wrong = [];
